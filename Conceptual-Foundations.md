@@ -3,7 +3,9 @@ As a formal model, quantitative realism is built upon a small set of definitions
 This page defines the key objects that are the subject of our investigation and sets forth postulates or axioms that govern how those objects change. Since a power structure is a graph, the axioms can be organized into those that relate to how vertices change, and those that describe how edges change. After explaining the definitions and axioms, we describe the formal data structures that the model uses and then contextualize how these formal concepts work and what they mean.
 
 [[Definitions]]
+
 [[Axioms]]
+
 [[Data Structures]]
 
 
