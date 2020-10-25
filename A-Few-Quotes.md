@@ -10,3 +10,6 @@
 
 > The concepts and conclusions of arithmetic, which generalize an enormous amount of experience, reflect in abstract form those relationships in the actual world that are met with constantly and everywhere. It is possible to count the objects in a room, the stars, people, atoms, and so forth. Arithmetic considers certain of their general properties, in abstraction from everything particular and concrete, and it is precisely because it considers only these general properties that its conclusions are applicable to so many cases. The possibility of wide application is guaranteed by the very abstractness of arithmetic, although it is important here that this abstraction is not an empty one but is derived from long practical experience. The same is true for all mathematics, and for any abstract concept or theory\[Ellipsis]At the same time every abstract concept\[Ellipsis]is limited in its significance as a result of its very abstractness.
 
+### George Orwell, 1984
+
+The object of power is power.
