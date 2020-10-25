@@ -16,7 +16,8 @@
    1. [[Abstract Results]]
    1. [[Historical Modeling]]
    1. [[The World Power Structure]]
-1. **Tentative Conclusions**
+1. **Conclusions**
+   1. [[Tentative Conclusions]]
 1. **Supporting Material**
    1. [[References]]
    1. [[Data]]
