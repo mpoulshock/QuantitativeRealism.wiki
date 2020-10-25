@@ -56,17 +56,17 @@ Though agents could behave asymmetrically towards each other, with one engaging 
 
 There is no parameter associated with the reciprocity axiom. This may suggest that this axiom is not actually fundamental, and that it can instead be derived from the other axioms.
 
-# Relation of the Axioms to Political Realism
+# The Axioms and Political Realism
 
-Consolidating, here are the principles and their associated parameters:
+Consolidating the above, here are the principles and their associated parameters:
 
-* A1. Effect of constructive action (β > 1)
-* A2. Effect of destructive action (μ > β)
-* A3. Dissipation of unused power (λ <= 1)
-* A4. Pursuit of absolute and relative power (2 <= α <= 3)
-* A5. Social inertia (0 < σ < 1)
-* A6. Ongoing interaction (0 < δ < 1)
-* H1. Reciprocity
+* **A1.** Effect of constructive action (β > 1)
+* **A2.** Effect of destructive action (μ > β)
+* **A3.** Dissipation of unused power (λ <= 1)
+* **A4.** Pursuit of absolute and relative power (2 <= α <= 3)
+* **A5.** Social inertia (0 < σ < 1)
+* **A6.** Ongoing interaction (0 < δ < 1)
+* **H1.** Reciprocity
 
 Though on the surface it might appear that these starting assumptions are a radical departure from realism as traditionally conceived, they can be interpreted as a generalization of those of traditional realism. The traditional assumptions that states have military capacity and interact under anarchy are, here, abstracted into the simple idea that agents can use their power to render each other powerless, and possibly even nonexistent. And in both paradigms, agents interact repeatedly and are assumed to take self-help action to promote their own survival in light of the current distribution of power. What this new formulation adds are the following: First, the conception of power is more general. It's not solely about destructive capacity and it's not zero sum: power can be created as a result of cooperation. Second, agents make tactical decisions based upon their interrelationships and not solely upon the distribution of power, as in traditional realism. Finally, agents' use of power has quantitative effects on other agents' power levels, causing the distribution of power to change in potentially measurable ways. Overall, this generalization allows quantifiable consequences to follow directly from the starting assumptions.
 
