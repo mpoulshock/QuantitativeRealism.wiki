@@ -19,3 +19,7 @@ The world is rife with injustice, real and perceived, and power is at the root o
 This is an ongoing science project, as I suspect that there's a lot that the model can reveal about the dynamics of political power. I present it in its current state in order to share what I've discovered so far, trusting that others who may take up the subject will correct and deepen my findings.
 
 — Michael Poulshock
+
+___
+
+Next page: [[Power and World Order]]
