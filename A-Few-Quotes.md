@@ -12,4 +12,4 @@
 
 ### George Orwell, 1984
 
-The object of power is power.
+> The object of power is power.
