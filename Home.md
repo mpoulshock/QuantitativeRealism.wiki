@@ -10,6 +10,9 @@
       1. [[Data structures]]
       1. [[Parameters]]
    1. [[Power in Motion]]
+      1. [[The Law of Motion]]
+      1. [[Physical Distance]]
+      1. [[Competition for Scarce Resources]]
    1. [[Foreign Policy]]
    1. [[Systemic Metrics]]
 1. **Results and Discussion**
