@@ -204,3 +204,7 @@ For instance, the following symmetric tactic matrices are within a Hamming dista
 Other notions of distance are possible with ternary tactics. For example, we could start with all possible ternary tactics and then filter out ones that are beyond the Euclidean distance defined by \[Sigma]. Or we could forbid changing a -1 to a 1, or vice versa, without first making the tactic a 0. But for our purposes, the simplicity of using the Hamming distance will suffice.
 
 As you can see, there are some intricacies in how tactic vectors and matrices are defined, manipulated, and permuted. These finer points generally follow from the requirements imposed by the axioms and by our need to create realistic simulations that are reasonable to initialize and interpret.
+
+___
+
+Next page: [[Parameters]]
