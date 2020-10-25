@@ -1,4 +1,4 @@
-# Power in History
+# Power and History
 
 When we look back over the history of humanity, regardless of the time period, place, or culture that we examine, we find people engaged in power struggles. We can see these struggles in the rising and falling of civilizations and empires. We see them in acts of war, genocide, and revolution, and in the games nations play in the international arena. We see these struggles as politicians attempt to gain control of the levers of government, as citizens strive to win rights and benefits, as ideological movements coalesce and dissipate, and as interest groups try to reshape society in their own image. We see power struggles among corporate titans, within civic institutions, and between street gangs. We experience them firsthand in our workplaces, in our neighborhoods, in the organizations where we volunteer, and sometimes at the hands of our friends and family. At all of these levels, across all of history, the existence of power struggles is a constant. 
 
@@ -57,7 +57,7 @@ The diagram above is an abstract **power structure**. The solid lines represent 
 
 This repository sets forth a theory of power structures: how they work, what logic underlies them, and what relevance they have to world order and historical change. It uses the Wolfram Language (formerly Mathematica), with some functions replicated in C++. The code snippets in this wiki strive for clarity. They will execute, but they're not particularly fast and they don't handle edge cases. The code repository contains a more robust implementation.
 
-# Abstract Models
+# On Abstract Models
 
 Quantitative realism is abstract, a deliberate over-simplification. It leaves out numerous features of the real world that determine the course of human events. It says nothing about institutions, technology, culture, ideology, religion, the environment, climate, race, justice, economics, personality, and disease. It ignores these and other factors, focusing its attention exclusively on the behavior of a single variable: power.
 
@@ -68,3 +68,7 @@ The abstract nature of a simple model is what helps makes it applicable to many 
 The abstraction of quantitative realism can help us unearth patterns in human conflict. If the pattern is hard to recognize, it is perhaps because we're so deeply embedded in it that it's hidden in plain sight. 
 
 Power struggles are a ubiquitous feature of the social world and, regardless of who's engaging in them or the means by which they're carried out, they all share similar dynamic tendencies. By studying these fluid dynamics as abstractions, we can come to understand how political power moves, how that movement forges networks, and how those networks shape the world order.
+
+___
+
+Next page: [[Prior Work]]
