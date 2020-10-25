@@ -4,6 +4,9 @@
    1. [[Prior Work]]
 1. Methods
    1. [[Conceptual Foundations]]
+      1. [[Definitions]]
+      1. [[Axioms]]
+      1. [[Data structures]]
    1. [[Power in Motion]]
    1. [[Foreign Policy]]
    1. [[Systemic Metrics]]
