@@ -7,6 +7,7 @@
       1. [[Definitions]]
       1. [[Axioms]]
       1. [[Data structures]]
+      1. [[Parameters]]
    1. [[Power in Motion]]
    1. [[Foreign Policy]]
    1. [[Systemic Metrics]]
