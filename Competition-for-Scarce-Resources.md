@@ -51,3 +51,8 @@ UpdateS[s_, T_, r_, P_, C_] := UpdateS[s, T] + UpdateP[P, C].r
 This function generalizes `UpdateS` by taking into account resource possession. After computing the ordinary law of motion, it then allocates resource power to whoever possesses those resources.
 
 Everything just mentioned is an extension of the law of motion. Along with it, at every time step, agents still need to craft their foreign policies, which would now include a claim vector indicating which resources they want to make claims upon.
+
+
+___
+
+Next page: [[Foreign Policy]]
