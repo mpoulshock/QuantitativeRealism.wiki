@@ -1,15 +1,22 @@
-The parameters used in the model are discussed above. They are aggregated in the chart below:
+The parameters used in the model are discussed above and aggregated in the chart below:
 
-[table]
+| Symbol | Parameter | Range | Axiom |
+| --- | --- | --- | --- |
+| β | Constructive multiplier | β>1 | 1 |
+| μ | Destructive multiplier | μ>β | 2 |
+| λ | Decay multiplier | λ<1 | 3 |
+| α | Utility exponent | α>=2 | 4 |
+| σ | Coefficient of social inertia | 0<ρ<1 | 6 |
+| δ | Discount rate | 0<δ<1 | 7 |
+| ρ | Self-allocation percentage | x | - |
 
 Many of our simulations use parameters in the neighborhood of:
 
 ```
-\[Beta] = 2; \[Mu] = 3; \[Lambda] = 0.99; \[Alpha] = 2.25; \[Delta] = \
-0.9; \[Rho] = 0.9;
+β=2; μ=3; λ=0.99; α=2.25; δ=0.9; ρ=0.9;
 ```
 
-These values were not chosen for any special reason other than that they tended to give rise to reasonably intuitive behavior.
+These values were not chosen for any special reason other than that they tend to give rise to reasonably intuitive behavior.
 
 ___
 
