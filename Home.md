@@ -13,7 +13,7 @@
       1. [[The Law of Motion]]
       1. [[Physical Distance]]
       1. [[Competition for Scarce Resources]]
-   1. [[Foreign Policy]]
+   1. [[Foreign Policy Formation]]
       1. [[General Challenge]]
       1. [[Utility Function]]
       1. [[PrinceRank]]
