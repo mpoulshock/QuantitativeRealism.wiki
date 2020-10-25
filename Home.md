@@ -14,6 +14,11 @@
       1. [[Physical Distance]]
       1. [[Competition for Scarce Resources]]
    1. [[Foreign Policy]]
+      1. [[General Challenge]]
+      1. [[Utility Function]]
+      1. [[PrinceRank]]
+      1. [[Legal Moves]]
+      1. [[Move Selection]]
    1. [[Systemic Metrics]]
 1. **Results and Discussion**
    1. [[Abstract Results]]
