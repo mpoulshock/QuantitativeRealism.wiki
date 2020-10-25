@@ -1,3 +1,5 @@
+# A Few Quotes to Set the Mood
+
 ### Christopher Dawson, _The Dynamics of World History_
 
 > [I]f it is possible to attain an internal knowledge of history...we shall be able to see in all historic phenomena the expression of a moulding force behind the play of circumstance.
