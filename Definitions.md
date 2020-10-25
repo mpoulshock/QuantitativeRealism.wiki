@@ -38,3 +38,7 @@ A power structure is composed of agents and their interrelationships. Each agent
 Power structures pull together the first four definitions: agents, power, actions, and tactics. Power structures are composed of agents, each of whom has some level of power, who take actions toward other agents by allocating their power in a tactic. If someone were to look at a power structure diagram like the one above, without knowing any other historical or political details about a situation, they would have a decent first approximation of the power struggle at hand.
 
 A power structure exists at a point in time. What we want to know, and what the axioms describe, is how a given power structure will evolve.
+
+___
+
+Next page: [[Axioms]]
