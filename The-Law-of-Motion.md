@@ -1,3 +1,5 @@
+# The Law of Motion
+
 The relationships in a power structure determine how the sizes of the agents change over time. Constructive relationships cause the agents to grow; destructive ones cause them to shrink. As power flows around the network, some agents rise in strength and other agents weaken. This process is depicted visually below, acting over four time steps:
 
 [image]
@@ -28,7 +30,7 @@ The plot on the right shows how the sizes of the agents in this power structure 
 
 [image]
 
-Where there are reversals of fortune \[LongDash] agents growing and then shrinking, or vice versa \[LongDash] it is due to the fact that agents are affected by indirect connections with other agents. Agents several degrees of separation away can affect an agent's growth rate, such as when one's ally is attacked by a  third party:
+Where there are reversals of fortune — agents growing and then shrinking, or vice versa — it is due to the fact that agents are affected by indirect connections with other agents. Agents several degrees of separation away can affect an agent's growth rate, such as when one's ally is attacked by a  third party:
 
 [image]
 
@@ -38,21 +40,23 @@ Another phenomenon to note, one that is a consequence of Axiom 2, is that even i
 
 The attack itself expends power, so the attacking agent shrinks, albeit at a slower rate than the agent being attacked.
 
-Now that we have some intuition for how the law of motion works, let's look at the mathematical derivation and see how it can be implemented in code.
+# Derivation and Formal Representation
+
+Let's look at the mathematical derivation and see how it can be implemented in code.
 
 The formula for the law of motion follows directly, and trivially, from the first three axioms. Axiom 1 says that a constructive action is a transfer of power from one agent that increases the power of another agent. If agent #1 engages in a constructive action, of magnitude x, with agent #2, then agent #1's power decreases by x and agent #2's power increases by at least x. The resulting changes to the agents' sizes can be represented as:
 
 [math]
 
-where the parameter \[Beta] quantifies the magnitude of agent #2's increase. As noted in Chapter 4, because constructive action increases the other agent's power by more than the amount expended, \[Beta] > 1.
+where the parameter β quantifies the magnitude of agent #2's increase. As noted in Chapter 4, because constructive action increases the other agent's power by more than the amount expended, β>1.
 
 Axiom 2 says that a destructive action is a transfer of power from one agent that decreases the power of another agent. So if agent #1 acts destructively towards agent #2 with a magnitude of x, then agent #1's power decreases by x and agent #2's power decreases by at least x. These changes in size can be expressed as:
 
 [math]
 
-where the parameter \[Mu] quantifies the magnitude of agent #2's decrease. Because destructive action has a greater impact than constructive action, \[Mu] > \[Beta]. 
+where the parameter μ quantifies the magnitude of agent #2's decrease. Because destructive action has a greater impact than constructive action, μ>β. 
 
-Note that the law of motion for destructive action is similar to Frederick Lanchester's law of the changing strength of opposing military forces in combat [CITE Wikipedia]. This theory, expressed as a set of differential equations, describes the rate at which the strength of each party diminishes as the conflict continues. An example of the analogous process in our model is:
+Note that the law of motion for destructive action is similar to [Lanchester's laws](https://en.wikipedia.org/wiki/Lanchester%27s_laws) of the changing strength of opposing military forces in combat. This theory, expressed as a set of differential equations, describes the rate at which the strength of each party diminishes as the conflict continues. An example of the analogous process in our model is:
 
 [image]
 
@@ -62,17 +66,17 @@ The variable x used above in the formalization of Axioms 1 and 2 represents the 
 
 [math]
 
-where destructive actions are represented by negative values in the tactic matrix T, and m is either \[Beta], \[Mu], or \[Lambda], as appropriate.
+where destructive actions are represented by negative values in the tactic matrix **T**, and m is either β, μ, or λ, as appropriate.
 
 The equation for the law of motion uses matrix multiplication to update the sizes of all agents at once:
 
 [math]
 
-The \[SmallCircle] operator is the Hadamard product (element-wise matrix multiplication) and M is a multiplier matrix defined as:
+The ∘ operator is the Hadamard product (element-wise matrix multiplication) and **M** is a multiplier matrix defined as:
 
 [math]
 
-To make M a bit more concrete, here's a ternary tactic matrix and its associated multiplier matrix when \[Beta]=2 and \[Mu]=3:
+To make **M** a bit more concrete, here's a ternary tactic matrix and its associated multiplier matrix when β=2 and μ=3:
 
 [image]
 
@@ -84,12 +88,10 @@ One way to implement the law of motion in code is:
 UpdateS[s_, T_] := Ramp[(T*M[T]).s]
 ```
 
-The Ramp function here prevents agent sizes from becoming negative. The multiplier matrix M is determined by:
+The `Ramp` function here prevents agent sizes from becoming negative. The multiplier matrix **M** is determined by:
 
 ```
-M[T_] := Table[
-  Which[i == j, \[Lambda], T[[i, j]] >= 0, \[Beta], True, \[Mu]], {i, 
-   Length[T]}, {j, Length[T]}]
+M[T_] := Table[Which[i == j, λ, T[[i, j]] >= 0, β, True, μ], {i, Length[T]}, {j, Length[T]}]
 ```
 
 The law of motion can be simulated over a number of time steps by applying it iteratively to an initial power structure:
