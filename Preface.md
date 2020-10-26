@@ -1,3 +1,5 @@
+# Preface
+
 I began thinking about the subject matter of this investigation in 2014. I was daydreaming on a beach and started wondering: What happens when a big country and a small country interact with each other? If they were at war, how would that affect their levels of capital? And if they were to cooperate, how much would each grow?
 
 I drew each country as a circle on a sheet of paper: a large one representing a powerful state, and a smaller one representing a weaker state:
