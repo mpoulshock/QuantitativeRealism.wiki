@@ -1,23 +1,25 @@
 # Grand Theories of History and Historical Change
-## Thucydides
 ## Chinese Historiography
 ## Ibn Khaldun
-## Enlightenment Thinkers
-### Hobbes
-### Hegel
-### Kant
-## Marx
 ## Toynbee
-## World Systems Theory
+## Asimov
+# Political Philosophy & the Philosophy of History
+## Aristotle
+## Hobbes
+## Hegel
+## Kant
+## Marx
 # International Relations Theory
 ## Political Realism
 ### Precepts
 ### Historical Development
 ### Claims
+### Measuring Power
 ## Liberalism, etc.
 ## Theories of War
-## Measuring Power
+## World Systems Theory
 # Economics and Network Science
+# Power Structure Analysis
 # Quantitative Realism
 
 ___
