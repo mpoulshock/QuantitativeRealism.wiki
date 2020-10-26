@@ -1,0 +1,418 @@
+* Ackerman, Peter and Jack DuVall. _A Force More Powerful: A Century of Nonviolent Conflict_. Palgrave Macmillan, 2001.
+
+* Allison, Graham. _Destined for War: Can America and China Escape Thucydides's Trap?_ Houghton Mifflin Harcourt, 2017.
+
+* Anderton, Charles H. and John R. Carter. _Principles of Conflict Economics: A Primer for Social Scientists_. Cambridge University Press, 2009.
+
+* Aristotle. _The Politics_. Penguin Classics, 1981.
+
+* Art, Robert J. and Robert L. Jervis. _International Politics: Anarchy, Force, Political Economy, and Decision Making_. Little, Brown, 1985.
+
+* Asimov, Isaac. _Foundation_. Bantam Spectra Books, 1991.
+
+* Asimov, Isaac. _Prelude to Foundation_. Spectra, 2012.
+
+* Axelrod, Robert. _The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration_. Princeton University Press, 1997.
+
+* Axelrod, Robert. _A Model of the Emergence of New Political Actors_, in Nigel Gilbert and Rosaria Conte (eds.), _Artificial Societies: the Computer Simulation of Social Life_. London: University College Press, 1995.
+
+* Axelrod, Robert and D. Scott Bennett. _A Landscape Theory of Aggregation_. British Journal of Political Science, Vol. 23, No. 2, pp. 211-233, 1993.
+
+* Axelrod, Robert. _The Evolution of Cooperation_. Basic Books, 2006.
+
+* Barbieri, Katherine, Omar M. G. Keshk, and Brian Pollins. _TRADING DATA: Evaluating our Assumptions and Coding Rules_. Conflict Management and Peace Science. 26(5): 471-491, 2009. Version 4.0.
+
+* Bates, Robert. _Prosperity and Violence: The Political Economy of Development_. W. W. Norton & Company, 2009.
+
+* Batty, Michael. _The New Science of Cities_. MIT Press, 2013.
+
+* Berle, Adolf A. _Power_. Harcourt, 1969.
+
+* Berlin, Isaiah. _Concepts and Categories_. Princeton University Press, 1999.
+
+* Bonacich, Phillip. _Introduction to Mathematical Sociology_. Princeton University Press, 2012.
+
+* Boo, Katherine. _Behind the Beautiful Forevers: Life, Death, and Hope in a Mumbai Undercity_. Random House, 2014.
+
+* Boot, Max. _The Savage Wars of Peace: Small Wars and the Rise of American Power_. Basic Books, 2014.
+
+* Bramoullé, Yann, Andrea Galeotti, and Brian Rogers. _The Oxford Handbook of the Economics of Networks_. Oxford University Press, 2016.
+
+* Braudel, Fernand. _The Mediterranean and the Mediterranean World in the Age of Philip II_. University of California Press, 1996.
+
+* Braudel, Fernand. _On History_. University of Chicago Press, 1982.
+
+* Bueno de Mesquita, Bruce, and David Lalman. _War and Reason: Domestic and International Imperatives_. Yale University Press, 1994.
+
+* Bueno de Mesquita, Bruce, et al. _The Logic of Political Survival_. MIT Press, 2004.
+
+* Bueno de Mesquita, Bruce and Alastair Smith. _The Dictator's Handbook: Why Bad Behavior is Almost Always Good Politics_. PublicAffairs, 2012.
+
+* Caro, Robert A. _The Years of Lyndon Johnson: Master of the Senate_. Vintage, 2003.
+
+* Caro, Robert A. _The Power Broker: Robert Moses and the Fall of New York_. Vintage, 1975.
+
+* Carr, E.H. _The Twenty Years' Crisis: 1919-1939: An Introduction to the Study of International Relations_. Harper Perennial, 1964.
+
+* Case, James. _Competition: The Birth of a New Science_. Hill and Wang, 2008.
+
+* Césaire, Aimé. _Discourse on Colonialism_. Monthly Review Press, 2001.
+
+* Cederman, Lars-Erik. _Emergent Actors in World Politics: How States & Nations Develop & Dissolve_. Princeton University Press, 1997.
+
+* Chagnon, Napoleon A. _Noble Savages: My Life Among Two Dangerous Tribes -- the Yanomamo and the Anthropologists_. Simon & Schuster, 2014.
+
+* Chang, Chin-Lung. _A Measure of National Power_. Available at www.analytickecentrum.cz/upload/soubor/original/measure-power.pdf.
+
+* Chomsky, Noam. _Manufacturing Consent: The Political Economy of the Mass Media_. Pantheon, 2002.
+
+* Chomsky, Noam. _Understanding Power: The Indispensable Chomsky_. The New Press, 2002.
+
+* Churchman, David. _Why We Fight: The Origins, Nature, and Management of Human Conflict_. UPA, 2013.
+
+* Cioffi-Revilla, Claudio. _The Long-Range Analysis of War_. Journal of Interdisciplinary History, Vol. 21, No. 4 (Spring 1991), pp. 603-629.
+
+* Clark, Christopher. _The Sleepwalkers: How Europe Went to War in 1914_. Harper Perennial, 2014.
+
+* Coll, Steve. _Directorate S: The CIA and America's Secret Wars in Afghanistan and Pakistan_. Penguin Books, 2019.
+
+* Coulomb, Fanny. _Economic Theories of Peace and War_. Routledge, 2004.
+
+* Dale, Stephen Frederic. _The Orange Trees of Marrakesh: Ibn Khaldun and the Science of Man_. Harvard University Press, 2015.
+
+* Davies, Norman. _Europe: A History_. Harper Perennial, 1998.
+
+* Demange, Gabrielle and Myrna Wooders. _Group Formation in Economics: Networks, Clubs, and Coalitions_. Cambridge University Press, 2012.
+
+* de Jouvenel, Bertrand. _On Power: The Natural History of Its Growth_. Liberty Fund, Inc., 1993.
+
+* de Waal, Frans. _Chimpanzee Politics: Power and Sex among Apes_. Johns Hopkins University Press, 2007.
+
+* Debeck, Charles. _The Correlates of Cyber Warfare: A database for the modern era_. Graduate Theses and Dissertations, 12062, 2011. https://lib.dr.iastate.edu/etd/12062.
+
+* Diamond, Jared. _Collapse: How Societies Choose to Fail or Succeed_. Penguin Books, 2011.
+
+* Diamond, Jared. _Guns, Germs, and Steel: The Fates of Human Societies_. W. W. Norton & Company, 2017.
+
+* DiAngelo, Robin. _White Fragility: Why It's So Hard for White People to Talk about Racism_. Beacon Press, 2018.
+
+* Domhoff, William G. _The Corporate Rich and the Power Elite in the Twentieth Century_. Routledge, 2017.
+
+* Domhoff, William G. _Studying the Power Elite: Fifty Years of Who Rules America?_. Routledge, 2019.
+
+* Douglass, Frederick. _My Bondage and My Freedom_. Penguin Classics, 2003.
+
+* Doyle, Michael W. _Empires_. Cornell University Press, 1986.
+
+* Easley, David and Jon Kleinberg. _Networks, Crowds, and Markets: Reasoning about a Highly Connected World_. Cambridge University Press, 2010.
+
+* East, W. Gordon. _The Geography Behind History_. W. W. Norton & Company, 1999.
+
+* Elkins, Caroline. _Imperial Reckoning: The Untold Story of Britain's Gulag in Kenya_. Holt Paperbacks, 2005.
+
+* Ellsberg, Daniel. _The Doomsday Machine: Confessions of a Nuclear War Planner_. Bloomsbury Publishing, 2018.
+
+* Erickson, Paul. _The World the Game Theorists Made_. University of Chicago Press, 2015.
+
+* Evans, Richard J. _In Defense of History_. W. W. Norton & Company, 2000.
+
+* Fanon, Frantz. _Wretched of the Earth_. Grove Press, 2005.
+
+* Ferguson, Niall. _The Square and the Tower: Networks, Hierarchies, and the Struggle for Global Power_. Pengin Books, 2019.
+
+* Ferguson, Yale H. and Richard W. Mansbach. _The Elusive Quest Continues: Theory and Global Politics_. Prentice Hall, 2002.
+
+* Flint, Colin and Peter Taylor. _Political Geography: World-Economy, Nation-State and Locality_. Prentice Hall, 1999.
+
+* Fogel, David. _Blondie24: Playing at the Edge of AI_. Morgan Kaufmann, 2001.
+
+* Fossey, Dian. _Gorillas in the Mist_. Mariner Books, 2000.
+
+* Foucault, Michel. _Power/Knowledge: Selected Interviews & Other Writings, 1972-1977_. Vintage Books, 1980.
+
+* Freeden, Michael. _Ideology: A Very Short Introduction_. Oxford University Press, 2003.
+
+* Frijters, Paul and Gigi Foster. _An Economic Theory of Greed, Love, Groups, and Networks_. Cambridge University Press, 2013.
+
+* Fukuyama, Francis. _Political Order and Political Decay: From the Industrial Revolution to the Globalization of Democracy_. Farrar, Straus and Giroux, 2015.
+
+* Fukuyama, Francis. _The Origins of Political Order_. Farrar, Straus and Giroux, 2012.
+
+* Fukuyama, Francis. _The End of History and the Last Man_. Free Press, 2006.
+
+* Galbraith, John Kenneth. _The Anatomy of Power_. Houghton Mifflin Harcourt, 1983.
+
+* Gewen, Barry. _The Inevitability of Tragedy: Henry Kissinger and His World_. W. W. Norton & Company, 2020.
+
+* Gibbon, Edward. _The Decline and Fall of the Roman Empire_. Modern Library, 2003.
+
+* Gibler, Douglas M. _International military alliances, 1648-2008_. CQ Press, 2009. Version 4.1.
+
+* Gilpin, Robert. _War and Change in World Politics_. Cambridge University Press, 1983.
+
+* Gilpin, Robert. _Global Political Economy: Understanding the International Economic Order_. Princeton University Press, 2001.
+
+* Gintis, Herbert. _The Bounds of Reason: Game Theory and the Unification of the Behavioral Sciences_. Princeton University Press, 2014.
+
+* Glaser, Charles. _Rational Theory of International Politics: The Logic of Competition and Cooperation_. Princeton University Press, 2010.
+
+* Gordon, Deborah. _Ants at Work: How an Insect Society is Organized_. Free Press, 2011.
+
+* Graeber, David. _Debt: The First 5,000 Years_. Melville House, 2012.
+
+* Green, Anna and Kathleen Troup. _The Houses of History: A Critical Reader in 20th Century History and Theory_. New York University Press, 1999.
+
+* Groen, Andrew. _Empires of EVE: A History of the Great Wars of EVE Online_.
+
+* Harper, Kyle. _The Fate of Rome: Climate, Disease, and the End of an Empire_. Princeton University Press, 2019.
+
+* Hedges, Chris. _War is a Force that Gives Us Meaning_. PublicAffairs, 2014.
+
+* Hegel, Georg Wilhelm Friedrich. _Introduction to the Philosophy of History_. Hackett Publishing Co., 1988.
+
+* Herodotus and Robert Strassler. _The Landmark Herodotus: The Histories_. Anchor Books, 2009.
+
+* Hibbing, John R., Kevin B. Smith, and John R. Alford. _Predisposed: Liberals, Conservatives, and the Biology of Political Differences_. Routledge, 2013.
+
+* Hirschman, Albert O. _National Power and the Structure of Foreign Trade_. University of California Press, 1981.
+
+* Hobbes, Thomas. _Leviathan_. Penguin Classics, 1982.
+
+* Homer-Dixon, Thomas F. _Environment, Scarcity, and Violence_. Princeton University Press, 2001.
+
+* Hughes-Warrington, Marnie. _Fifty Key Thinkers on History_. Routledge, 2014.
+
+* Huremovic, Kenan. _Rent Seeking and Power Hierarchies: A Noncooperative Model of Network Formation with Antagonistic Links_. FEEM Working Paper No. 45.2014, 2014.
+
+* Isaacson, Walter. _Kissinger: A Biography_. Simon & Schuster, 2005.
+
+* Ibn Khaldun. _The Muqaddimah: An Introduction to History_. Princeton University Press, 2015.
+
+* Immerwahr, Daniel. _How to Hide an Empire: A History of the Greater United States_. Farrar, Straus and Giroux, 2019.
+
+* Jackson, Matthew O. _Social and Economic Networks_. Princeton University Press, 2010.
+
+* Jervis, Robert. _Hans Morgenthau, Realism, and the Scientific Study of International Politics_. Social Research, Vol. 61, No. 4, 1994.
+
+* Josephus. _The Jewish Wars_. Penguin Classics, 1984.
+
+* Kagan, Donald. _The Fall of the Athenian Empire_. Cornell University Press, 1991.
+
+* Kagan, Donald. _The Peloponnesian War_. Penguin Books, 2004.
+
+* Kalyvas, Stathis N. _The Logic of Violence in Civil War_. Cambridge University Press, 2006.
+
+* Kaplan, Morton. _System and Process in International Politics_. Wiley, 1957.
+
+* Keay, John. _China: A History_. Basic Books, 2011.
+
+* Keltner, Dacher. _The Power Paradox: How We Gain and Lose Influence_. Penguin Books, 2017.
+
+* Keohane, Robert. _Neorealism and Its Critics_. Columbia University Press, 1986.
+
+* Keohane, Robert. _After Hegemony: Cooperation and Discord in the World Political Economy_. Princeton University Press, 2005.
+
+* Kershaw, Ian. _Hitler: A Biography_. W. W. Norton & Company, 2010.
+
+* Khanna, Parag. _Connectography: Mapping the Future of Global Civilization_. Random House, 2016.
+
+* Kissinger, Henry. _Diplomacy_. Simon & Schuster, 1995.
+
+* Kissinger, Henry. _On China_. Penguin Books, 2012.
+
+* Kissinger, Henry. _World Order_. Penguin Books, 2015.
+
+* Klare, Michael. _Resource Wars: The New Landscape of Global Conflict_. Holt Paperbacks, 2002.
+
+* Kinne, Brandon J. _The Defense Cooperation Dataset (DCAD)_. The Journal of Conflict Resolution (forthcoming). 
+
+* Krakauer, David C., John Gaddis, and Kenneth Pomeranz. _History, Big History, and Metahistory_. CreateSpace Independent Publishing Platform, 2017.
+
+* Krasner, Stephen D. _Sovereignty: Organized Hypocrisy_. Princeton University Press, 1999.
+
+* Laine, James W. _Meta-Religion: Religion and Power in World History_. University of California Press, 2015.
+
+* Lepenies, Philipp. _The Power of a Single Number: A Political History of GDP_. Columbia University Press, 2016,
+
+* Liska, George. _The Ways of Power: Pattern and Meaning in World Politics_. Blackwell Publishers, 1990.
+
+* Luce, R. Duncan and Howard Raiffa. _Games and Decisions: Introduction and Critical Survey_. Dover Publications, 1989.
+
+* Luttwak, Edward M. _The Grand Strategy of the Byzantine Empire_. Belknap Press, 2011.
+
+* Machiavelli, Niccolò and Peter Constantine. _The Essential Writings of Machiavelli_. Modern Library, 2007.
+
+* Madison, James. _The Federalist Papers_. Signet, 2003.
+
+* Maestripieri, Dario. _Macachiavellian Intelligence: How Rhesus Macaques and Humans Have Conquered the World_. University of Chicago Press, 2007.
+
+* MacQuarrie, Kim. _The Last Days of the Incas_. Simon & Schuster, 2008.
+
+* Malcolm, Noel. _Kosovo: A Short History_. Harper Perennial, 1999.
+
+* Malthus, Thomas. _An Essay on the Principle of Population and Other Writings_. Penguin Classics, 2015.
+
+* Mandela, Nelson. _Long Walk to Freedom_. Back Bay Books, 1995.
+
+* Mann, Charles. _1491: New Revelations about the Americas before Columbus_. Vintage Books, 2006.
+
+* Mann, Charles. _1493: Uncovering the New World Columbus Created_. Vintage Books, 2012.
+
+* Mayer, Jane. _Dark Money: The Hidden History of the Billionaires Behind the Rise of the Radical Right_. Anchor, 2017.
+
+* Martin, Philippe, Thierry Mayer, and Mathias Thoenig. _Make Trade Not War_. Review of Economic Studies 75, 2008, pp. 865-900.
+
+* McCain, Roger. _Game Theory: A Nontechnical Introduction to the Analysis of Strategy_. World Scientific Publishing, 2014.
+
+* McNeill, William H. _Plagues and Peoples_. Anchor, 1976.
+
+* McNeill, William H. _Arnold J. Toynbee: A Life_. Oxford University Press, 1990.
+
+* Mearsheimer, John. _The Tragedy of Great Power Politics_. W. W. Norton & Company, 2014.
+
+* Mearsheimer, John. _The Great Delusion: Liberal Dreams and International Reality_. Yale University Press, 2018.
+
+* Memmi, Albert. _The Colonizer and the Colonized_. Beacon Press, 1991.
+
+* Minnis, Jack. _The Care and Feeding of Power Structures_. New England Free Press, 1965. Available at https://www.crmvet.org/docs/65_minnis_power-r.pdf.
+
+* Morgenthau, Hans. _Politics Among Nations: The Struggle for Power and Peace_. Knopf, 1954.
+
+* Morris, Benny. _Righteous Victims: A History of the Zionist-Arab Conflict, 1881-2001_. Vintage, 2001.
+
+* Morris, Ian. _Why the West Rules - For Now: The Patterns of History and What They Reveal about the Future_. Picador, 2011.
+
+* Mosca, Gaetano. _What is Mafia?_ M&J Publishing House, 2019.
+
+* Naim, Moises. _The End of Power: From Boardrooms to Battlefields and Churches to States, Why Being in Charge Isn't What It Used to Be._ Basic Books, 2014.
+
+* Paine, Lincoln. _The Sea and Civilization: A Maritime History of the World_. Vintage, 2015.
+
+* Piketty, Thomas. _Capital in the Twenty-First Century_. Belknap Press, 2014.
+
+* Pilisuk, Marc and Jennifer Achord Rountree. _The Hidden Structure of Violence: Who Benefits from Global Violence and War_. Monthly Review Press, 2015.
+
+* Pinker, Steven. _The Better Angels of Our Nature: Why Violence Has Declined_. Penguin Books, 2012.
+
+* Polybius. _The Rise of the Roman Empire_. Penguin Classics, 1980.
+
+* Popper, Karl. _The Poverty of Historicism_. Routledge, 2002.
+
+* Poulshock, Michael. _An Abstract Model of Historical Processes_. Cliodynamics: The Journal of Quantitative History and Cultural Evolution, issue 8(1), 2017.
+
+* Poundstone, William. _The Prisoner's Dilemma: John von Neumann, Game Theory, and the Puzzle of the Bomb_. Anchor, 1993.
+
+* Powell, Robert. _Absolute and Relative Gains in International Relations Theory_. The American Political Science Review, Vol. 85, No. 4, 1991, pp. 1303-1320.
+
+* Rapoport, Anatol. _N-Person Game Theory: Concepts and Applications_. Dover Publications, 2013.
+
+* Rashevsky, Nicholas. _Looking at History Through Mathematics_. MIT Press, 1968.
+
+* Reus-Smit, Christian, and Duncan Snidal. _The Oxford Handbook of International Relations_. Oxford University Press, 2010.
+
+* Reynolds, Julia. _Blood in the Fields: Ten Years Inside California's Nuestra Familia Gang_. Chicago Review Press, 2017.
+
+* Rich, Nathaniel. _Losing Earth: A Recent History_. MCD, 2019.
+
+* Roberts, J. M. and Odd Arne Westad. _The Penguin History of the World_. Penguin Books, 2014.
+
+* Rodrik, Dani. _Economics Rules: The Rights and Wrongs of the Dismal Science_. W. W. Norton & Company, 2016.
+
+* Roehner, Bertrand M. and Tony Syme. _Pattern and Repertoire in History_. Harvard University Press, 2002.
+
+* Russell, Bertrand. _Power: A New Social Analysis_. Routledge, 2004.
+
+* Ryan, Alan. _On Politics: A History of Political Thought (Vols. 1-2)_. Liveright Publishing Corp., 2012.
+
+* Samuelson, Paul. _Foundations of Economic Analysis_. Harvard University Press, 1983.
+
+* Sanger, David. _The Perfect Weapon: War, Sabotage, and Fear in the Cyber Age_. Crown, 2018.
+
+* Sarkees, Meredith Reid and Frank Wayman. _Resort to War: 1816 - 2007_. Washington DC: CQ Press, 2010. Version 4.0.
+
+* Scheidel, Walter. _The Shape of the Roman World_. Journal of Roman Archaeology 27, 2014.
+
+* Schelling, Thomas. _Micromotives and Macrobehavior_. W. W. Norton & Company, 2006.
+
+* Schlefer, Jonathan. _The Assumptions Economists Make_. Belknap Press, 2012.
+
+* Schroeder, Paul. _Historical Reality vs. Neo-Realist Theory_. International Security, Vol. 19, No. 1, 1994, pp. 108-148.
+
+* Singer, J. David, Stuart Bremer, and John Stuckey. _Capability Distribution, Uncertainty, and Major Power War, 1820-1965_. in Bruce Russett (ed), _Peace, War, and Numbers_, Beverly Hills: Sage, 1972, pp. 19-48. Version 5.0.
+
+* Scott, John. _Power_. Polity, 2002.
+
+* Sheehan, Michael. _Balance of Power: History & Theory_. Routledge, 1995.
+
+* Smil, Vaclav. _Energy and Civilization: A History_. MIT Press, 2018.
+
+* Smith, Michael Joseph. _Realist Thought from Weber to Kissinger_. Louisiana State University Press, 1990.
+
+* Spanier, John W. and Robert L. Wendzel. _Games Nations Play_. Congressional Quarterly, 1996.
+
+* Squazzoni, Flaminio. _Agent-Based Computational Sociology_. Wiley, 2012.
+
+* Tellis, Ashley J., et al. _Measuring National Power in the Postindustrial Age_. RAND Corporation, 2000.
+
+* Tellis, Ashley J. _Reconstructing Political Realism: The Long March to Scientific Theory_. Security Studies, Vol. 5, No. 2, 1995, pp. 3-94.
+
+* Thompson, Nato. _Culture as Weapon: The Art of Influence in Everyday Life_. Melville House, 2017.
+
+* Thucydides. _History of the Peloponnesian War_. Penguin Classics, 1954.
+
+* Tolstoy, Leo. _War and Peace_. Vintage, 2008.
+
+* Toynbee, Arnold. _A Study of History: Abridgement of Volumes I-X_. Oxford University Press, 1987.
+
+* Treverton, Gregory F. and Seth G. Jones. _Measuring National Power_. RAND National Security Research Division, 2005. Available at www.rand.org/ content/dam/rand/pubs/conf_proceedings/2005/RAND_CF215.pdf.
+
+* Trouillot, Michel-Rolp. _Silencing the Past: Power and the Production of History_. Beacon Press, 2015.
+
+* Turchin, Peter,  et al. _Seshat: The Global History Databank_. Cliodynamics 6(1): 77-107, 2015. https://doi.org/10.21237/C7clio6127917.
+
+* Turchin, Peter. _War and Peace and War: The Rise and Fall of Empires_. Plume, 2007.
+
+* Vahabi, Mehrdad. _The Political Economy of Destructive Power_. Edward Elgar Pub, 2004.
+
+* Vasquez, John A. and Colin Elman. _Realism and the Balancing of Power: A New Debate_. Pearson, 2002.
+
+* Venkatesh, Sudhir. _Gang Leader for a Day: A Rogue Sociologist Takes to the Streets_. Penguin Books, 2008.
+
+* Victor, Jennifer Nicholl, et al. _The Oxford Handbook of Political Networks_. Oxford University Press, 2017.
+
+* Wachsmann, Nikolaus. _KL: A History of the Nazi Concentration Camps_. Farrar, Straus and Giroux, 2016.
+
+* Wallerstein, Immanuel. _World-Systems Analysis: An Introduction_. Duke University Press, 2008.
+
+* Waltz, Kenneth. _Theory of International Politics_. McGraw-Hill, 1979.
+
+* Ward, Colin. _Anarchism: A Very Short Introduction_. Oxford University Press, 2004.
+
+* Wärneryd, Karl (ed.). _The Economics of Conflict: Theory and Empirical Evidence_. MIT Press, 2014.
+
+* Weatherford, Jack. _Genghis Khan and the Making of the Modern World_. Broadway Books, 2005.
+
+* West, Geoffrey. _Scale: The Universal Laws of Life, Growth, and Death in Organisms, Cities, and Companies_. Penguin Books, 2018.
+
+* Wilson, Edward O. _On Human Nature_. Harvard University Press, 2004.
+
+* Wilson, Edward O. _Sociobiology: The New Synthesis_. Belknap Press, 2000.
+
+* Wohlforth, William C. (et al). _Testing Balance-of-Power Theory in World History_. European Journal of International Relations, Vol. 13(2), 2007, pp. 155-185.
+
+* Woodruff, William. _The Struggle for World Power, 1500-1980_. Palgrave Macmillan, 1981.
+
+* Wright, Lawrence. _The Looming Tower: Al-Qaeda and the Road to 9/11_. Vintage, 2007.
+
+* Wright, Robert. _Nonzero: The Logic of Human Destiny_. Vintage, 2001.
+
+* Yergin, Daniel. _The Prize: The Epic Quest for Oil, Money & Power_. Free Press, 2008.
+
+* Zakaria, Fareed. _The Post-American World: Release 2.0_. W. W. Norton & Company, 2012.
+
+* Zagorin, Perez. _Thucydides: An Introduction for the Common Reader_. Princeton University Press, 2008.
+
+* Zeev Maoz, Paul L. Johnson, Jasper Kaplan, Fiona Ogunkoya, and Aaron Shreve. _The Dyadic Militarized Interstate Disputes (MIDs) Dataset: Logic, Characteristics, and Comparisons to Alternative Datasets_. Journal of Conflict Resolution, 2018, DOI: journals.sagepub.com/ doi/full/10.1177/0022002718784158. Version 4.3.
+
+* Zinn, Howard. _A People's History of the United States_. HarperCollins, 1995.
+
