@@ -35,7 +35,16 @@ ModifiedHHI[s_] := Total[s^2]
 
 In other words, if we square a normalized size vector and then total it, the result is a summary of the number of large agents in a given power structure. The table below shows the modified HHI for a few simple size vectors:
 
-[table]
+| s | ModifiedHHI |
+| --- | --- |
+| `{1}` | 1 |
+| `{1, 1}` | 2 |
+| `{1, 0.2}` | 1.04 |
+| `{1, 1, 1}` | 3 |
+| `{1, 0.5, 0.5}` | 1.5 |
+| `{1, 0.1, 0.1}` | 1.02 |
+| `{1, 0.75, 0.2}` | 1.6 |
+| `{1, 1, 0.05, 0.05}` | 2 |
 
 As indicated, this is a simple way to get an objective count of the number of great powers. 
 
