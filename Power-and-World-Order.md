@@ -57,8 +57,6 @@ Quantitative realism seeks to answer the following question: If we had a set of 
 
 The diagram above is an abstract **power structure**. The solid lines represent cooperation and dashed lines indicate conflict. The larger the node, the more powerful that agent is. 
 
-This repository sets forth a theory of power structures: how they work, what logic underlies them, and what relevance they have to world order and historical change. It uses the Wolfram Language (formerly Mathematica), with some functions replicated in C++. The code snippets in this wiki strive for clarity. They will execute, but they're not particularly fast and they don't handle edge cases. The code repository contains a more robust implementation.
-
 # On Abstract Models
 
 Quantitative realism is abstract, a deliberate over-simplification. It leaves out numerous features of the real world that determine the course of human events. It says nothing about institutions, technology, culture, ideology, religion, the environment, climate, race, justice, economics, personality, and disease. It ignores these and other factors, focusing its attention exclusively on the behavior of a single variable: power.
@@ -73,4 +71,4 @@ Power struggles are a ubiquitous feature of the social world and, regardless of 
 
 ___
 
-Next page: [[Prior Work]]
+Next page: [[This Project]]
