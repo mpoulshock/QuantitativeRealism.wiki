@@ -24,6 +24,8 @@
 1. **Results and Discussion**
    1. [[Abstract Results]]
    1. [[Historical Modeling]]
+      1. [[General Modeling Considerations]]
+      1. [[World War II]]
    1. [[The World Power Structure]]
 1. **Conclusions**
    1. [[Tentative Conclusions]]
