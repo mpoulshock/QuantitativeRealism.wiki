@@ -3,6 +3,7 @@
    1. [[Preface]]
    1. [[Power and World Order]]
    1. [[Prior Work]]
+   1. [[Research Questions]]
 1. **Methods**
    1. [[Conceptual Foundations]]
       1. [[Definitions]]
@@ -31,5 +32,5 @@
    1. [[Tentative Conclusions]]
 1. **Supporting Material**
    1. [[References]]
-   1. [[Data]]
-   1. [[Research Statement]]
+   1. [[Data Sources]]
+   1. [[Notable Books]]
