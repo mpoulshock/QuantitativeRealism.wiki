@@ -173,7 +173,55 @@ PrinceRank can account for the basic incentive patterns of revolution: agents wi
 
 # Divide and Rule
 
+Divide and rule, also known as divide and conquer, is a classic strategy of political control. It entails breaking up larger concentrations of power by sparking rivalries and preventing smaller agents from linking up. In quantitative realism, an agent can't interfere directly with the relationship of two other parties, and it can't create dissension by spreading lies, as there are simply no mechanisms in the model to accomplish that. However, agents can nonetheless choose tactics that use rewards and punishments to break up rival coalitions.
+
+What kind of opposing coalition would an agent would prefer to deal with? As the figure below illustrates, agents would generally prefer a group of rivals to be divided by infighting rather than unified against it, all else being equal:
+
+[image]
+
+Assuming that an agent finds itself in a situation like the one on the left, how might it attempt to turn it into one more like that on the right? One possibility is to introduce discord into the coalition by attacking some members and co-opting others. This strategy can imbalance relationships, triggering waves of strife and punishment within the coalition, because the co-opted agents have an incentive to turn on each other.
+
+Let's examine the simplest possible case of divide and rule. Suppose that agents #2 and #3 have an alliance, and that agent #1 is stronger and excluded from it (t=1):
+
+[image]
+
+Agent #1 commences divide and rule operations by co-opting agent #2 and attacking #3 (t=2). Agent #2 then has to choose between two outcomes: remain with #3 and be attacked by #2 (t=3a), or betray #2 and align with #1 (t=3b). As agent #2's PrinceRank indicates, the latter option is preferred, enabling #1 to accomplish its objective of fracturing the opposition.
+
+In the example shown, the agent carrying out divide and rule (#1) used a combination of positive and negative tactics. However, divide and rule can also be more subtle, entailing various kinds of differential treatment among similarly situated agents, as well as flip-flopping between temporary favorites. Agents can also use divide and rule to exploit existing divisions within an opposing coalition, causing other members to get sucked into the fray and diverting destructive power away from the instigating agent.
+
+Even though we've glossed over some of the finer points — for example, the sizes of the agents here do not change at the various time steps — it should be evident that PrinceRank helps illuminate the essential logic underlying divide and rule: both the preference structure that motivates it and the mechanism of its attainment. We will delve deeper into this theme in the next chapter.
+
 # Competing Alliances
+
+Most of the examples I have given thus far have involved hierarchical power structures, even if some of them had been undergoing processes of degeneracy. But multiple hierarchies often coexist together in a single system, forming alliances that sit in potential competition. For example, each of the three power structures below depicts multiple alliances in what are arguably bipolar worlds:
+
+[image]
+
+PrinceRank still manages to reasonably reflect each agent's level of satisfaction in these structures.
+
+Hegemonic agents do not like when their tributary states have positive relationships with other powerful agents. They prefer that tribute be given exclusively to them. For example:
+
+[image]
+
+Here the focal agent's PrinceRank declines when one of its tributaries also pays allegiance to a rival power.
+
+Given this hegemonic preference for exclusivity of tribute, weaker members of a multipolar system are often faced with a choice of which major power to align with. In the scenarios below, the focal agent can choose between joining either of two alliances:
+
+[image]
+
+The variations in PrinceRank show that each hegemon would prefer that the focal agent join its gang. For them, every alternate alignment is a double loss: less power for themselves, and more power for a competitor. In the example given, it would be better for the focal agent to align with the alliance on the left. However, the choice might be different if the major power on the right were significantly stronger.
+
+The international relations literature often refers to idiomatic behavior such as balancing, bandwagoning, and buck-passing. Balancing is a broad term that seems to refer to any conduct that attempts to reestablish a balance of power. It could involve shifting alliances to oppose an aggressor state, direct confrontation with an aggressor, internal strengthening, or some sort of signaling. The term bandwagoning is used to describe situations where a weaker state joins with an aggressor, rather than helping to balance against it. And buck-passing is when a state gets another state to do the balancing, either by providing it with support or, more commonly, by doing nothing, i.e. "passing the buck."
+
+Balancing, bandwagoning, and buck-passing can all be represented in the context of abstract power structures. Consider a scenario in which there is one hierarchy, led by the focal agent, and a separate, rival structure:
+
+[image]
+
+The question is what options the focal agent has for containing its large rival in the southeast. Balancing here can be construed in two different ways: as the initiation of aggression to cut down a rival, or as the formation of an alliance that counterbalances the rival by building strength. Bandwagoning and buck-passing are also depicted below:
+
+[image]
+
+Even without a full game tree to help us reason through this situation, PrinceRank exposes the preferences of the relevant parties to help us understand what outcomes are possible and mutually desirable.
 
 # Latent Tension
 
