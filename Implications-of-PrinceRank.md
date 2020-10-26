@@ -96,9 +96,80 @@ The power structures above all have the same size. Here's how PrinceRank is asse
 
 # Hierarchy
 
+As is evident from an agent's ideal power structure and from the triadic preferences just shown, agents have strong affinities for hierarchy \[LongDash] specifically, hierarchies in which they are the hub. A full account of hierarchy formation will have to wait until the next chapter, when we analyze the dynamics of genuine game play. But even at this stage we can get a sense of how PrinceRank creates a gradient towards hierarchical structures.
+
+Why do hierarchical and tributary relations form in the first place? When one agent is significantly more powerful than another, and the flow of mutual power balanced such that the stronger agent gets an even or disproportionate benefit out of the relationship, the stronger agent need not be threatened by the growth of the weaker one. From the perspective of the weaker agent, it's better to pay tribute than to be unaffiliated and unprotected, particularly when resistance to the hegemon is futile. Under such circumstances, a cooperative tributary relationship is preferable to both parties.
+
+For example, the power structures below show two possible outcomes for the focal agent. It can join the hierarchy as a tributary state (left) or it can go it alone (right):
+
+[image]
+
+It is obviously in the hub (hegemonic) agent's interest for the focal agent to join. It is also in the focal agent's interest, as indicated by the slight increase in its PrinceRank. This is typical of the mutual incentives that lead to the creation of hierarchies.
+
+Another, presumably related, structural factor that pushes systems towards hierarchies is that, all else being equal, a hierarchy maximizes the total PrinceRank in a system. Consider the following power structures, which all have the size vector `{1, 1, 1, 1, 1}`:
+
+[image]
+
+The hierarchy, far left, has the highest total PrinceRank out of the examples given. In my experimentation, I have yet to find an exception, although I cannot offer proof that this is universally true. I assume that the reason for this phenomenon is that a hub agent is rewarded with so much PrinceRank that it carries the total to an extreme. Regardless, if PrinceRank is equated with well-being, then a hierarchical structure is the topology that maximize's the population's well-being — setting aside the question of whether that well-being is distributed equitably, which it clearly is not.
+
 # Maintaining Hierarchy
 
+Since at least Machiavelli, one strand of realist thought has concerned itself with the maintenance of hierarchy. The idea is that a hegemonic agent at the epicenter of a hierarchy must be vigilant about maintaining its position against possible rivals, and it must discipline coalition members in order to maintain supremacy. As PrinceRank indicates, hub agents don't like when their tributary states are attacked by third parties:
+
+[image]
+
+As shown above, the hegemon's PrinceRank decreases in the scenario on the right, in which one of its sources of power is being diminished. This aligns with our natural expectations.
+
+Under some circumstances, PrinceRank suggests that it is in a hegemon's interest to defend its tributary states against this kind of attack. Imagine that the focal agent has to choose among the following three scenarios:
+
+[image]
+
+The focal agent does best when attacking the bottom agent, which is attacking the focal agent's ally. However, I do not want to create the impression that this kind of retaliation is reflexive or even common. It is a complicated topic that we'll revisit in the next chapter on dynamic behavior, as these situations require the parties to play out the game tree and foresee the consequences of their potential actions.
+Not only does PrinceRank sometimes show an incentive for a powerful state to protect its tributaries, it can also highlight incentives for tributary states to join in the powerful state's campaigns against third parties. For example, in the sequence below, at the first time step, agents #1 and #2 are aligned but they have conflicting policies towards agent #3. At the next time step, agent #2 is faced with a choice: continue its alliance with #3 and lose support from #1 (t=2a), or harmonize its foreign policy with agent #1 (t=2b).
+
+[image]
+
+PrinceRank shows that agent #1's threat of time branch 2a has the potential to coerce agent #2 into time branch 2b.
+
+The above examples suggest that, under certain conditions, tributary relations can create a kind of mutual defense arrangement in which a strong state defends a weak one to protect its supply of power, and the weak acts as a mercenary to the strong. Again, we will form a more comprehensive view of such dynamics in the next chapter. The point here is that PrinceRank sheds light on the mechanics of hierarchy maintenance, and more generally that it can be used as a way for agents to explore alternative courses of action.
+
+Given a hub-and-spoke structure dominated by a powerful agent (below left), two general challenges present themselves to the leader: coalition members fighting with each other (below center) and coalition members colluding with each other (below right). 
+
+[image]
+
+Infighting is a problem because it drains the system of constructive power that would otherwise enrich the hegemon, and collusion is a problem because it threatens the hegemon with the rise of an alternate power center. PrinceRank shows that such behavior is generally displeasing to hegemonic agents, as indicated by the focal agent's color shift above.
+
+The hegemon facing infighting or collusion will have to apply carrots and sticks to correct these situations, such as by temporarily withholding support from the offending parties or by inflicting punishment. On the other hand, a hegemon may not mind infighting if it serves to weaken potential rivals, as shown here:
+
+[image]
+
+The focal agent's PrinceRank is slightly higher in the structure on the right, where the infighting is occurring.
+
 # Rebellion
+
+The desire to rebel against a power structure, and the converse desire of powerful agents to resist disturbance, forms a theme that permeates all of history. The representation of those desires in the context of quantitative realism is straightforward, and PrinceRank reflects the kinds of incentives that one would naturally expect to see.
+
+Consider the sequence below. The canonical starting point is a hub dominated by a powerful agent (t=1). Rebellions are only successful when a critical mass of agents act in concert to overthrow the powerful, and the subsequent time steps show how the preferences of the various parties change as more agents participate in the revolt. The PrinceRank of the focal (hub) agent plummets as more agents join the fray (t=2, 3, 4).
+
+[image]
+
+PrinceRank also reflects the preference of agents to free ride on other's aggression. For example, the PrinceRank of those who don't rebel at t=3 is higher than it would be if no one had rebelled at all (t=1), though this is not distinguishable in the diagrams. Those non-rebelling agents reap the benefits of the fight without incurring any of its costs. Moreover, the PrinceRank of those who do rebel is generally lower than it would have been had they not rebelled at all, reflecting the reality that there's a cost to rebelling. Part of the calculus of revolution is for agents to determine whether those short-term costs are worth taking in light of the probability of overall success.
+
+The PrinceRank of a rebel goes up when more agents rebel along with it, because the hegemon then has to fight on multiple fronts and weakens more quickly. In the examples above, the largest rebel benefits the most when everyone rebels. Not only is its PrinceRank higher than that of all the other agents (above, at t=4), including the soon-to-be former hegemon, it is also higher than it was in the original, hierarchical power structure. This "beta" agent is the only one who would ultimately prefer a full rebellion.
+
+PrinceRank shows that rebels sometimes have an incentive to cooperate with each other. For example, even though one can't discern it in the image below, the smaller agents have incentives to support the beta agent as a counterbalance to the hegemon:
+
+[image]
+
+Notice also how the focal agent is unhappy about this support, for two reasons: it bolsters a rival and it diverts power that would otherwise be allocated to the hegemon. These arrangements are likely to be short-lived if the hegemon has the ability to quell the uprising and reimpose order, and it seems natural that a threatened hegemon would want to fight back. However, the hegemon could also increase the amount power allocated to the disgruntled agents, essentially buying their loyalty.
+
+The final stage of a successful rebellion or revolution is when a new political order is established. Suppose we play out the initial scenario, with all of the agents rebelling simultaneously (t=4,5):
+
+[image]
+
+After the hegemon is defeated (t=5), the victors form a new hierarchy (t=6). In this particular example, all of the rebels end up with a higher PrinceRank than they did when the revolution began, despite the fact they they have all been diminished in absolute size. This is because they have eliminated agent the original hegemon, a giant who was dominating them.
+
+PrinceRank can account for the basic incentive patterns of revolution: agents willing to absorb the short-term pain of fighting in order to achieve the long-term benefits of a newly balanced order, and established powers that struggle to maintain the status quo.
 
 # Divide and Rule
 
