@@ -225,11 +225,68 @@ Even without a full game tree to help us reason through this situation, PrinceRa
 
 # Latent Tension
 
+Some power structures have intrinsic stress due to the incentives of certain agents to initiate conflict. We can explore this latent tension by looking at power structures in which there is no active conflict, but where PrinceRank suggests that a party has an incentive to start one. 
+
+Consider the following power structure, in which the great powers that have a slight size difference:
+
+[image]
+
+At the next time step, they can form one of the three possible ternary relationships:
+
+[image]
+
+PrinceRank suggests that the focal agent can improve its position at t=2 by instigating a fight with the other great power, which is slightly weaker. It doesn't matter that the other agent's PrinceRank is lowest in this scenario, because of Heuristic 1: if one agent wants to fight, a fight will occur. Accordingly, the power structure at t=1 has a latent tendency for great power conflict — an instability inherent within it that is not immediately obvious on the surface.
+
+Compare the situation above with a variation in which the two most powerful agents are roughly equal in size:
+
+[image]
+
+Now the incentives of the great powers are different. PrinceRank indicates that it is in their mutual interest to cooperate:
+
+[image]
+
+So there is less latent potential for great power conflict (although other agents may have incentives to fight).
+Obviously, the same kind of tension can exist between any two agents in a system, and not just between great powers. It doesn't mean that two agents will necessarily fight merely because some structural tension is present. Agents also have to consider all of their other possible relationships and any counter-reactions to their actions, which requires game tree analysis. So the depiction above is not meant to suggest that conflict is inevitable under any given set of circumstances.
+
+Power structures with latent tension illustrate the basis of the fear and insecurity that agents experience in an anarchic setting. PrinceRank highlights the fact that power structures that appear to be in equilibrium may actually be fraught with destructive potential.
+
 # Unity under Threat
+
+Another theme in power politics is that agents tend to unify in the face of a common threat. To see how PrinceRank accounts for this incentive, consider the four power structures below:
+
+[image]
+
+In diagrams (a) and (b), in which all agents are the same size, when two agents unify it increases their PrinceRank by a factor of 2.6. In contrast, in diagrams (c) and (d), in which there is a more powerful agent in the system, cooperating increases PrinceRank by a factor of 4.3. So the mere presence of a dominant agent intensifies the incentives of smaller agents to unite with each other. This sort of four-way comparison is necessary here because agents generally like cooperation and prefer to be the hub of the network, and so would be inclined to cooperate regardless. However, the presence of a more powerful agent has the causal effect of amplifying that desire.
+
+The same incentive exists when the powerful agent is not merely present but also behaving aggressively towards weaker ones:
+
+[image]
+
+Now the focal agent's PrinceRank increases by a factor of 1.8 when transitioning from (a) to (b), and a factor of 2.3 when going from (c) to (d). Note that this assumes that the power that the smaller agents allocate to cooperation does not detract from the power needed to defend themselves against their attacker.
+
+The tendency of agents to unify in the face of a common threat is another theme that will arise in the next chapter. The point for now is that PrinceRank recognizes that preference.
 
 # Other Notable Characteristics
 
+PrinceRank has a few other characteristics that are worth mentioning before we turn our attention to other concepts.
 
+First, to make explicit how I used it in the decision sequences above, PrinceRank is a position evaluation function. Like a board evaluation function in chess that puts a numeric value on the game state for a player, PrinceRank can rank any two positions against each other from any agent's perspective. PrinceRank is thus the perfect tool to support game tree analysis: after playing out various game paths, PrinceRank will happily and reliably return a number reflecting each player's desire for each end state. This is great because it means that we don't need to infer a position evaluation function from scratch, such as by using Monte Carlo tree search [CITE] or and Alpha Go-type machine learning algorithm [CITE].
+
+Second, PrinceRank can be computationally intensive to calculate, especially when δ requires it to simulate a significant number of time steps ahead. For instance, when δ=0.9, a reasonable setting that I often use, PrinceRank has to compute 29 steps, each of which has an iteration of the law of motion and a utility evaluation. Extending δ a bit farther to 0.95, still reasonable, there are now 59 steps of work to be done. While a single PrinceRank calculation can be done in a thousandth of a second, the tradeoff comes when we start creating game trees, which grow exponentially and require PrinceRank to be run at each leaf state.
+
+To make PrinceRank more efficient, we can approximate it by limiting the number of steps run to a preset parameter k. This way, even if δ=0.99 (299 steps), we need only compute the first, say, k=25 steps of it. Even though the result for an individual agent may be different when we truncate the simulation, experiments suggest that the agents' approximate PrinceRanks relative to each other will be similar enough to be workable:
+
+[image]
+
+Each of the plots above shows the approximated PrinceRank as a function of the agent number; in other words, each graph is the "signature" of the PrinceRank vector. As suggested by these plots, the signature has basically the same contours starting around k=20. Anything past that is simply wasted computation. We want to cut off the long tail of discount function, the values of which approach triviality rapidly and will not be missed. A caveat is that k should be at least as large as the graph radius of the power structure being analyzed. Because power flows through the graph one step at a time, an agent will not feel the effects of an upstream agent that is farther away than the number of time steps elapsed. So if k is too small, PrinceRank won't reflect all of the interlinkages among the agents.
+
+Another notable aspect of PrinceRank is that it helps correct a deficiency in the utility function. An agent can get a high utility score from being large and alone. But due to the law of motion, an agent would not want to be the only one in existence, because then it would stagnate or shrink (Axiom 3), depending on how λ was set:
+
+[image]
+
+PrinceRank is able to see that a power structure with a lone agent in it is destined to decay, because it looks ahead whereas the utility function only looks at the present state.
+
+Finally, PrinceRank is a kind of network centrality measure, vaguely similar to degree, Katz [CITE], Bonacich [CITE], and PageRank [CITE] centrality. These other measures take adjacency graphs (equivalent to tactic matrices) as inputs, but not size vectors. Setting that difference aside, all of these measures move in the same direction when the graph links are positive. When there are negative edges in the graph, PrinceRank goes its own way, emphasizing different aspects and always keeping the result nonnegative. But the differences are probably not so significant that one of these other measures couldn't be used as a coarse position evaluation function. The more important difference is that PrinceRank derives from an axiomatic foundation that has a meaning consistent with the metric's purpose and results. It has a conceptual coherence based on a story about what power is and how it behaves. The other centrality measures may have a coherent meaning in other contexts, but not here.
 
 ___
 
