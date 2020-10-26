@@ -1,4 +1,18 @@
-In this section, we explore some of the implications of the PrinceRank metric.
+# Overview
+
+In this section, we explore some of the implications of the PrinceRank metric:
+
+* [What agents want most](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#structural-ideals)
+* [Pairwise preferences](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#pairwise-preferences)
+* [Preferences in triadic preferences](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#triadic-structures)
+* [Hierarchy formation](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#hierarchy)
+* [Hierarchy maintenance](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#maintaining-hierarchy)
+* [Rebellion](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#rebellion)
+* [Divide and rule](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#divide-and-rule)
+* [Competing alliances](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#competing-alliances)
+* [Latent tension](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#latent-tension)
+* [Unity under threat](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#unity-under-threat)
+* [Other notable characteristics](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#other-notable-characteristics)
 
 # Structural Ideals
 
