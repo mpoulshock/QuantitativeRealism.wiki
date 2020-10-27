@@ -8,7 +8,7 @@ The parameters used in the model are discussed above and aggregated in the chart
 | α | Utility exponent | α>=2 | 4 |
 | σ | Coefficient of social inertia | 0<ρ<1 | 6 |
 | δ | Discount rate | 0<δ<1 | 7 |
-| ρ | Self-allocation percentage | x | - |
+| ρ | Self-allocation percentage | 0<ρ<=1 | - |
 
 Many of our simulations use parameters in the neighborhood of:
 
