@@ -6,9 +6,7 @@ Power provides a unifying interpretive framework for understanding the primary f
 
 In contrast, we are less interested in the powerless, such as ordinary ancient Sumerians, nameless toilers who built the Great Wall, or basket weavers of the pre-Columbian Amazon. This is not to say that no one cares about them (scholars certainly do), or that their lives had any less worth than our own. It is instead to say that they are not the focal points of our collective awareness of the past. To the extent that we consider them at all, it's more about them as a class, or about what their lives reveal about the power structures that controlled and dominated them. Even social history, a discipline which was invented to contextualize the experiences of ordinary people and demonstrate their historical agency, frames such groups in the context of the struggle for power. 
 
-Here are common terms from 50 random history articles in Wikipedia:
-
-<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/History%20word%20cloud.png" width="250" height="250" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Word%20cloud.png" width="350" />
 
 The struggle for power is a driver of events, unlike other determinants of history to which we are primarily reactive or which we control only obliquely. Humankind has little command over many of the phenomena that affect the course of events. Our fate is fairly sensitive to natural climatic changes, ice ages, earthquakes, tsunamis, volcanoes, drought, severe storms, floods, and asteroid impacts. Events like these have shaped the rise and fall of civilizations since time immemorial. We can be more or less prepared for these events, marshalling our surpluses with foresight, or not, but we are otherwise at their mercy. Similarly, we can prepare for epidemics and plagues, but they are basically calamities that fall upon us and which we do our best to survive. Sometimes they manage to destabilize societies, but they are not the primary plot line of the human story, thankfully.
 
@@ -53,7 +51,7 @@ Turning rough ideas like these into clearly defined axioms, we can devise a mode
 
 Quantitative realism seeks to answer the following question: If we had a set of agents and knew how powerful each one was, as well as their alliance structure, such as in the figure below, how would that network tend to evolve in time? Who would grow stronger, and who would weaken? From that minimal amount of data ‒ the relative strengths of the agents and their network topology ‒ can we predict how a particular power struggle is likely to unfold?
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Random%20power%20structure.png" width="250" />
 
 The diagram above is an abstract **power structure**. The solid lines represent cooperation and dashed lines indicate conflict. The larger the node, the more powerful that agent is. 
 
