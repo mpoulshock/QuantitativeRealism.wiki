@@ -40,7 +40,7 @@ A tactic τ is expressed as a vector of real numbers, indicating how an agent's 
 
 There are four conventions related to tactic vectors. The first is that every element of a tactic vector must be between -1 and 1. Second, an agent cannot use more (or less) power than it has. Therefore, the sum of the absolute values of the numbers in the vector must be 1. Expressing these two rules mathematically, we get:
 
-[math]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Tactic%20vectors.png" width="250" />
 
 In other words, a tactic vector shows how an agent's power is to be distributed, by percentage. For example, if agent #2's tactic vector is `{.1, .8, .04, .06}`, it is allocating 4% of its power to agent #3 and 80% to itself. We can test a tactic vector for compliance with these constraints using:
 
