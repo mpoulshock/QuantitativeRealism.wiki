@@ -29,9 +29,9 @@ One agent's actions toward the other agents in the system is called a **tactic**
 ### Power structure
 
 The fifth and final definition is that of a power structure, which I introduced earlier in the book. This is our primary object of concern. In everyday life, this term refers to a system of relationships in which power and authority are distributed among people or organizations. We will be using it in exactly the same way, but as an abstraction that can be applied to a variety of real world situations.
-Power structures are readily comprehended visually, as graphs. For example:
+Power structures are readily comprehended visually, as graphs. For example, here are three power structures:
 
-<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Random%20power%20structure.png" width="250" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Three%20power%20structures.png" width="500" />
 
 A power structure is composed of agents and their interrelationships. Each agent is represented by one of the nodes in the graph. The larger the node, the more powerful the agent is; conversely, smaller nodes have less power. For this reason, we use the term size synonymously with power. Friendly relationships are indicated by solid lines connecting two agents. Hostile relationships are denoted by dashed lines. When two agents have the same attitude toward each other, the relationship is displayed as an undirected edge (one without arrows). Asymmetrical relationships are displayed as directed edges. Vertex placement is not based on spatial or geographical distances, unless so indicated. I'll explain what the node colors mean when we get to chapter 5; for now, let's just say that they represent how happy each agent is with its place in the network.
 
