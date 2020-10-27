@@ -62,13 +62,13 @@ RandomTactic[n_] := NormalizeTactic[RandomPoint[Sphere[Table[0, n]]]]
 
 Normalization essentially adjusts the length of the vector such that it falls on the surface of a cross-polytope of dimension n. We can see this by generating random tactics and plotting them.
 
-A two dimensional cross-polytope is a square:
+A two dimensional cross-polytope is a square and the randomly generated n=2 tactics form the outline of that square:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Cross-polytope%202D.png" width="200" />
 
-and the randomly generated n=2 tactics form the outline of that square. If the tactics generated above were for agent #1, the x-axis would represent the agent's self-allocation and the y-axis would represent the amount of power allocated to the other agent. In three dimensions, legal tactics fall upon the surface of an octahedron:
+If the tactics generated above were for agent #1, the x-axis would represent the agent's self-allocation and the y-axis would represent the amount of power allocated to the other agent. In three dimensions, legal tactics fall upon the surface of an octahedron:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Cross-polytope%203D.png" width="200" />
 
 The third convention helps simulations maintain a higher level of fidelity to the real world, by limiting the amount of power that the agents can expend in any given time step. Without such a limit, they could conceivably expend all of their power at one time, and the result would be herky-jerky simulations that bore little resemblance to any realistic situation. We can correct for this using an additional parameter ρ, which establishes a minimum percentage of power that each agent must allocate to itself. An example of a tactic vector generated using this self-allocation percentage is `{0, 0.9, 0.02, -0.05, 0.03}`, where the tactic is for agent #2 and ρ=0.9. The self-allocation percentage controls the tempo of a simulation: the more power that agents allocate to themselves, the less they allocate to others, and therefore the less change occurs from one time step to the next. Experience has shown that suitable values for ρ are typically in the range ρ>=0.9.
 
@@ -94,7 +94,7 @@ RandomTacticNear[tactic_, i_, σ_] := NormalizeTactic[MapAt[Abs, RandomPoint[Sph
 
 The function above works by: (1) starting from a point represented by the original tactic, (2) picking a random point on a sphere of radius σ, centered at the original point, (3) ensuring that the self-allocation is nonnegative, and (4) normalizing the tactic. This provides a way to find random tactics (black) near a given starting tactic (red):
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Cross-polytope%20social%20inertia.png" width="200" />
 
 This implementation is admittedly quick-and-dirty. For one thing, it does not enforce the self-allocation percentage ρ, so any nonconforming tactic vectors will have to be discarded. For another, as illustrated in the image above, the random points are not distributed evenly across the surface of the cross-polytope, but instead tend to cluster at the perimeter of the circle defined by σ. Finally, rendering agent i's self-allocation positive can bring the resulting tactic out of the σ radius. At any rate, more complex versions of this function could be created that address these deficiencies, but for our purposes here that will not be necessary.
 
@@ -106,11 +106,11 @@ RandomT[n_] := Transpose[Table[RandomTactic[n, i], {i, n}]]
 
 at which point we are now able to generate random power structures such as:
 
-[image - pretty power structure]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20pretty%20data.png" width="400" />
 
 Even though the data structures and algorithms in the model are fundamentally numeric, it's much easier to comprehend a power structure by looking at a picture of it. Here's a depiction of the one above:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20diagram.png" width="200" />
 
 Even though this is easier to understand than a raw numeric data structure, it's still fairly busy, showing every transaction among the agents. It also violates Axiom 5's assumption that all relationships are reciprocal in polarity.
 
@@ -130,7 +130,7 @@ ToTernary[T_] := ReplacePart[Sign[T], {i_, i_} -> 0]
 
 Using this function the tactic matrix in the power structure above, in ternary, becomes:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20pretty%20T.png" width="115" />
 
 Notice that this matrix is not symmetrical about the main diagonal, as is also evident from the visualization above. We can symmetrize this based on the concept in Axiom 5 that one party in a relationship can singlehandedly start a conflict, whereas it takes two to cooperate:
 
@@ -140,15 +140,15 @@ SymmetrizeTernaryT[T_] := MapThread[Min, {T, Transpose[T]}, 2]
 
 Symmetrizing the matrix above would yield:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20symmetric%20T.png" width="115" />
 
 The power structure above, converted to ternary and symmetrized, is now:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20symmetrized%20pretty.png" width="400" />
 
 and it looks like:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20symmetrized%20diagram.png" width="100" />
 
 This interpretation tells a simpler story: an alliance of three agents attacking a fourth.
 
@@ -177,7 +177,7 @@ SymmetricTsNear[T_, i_, dx_] := Map[ReplacePart[ReplaceColumn[T, i, #], i -> #] 
 
 For instance, the following symmetric tactic matrices are within a Hamming distance of 1, for agent #1, starting from the 0 matrix.
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/SymmetricTsNear%20example.png" width="600" />
 
 Other notions of distance are possible with ternary tactics. For example, we could start with all possible ternary tactics and then filter out ones that are beyond the Euclidean distance defined by σ. Or we could forbid changing a -1 to a 1, or vice versa, without first making the tactic a 0. But for our purposes, the simplicity of using the Hamming distance will suffice.
 
