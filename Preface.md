@@ -4,7 +4,7 @@ I began thinking about the subject matter of this investigation in 2014. I was d
 
 I drew each country as a circle on a sheet of paper: a large one representing a powerful state, and a smaller one representing a weaker state:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Preface.jpeg" width=250>
 
 If their relationship was friendly, or positive, how would they enlarge? If the relationship was negative, at what rates would they shrink?
 
