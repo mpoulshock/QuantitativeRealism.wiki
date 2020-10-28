@@ -247,21 +247,21 @@ Some power structures have intrinsic stress due to the incentives of certain age
 
 Consider the following power structure, in which the great powers that have a slight size difference:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20tension%201.png" width="100" />
 
 At the next time step, they can form one of the three possible ternary relationships:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20tension%202.png" width="325" />
 
 PrinceRank suggests that the focal agent can improve its position at t=2 by instigating a fight with the other great power, which is slightly weaker. It doesn't matter that the other agent's PrinceRank is lowest in this scenario, because of Heuristic 1: if one agent wants to fight, a fight will occur. Accordingly, the power structure at t=1 has a latent tendency for great power conflict — an instability inherent within it that is not immediately obvious on the surface.
 
 Compare the situation above with a variation in which the two most powerful agents are roughly equal in size:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20tension%203.png" width="100" />
 
 Now the incentives of the great powers are different. PrinceRank indicates that it is in their mutual interest to cooperate:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20tension%204.png" width="325" />
 
 So there is less latent potential for great power conflict (although other agents may have incentives to fight).
 Obviously, the same kind of tension can exist between any two agents in a system, and not just between great powers. It doesn't mean that two agents will necessarily fight merely because some structural tension is present. Agents also have to consider all of their other possible relationships and any counter-reactions to their actions, which requires game tree analysis. So the depiction above is not meant to suggest that conflict is inevitable under any given set of circumstances.
@@ -272,13 +272,13 @@ Power structures with latent tension illustrate the basis of the fear and insecu
 
 Another theme in power politics is that agents tend to unify in the face of a common threat. To see how PrinceRank accounts for this incentive, consider the four power structures below:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20unity%201.png" width="450" />
 
 In diagrams (a) and (b), in which all agents are the same size, when two agents unify it increases their PrinceRank by a factor of 2.6. In contrast, in diagrams (c) and (d), in which there is a more powerful agent in the system, cooperating increases PrinceRank by a factor of 4.3. So the mere presence of a dominant agent intensifies the incentives of smaller agents to unite with each other. This sort of four-way comparison is necessary here because agents generally like cooperation and prefer to be the hub of the network, and so would be inclined to cooperate regardless. However, the presence of a more powerful agent has the causal effect of amplifying that desire.
 
 The same incentive exists when the powerful agent is not merely present but also behaving aggressively towards weaker ones:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20unity%202.png" width="450" />
 
 Now the focal agent's PrinceRank increases by a factor of 1.8 when transitioning from (a) to (b), and a factor of 2.3 when going from (c) to (d). Note that this assumes that the power that the smaller agents allocate to cooperation does not detract from the power needed to defend themselves against their attacker.
 
@@ -294,13 +294,13 @@ Second, PrinceRank can be computationally intensive to calculate, especially whe
 
 To make PrinceRank more efficient, we can approximate it by limiting the number of steps run to a preset parameter k. This way, even if δ=0.99 (299 steps), we need only compute the first, say, k=25 steps of it. Even though the result for an individual agent may be different when we truncate the simulation, experiments suggest that the agents' approximate PrinceRanks relative to each other will be similar enough to be workable:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20other%201.png" width="450" />
 
 Each of the plots above shows the approximated PrinceRank as a function of the agent number; in other words, each graph is the "signature" of the PrinceRank vector. As suggested by these plots, the signature has basically the same contours starting around k=20. Anything past that is simply wasted computation. We want to cut off the long tail of discount function, the values of which approach triviality rapidly and will not be missed. A caveat is that k should be at least as large as the graph radius of the power structure being analyzed. Because power flows through the graph one step at a time, an agent will not feel the effects of an upstream agent that is farther away than the number of time steps elapsed. So if k is too small, PrinceRank won't reflect all of the interlinkages among the agents.
 
 Another notable aspect of PrinceRank is that it helps correct a deficiency in the utility function. An agent can get a high utility score from being large and alone. But due to the law of motion, an agent would not want to be the only one in existence, because then it would stagnate or shrink (Axiom 3), depending on how λ was set:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20other%202.png" width="300" />
 
 PrinceRank is able to see that a power structure with a lone agent in it is destined to decay, because it looks ahead whereas the utility function only looks at the present state.
 
