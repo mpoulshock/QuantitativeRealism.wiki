@@ -1,6 +1,4 @@
-# Preface
-
-I began thinking about the subject matter of this investigation in 2014. I was daydreaming on a beach and started wondering: What happens when a big country and a small country interact with each other? If they were at war, how would that affect their levels of capital? And if they were to cooperate, how much would each grow?
+I began thinking about the subject matter of this investigation in 2014. I was daydreaming on a beach and started wondering: What happens when a big country and a small country interact with each other? If they were at war, how would that reduce their levels of capital? And if they were to cooperate, how much would each grow?
 
 I drew each country as a circle on a sheet of paper: a large one representing a powerful state, and a smaller one representing a weaker state:
 
@@ -14,11 +12,11 @@ There was only one variable in this conceptual model, something vaguely correspo
 
 That line of thought has occupied my attention ever since. This simple model seems to be a template applicable to a wide range of situations in the social world, not just among countries but also to political networks more generally. In any venue where there are agents struggling for power, this conceptualization seems to capture something essential about the situation.
 
-These ideas grew into a computational model, and the purpose of this wiki is to provide a technical introduction to that model and to show how it's applicable to problems of world order: that is, to the understanding of empires, international relations, and historical change.
+These ideas grew into a computational model, and the purpose of this wiki is to provide a technical introduction to that model and to explore how it may be applicable to problems of world order: that is, to the understanding of empires, international relations, and historical change.
 
-The world is rife with injustice, real and perceived, and power is at the root of it. There is much to be angry about, and political anger is sometimes a constructive force. But it can be beneficial to temporarily set aside both the moral repulsion and undeniable attraction that we feel towards power, and instead to try to gather our observations into a logical framework — abstract, austere, universal — that has no larger political purpose other than as an attempt at scientific understanding.
+The world is rife with injustice, real and perceived, and power is at the root of it. There is much to be angry about, and political anger is sometimes a constructive force. But it can also be beneficial to temporarily set aside both the moral repulsion and undeniable attraction that we feel towards power, and instead to try to gather our observations into a logical framework — abstract, austere, universal — that has no larger political purpose other than as an attempt at scientific understanding.
 
-This is an ongoing science project, as I suspect that there's a lot that the model can reveal about the dynamics of political power. I present it in its current state in order to share what I've discovered so far, trusting that others who may take up the subject will correct and deepen my findings.
+This is an ongoing science project. I present it in its current state in order to share what I've discovered so far, trusting that others who may take up the subject will correct and extend my findings.
 
 — Michael Poulshock
 
