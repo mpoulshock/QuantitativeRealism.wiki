@@ -1,14 +1,12 @@
-# Overview
-
 There are a variety of open research questions related to quantitative realism. They seem to fall into three categories:
 
 1. Implications of the abstract theory in and of itself
 1. Verification of the theory in light of historical events
 1. Analysis and interpretation of contemporary power structures
 
-Information in subsequent wiki sections provides additional context on the open questions listed below.
+Information in subsequent wiki sections provides additional context on the questions listed below.
 
-# Abstract Implications
+## Abstract Implications
 
 1. What patterns emerge when computational agents, animated by minimax game tree search, interact?
 1. In what ways do these patterns correspond with theories of political realism and balance of power?
@@ -19,11 +17,11 @@ Information in subsequent wiki sections provides additional context on the open 
 1. Is there a relationship between quantitative realism and the four classic strategic maxims: _the enemy of my enemy is my friend, the enemy of my friend is my enemy, the friend of my friend is my friend, and the friend of my enemy is my enemy_?
 1. What happens when agent moves are determined by a machine learning algorithm trained via self-play?
 1. What are the effects of extending the model to include things like physical distance, competition for scarce resources, and institutional constraints?
-1. Is there a relationship between quantitative realism and gravity models of trade?
+1. Is there a relationship between quantitative realism and [gravity models of trade](https://en.wikipedia.org/wiki/Gravity_model_of_trade)?
 1. Is there a relationship between quantitative realism and [Bruce Bueno de Mesquita's political theories](https://en.wikipedia.org/wiki/The_Logic_of_Political_Survival)?
 1. Can quantitative realism be made into an abstract board or computer game? Would it be any fun?
 
-# Historical Interpretation and Model Verification
+## Historical Interpretation and Model Verification
 
 1. What empirical definitions of national power align most closely with quantitative realism?
 1. What does the model have to say about various historical situations? For example:
@@ -42,7 +40,7 @@ Information in subsequent wiki sections provides additional context on the open 
 1. Does quantitative realism apply to massively multiplayer online games like [EVE Online](https://www.eveonline.com/)?
 1. Does quantitative realism reflect anything meaningful about power struggles among non-human primates?
 
-# Analysis of Contemporary Power Structures
+## Analysis of Contemporary Power Structures
 
 1. What is the current world power structure? 
    1. Who are the actors in it?
