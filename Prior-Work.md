@@ -4,7 +4,7 @@ Quantitative realism touches a variety of academic disciplines. This section des
 * [[International Relations Theory]]
 * [[Theories of Power]]
 * [[Economics and Network Science]]
-* [[Political Philosophy & the Philosophy of History]]
+* [[Political Philosophy and the Philosophy of History]]
 
 For prior work specifically about quantitative realism, see:
 
