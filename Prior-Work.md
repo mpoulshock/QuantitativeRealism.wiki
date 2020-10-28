@@ -1,44 +1,16 @@
-# Grand Theories of History and Historical Change
-## Chinese Historiography
-## Ibn Khaldun
-## Toynbee
-## Asimov
-# International Relations Theory
-## Political Realism
-### Precepts
-### Historical Development
-### Claims
-### Measuring Power
-## Liberalism, etc.
-## Theories of War
-## World Systems Theory
-# Theories of Power
-## Themes
-1. **Conception** - How has “power” been defined throughout history?  
-1. **Maintenance** - How is power to be attained and used?
-1. **Justification and critique** - What’s the history of moral critiques of power, and presciptions for its redistribution?
-## Machiavelli
-## Max Weber
-## Bertrand Russel
-## Orwell
-## C. Wright Mills, The Power Elite
-## Robert Dahl
-## Caro
-## Postmodernism (Foucault)
-# Economics and Network Science
-# Power Structure Analysis
-# Political Philosophy & the Philosophy of History
-## Aristotle
-## Hobbes's _Leviathan_
-## Hegel
-## Kant
-## Theory of Government
-### Magna Carta
-### Tripartite governmental powers
-## Marx
-## Anarchism
-# Quantitative Realism
+Quantitative realism touches a variety of academic disciplines. This section describes some of the prior work related to it, organized as follows:
+
+* [[Grand Theories of History and Historical Change]]
+* [[International Relations Theory]]
+* [[Theories of Power]]
+* [[Economics and Network Science]]
+* [[Political Philosophy & the Philosophy of History]]
+
+For prior work specifically about quantitative realism, see:
+
+* Poulshock, Michael. _The Foundations of Political Realism_ (2019). https://arxiv.org/abs/1910.04785.
+* Poulshock, Michael. _An Abstract Model of Historical Processes_. Cliodynamics: The Journal of Quantitative History and Cultural Evolution, 8(1) (2017). [doi: 10.21237/C7clio8132079](https://escholarship.org/uc/item/9sv1d0h8).
 
 ___
 
-Next page: [[Conceptual Foundations]]
+Next page: [[Grand Theories of History and Historical Change]]
