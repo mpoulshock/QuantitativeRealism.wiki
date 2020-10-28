@@ -1,6 +1,3 @@
-# Quantitative Realism
-This is a computational social science project that explores the behavior of political power structures.
-
 ## Overview
 
 This project explores a computational model of international relations, called **quantitative realism**, in which the international system is represented as an abstract power structure, like this:
