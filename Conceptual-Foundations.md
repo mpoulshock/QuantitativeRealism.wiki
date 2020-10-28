@@ -5,6 +5,7 @@ This section defines the key objects that are the subject of our investigation a
 * [[Definitions]]
 * [[Axioms]]
 * [[Data Structures]]
+* [[Parameters]]
 
 ___
 
