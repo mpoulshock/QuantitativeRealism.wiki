@@ -25,10 +25,6 @@ The project uses the Wolfram Language and C++ to investigate these questions.
    1. [[Prior Work]]
 1. **Methods**
    1. [[Conceptual Foundations]]
-      1. [[Definitions]]
-      1. [[Axioms]]
-      1. [[Data structures]]
-      1. [[Parameters]]
    1. [[Power in Motion]]
       1. [[The Law of Motion]]
       1. [[Physical Distance]]
