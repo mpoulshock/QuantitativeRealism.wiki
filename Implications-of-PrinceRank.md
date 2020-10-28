@@ -18,7 +18,7 @@ In this section, we explore some of the implications of the PrinceRank metric:
 
 What would an agent's ideal world would be like according to PrinceRank? That is, if an agent could structure the relations of a system of equally-sized agents however it wished, what would that power structure be? When we explore possible continuous tactic matrices and select the one that gives an agent the highest PrinceRank, we get something like this:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20ideal.png" width="100" />
 
 The focal agent's ideal arrangement is for every agent in the system to be giving it constructive power, and for it to be reciprocating to some lesser degree. This pattern is reminiscent of imperial systems and their tributary states, and of hierarchical relationships more generally. Historically, weak nations often paid tribute to a strong one, which in turn protected the weak from attack. This type of power relationship has been known to exist since the dawn of recorded history and even though it doesn't exist in the same formal sense in modern international relations, it is still the case that less powerful political entities often provide a disproportionate volume of benefits to more powerful ones, who seek to prevent the disruption of that flow of benefits. These tributary links form the backbone of hierarchical power structures.
 
@@ -28,13 +28,13 @@ What is considered optimal in an agent's ideal power structure depends on the sp
 
 The usefulness of PrinceRank is not immediately obvious if one is focused on asymmetric tactics like this one, which is similar to the focal agent's ideal state:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20asymmetric.png" width="80" />
 
 In the diagram above, two agents are allocating constructive power at a focal agent who is not reciprocating. While the focal agent is clearly in a strong position at this particular moment, that good fortune is unlikely to persist because the other agents are not going to keep giving away their power without getting something in return. This seemed to me like a flaw in PrinceRank: it should not rate the focal agent's position so highly, because the assumption that no one will change their tactics over future time steps is clearly tenuous here.
 
 One has to correct such asymmetries before applying PrinceRank, and this can be done with the `SymmetrizeTernaryT` function. When symmetrizing the tactics used by a pair of agents, one takes the lower of the two tactical values. For example, using ternary, if one agent is giving constructive power (+1) and the other agent is neutral (0), the symmetrized relationship becomes neutral (0); if one agent is attacking (-1) and the other is neutral, the symmetrized relationship becomes a mutual conflict (-1); etc. Symmetrizing the power structure above and then computing PrinceRank, one now gets:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20symmetrized.png" width="80" />
 
 which seems like a much sounder appraisal of the situation at hand. For this reason, the discussion below focuses primarily on ternary tactics, which are implicitly symmetrized.
 
@@ -44,25 +44,25 @@ When there are only two actors in a power structure, what relationships are pref
 
 When the two agents are approximately equal in strength and ternary tactics are used, PrinceRank shows that the agents have an incentive to cooperate with each other:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20pairwise%201.png" width="300" />
 
-As indicated by the three possible relationships above \[LongDash] positive, neutral, and negative \[LongDash] both agents' PrinceRanks are maximized when they cooperate.
+As indicated by the three possible relationships above — positive, neutral, and negative — both agents' PrinceRanks are maximized when they cooperate.
 
 On the other hand, when there is a slight size difference between the two agents, the larger entity has an incentive to attack as a way to keep its rival at bay and dominate it while it can:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20pairwise%202.png" width="300" />
 
 Here one cannot help but be reminded of Machiavelli's repeated injunctions that power politics requires the destruction of rivals before they are able to present a danger.
 
 When there is a significant size difference between the two entities and the weaker one is no longer considered a threat, going to war is not worth the expense to the stronger agent, and neutrality appears to be the preferred option: 
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20pairwise%203.png" width="300" />
 
 This last example gives the impression that a large agent and a much smaller one will not engage with each other, a conclusion that would appear to be in tension with the incentives noted above regarding hierarchy formation. The reason for the apparent inconsistency is that the scenario above uses ternary tactics, which are not sensitive enough to contemplate small allocations of power when there are only two agents. With more agents, the large agent can subdivide its outgoing allocation among numerous recipients. Here, however, if the agents were allocating 10% of their power to the other party, the large agent's allocation could increase the size of the smaller agent significantly, making it a threat.
 
 In a more nuanced, non-ternary set up, the stronger party could allocate a smaller amount of power, in which case a cooperative protectorate-tributary relationship can then be in both agents' interests:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20pairwise%204.png" width="400" />
 
 As shown above, when continuous tactics are considered by agents with very different sizes, under certain conditions exchange is the preferred option, not neutrality as was the case with ternary tactics. So the incentive structure of PrinceRank does support hierarchy formation when there are only two agents, even if it's not apparent when ternary tactics are used.
 
@@ -70,7 +70,7 @@ The bilateral incentives discussed in this section allow quantitative realism to
 
 We can model a Thucydides Trap as a sequence like this:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20Thucydides%20Trap.png" width="600" />
 
 As the rising power (left) starts to grow (t=1,2,3), the established power's PrinceRank turns green, reflecting its mounting displeasure. At some point (t=4), the rising power is considered a genuine threat, and the established power attacks it while it can still dominate it. Both parties are reduced by the conflict (t=5), until the established power regains a comfortable size difference, at which point it ceases the attack. A tributary relationship may very well form in the aftermath of this conflict.
 
@@ -84,13 +84,13 @@ We can crudely summarize the bilateral preferences described above as: generally
 
 What about three-agent (triadic) ternary power structures? How would an agent order them according to PrinceRank? Let's consider all triadic ternary structures in which all agents have the same size. There are 18 such scenarios that are unique from a focal agent's perspective. When we sort these by PrinceRank, there is a fair amount of variation in the ordering that results from the parameters chosen. However, the most preferred and least preferred structures tend to remain in the same general place in the list, regardless of the parameter choices. Here are four of the most preferred structures:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20triadic%20best.png" width="350" />
 
 The first scenario is the _schadenfreude_ structure, in which the focal agent takes numerical pleasure in the suffering that the other agents are inflicting upon each other. Their conflict is causing the focal agent's PrinceRank to increase. Some realists call this pattern bloodletting, which is when a state happily watches two rivals weaken each other. We've seen the second, hub-and-spoke structure before; it's every agent's fantasy. The third scenario is a composite: the focal agent has allies who are helping it grow, but the allies are weakening each other. In the fourth, the focal agent has an ally, resulting in growth.
 
 Now let's look at the triadic structures that tend to be among the least preferred, using the same parameters:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20triadic%20worst.png" width="350" />
 
 What these power structures have in common is that the focal agent is being attacked, sometimes by two agents and sometimes when the other agents have formed an alliance.
 
@@ -98,31 +98,31 @@ These examples align fairly well with intuition. In the most preferred scenarios
 
 Here are all 18 triadic, ternary structures (with symmetries eliminated), ordered by the focal agent's PrinceRank, along with the parameters used:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20triadic%20all%201.png" width="500" />
 
 The ordering is most sensitive to changes in \[Alpha] and \[Delta]. For example, if we raise those two parameters, we see the focal agent's preferences shift slightly in favor of structures that will give it real growth:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20triadic%20all%202.png" width="500" />
 
 The power structures above all have the same size. Here's how PrinceRank is assessed in a selection of triadic, ternary power structures with randomly generated agent sizes:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20triadic%20random.png" width="500" />
 
 # Hierarchy
 
-As is evident from an agent's ideal power structure and from the triadic preferences just shown, agents have strong affinities for hierarchy \[LongDash] specifically, hierarchies in which they are the hub. A full account of hierarchy formation will have to wait until the next chapter, when we analyze the dynamics of genuine game play. But even at this stage we can get a sense of how PrinceRank creates a gradient towards hierarchical structures.
+As is evident from an agent's ideal power structure and from the triadic preferences just shown, agents have strong affinities for hierarchy — specifically, hierarchies in which they are the hub. A full account of hierarchy formation will have to wait until the next chapter, when we analyze the dynamics of genuine game play. But even at this stage we can get a sense of how PrinceRank creates a gradient towards hierarchical structures.
 
 Why do hierarchical and tributary relations form in the first place? When one agent is significantly more powerful than another, and the flow of mutual power balanced such that the stronger agent gets an even or disproportionate benefit out of the relationship, the stronger agent need not be threatened by the growth of the weaker one. From the perspective of the weaker agent, it's better to pay tribute than to be unaffiliated and unprotected, particularly when resistance to the hegemon is futile. Under such circumstances, a cooperative tributary relationship is preferable to both parties.
 
 For example, the power structures below show two possible outcomes for the focal agent. It can join the hierarchy as a tributary state (left) or it can go it alone (right):
 
-[image]
+<img src="" width="" />
 
 It is obviously in the hub (hegemonic) agent's interest for the focal agent to join. It is also in the focal agent's interest, as indicated by the slight increase in its PrinceRank. This is typical of the mutual incentives that lead to the creation of hierarchies.
 
 Another, presumably related, structural factor that pushes systems towards hierarchies is that, all else being equal, a hierarchy maximizes the total PrinceRank in a system. Consider the following power structures, which all have the size vector `{1, 1, 1, 1, 1}`:
 
-[image]
+<img src="" width="" />
 
 The hierarchy, far left, has the highest total PrinceRank out of the examples given. In my experimentation, I have yet to find an exception, although I cannot offer proof that this is universally true. I assume that the reason for this phenomenon is that a hub agent is rewarded with so much PrinceRank that it carries the total to an extreme. Regardless, if PrinceRank is equated with well-being, then a hierarchical structure is the topology that maximize's the population's well-being — setting aside the question of whether that well-being is distributed equitably, which it clearly is not.
 
@@ -130,18 +130,18 @@ The hierarchy, far left, has the highest total PrinceRank out of the examples gi
 
 Since at least Machiavelli, one strand of realist thought has concerned itself with the maintenance of hierarchy. The idea is that a hegemonic agent at the epicenter of a hierarchy must be vigilant about maintaining its position against possible rivals, and it must discipline coalition members in order to maintain supremacy. As PrinceRank indicates, hub agents don't like when their tributary states are attacked by third parties:
 
-[image]
+<img src="" width="" />
 
 As shown above, the hegemon's PrinceRank decreases in the scenario on the right, in which one of its sources of power is being diminished. This aligns with our natural expectations.
 
 Under some circumstances, PrinceRank suggests that it is in a hegemon's interest to defend its tributary states against this kind of attack. Imagine that the focal agent has to choose among the following three scenarios:
 
-[image]
+<img src="" width="" />
 
 The focal agent does best when attacking the bottom agent, which is attacking the focal agent's ally. However, I do not want to create the impression that this kind of retaliation is reflexive or even common. It is a complicated topic that we'll revisit in the next chapter on dynamic behavior, as these situations require the parties to play out the game tree and foresee the consequences of their potential actions.
 Not only does PrinceRank sometimes show an incentive for a powerful state to protect its tributaries, it can also highlight incentives for tributary states to join in the powerful state's campaigns against third parties. For example, in the sequence below, at the first time step, agents #1 and #2 are aligned but they have conflicting policies towards agent #3. At the next time step, agent #2 is faced with a choice: continue its alliance with #3 and lose support from #1 (t=2a), or harmonize its foreign policy with agent #1 (t=2b).
 
-[image]
+<img src="" width="" />
 
 PrinceRank shows that agent #1's threat of time branch 2a has the potential to coerce agent #2 into time branch 2b.
 
@@ -149,13 +149,13 @@ The above examples suggest that, under certain conditions, tributary relations c
 
 Given a hub-and-spoke structure dominated by a powerful agent (below left), two general challenges present themselves to the leader: coalition members fighting with each other (below center) and coalition members colluding with each other (below right). 
 
-[image]
+<img src="" width="" />
 
 Infighting is a problem because it drains the system of constructive power that would otherwise enrich the hegemon, and collusion is a problem because it threatens the hegemon with the rise of an alternate power center. PrinceRank shows that such behavior is generally displeasing to hegemonic agents, as indicated by the focal agent's color shift above.
 
 The hegemon facing infighting or collusion will have to apply carrots and sticks to correct these situations, such as by temporarily withholding support from the offending parties or by inflicting punishment. On the other hand, a hegemon may not mind infighting if it serves to weaken potential rivals, as shown here:
 
-[image]
+<img src="" width="" />
 
 The focal agent's PrinceRank is slightly higher in the structure on the right, where the infighting is occurring.
 
@@ -165,7 +165,7 @@ The desire to rebel against a power structure, and the converse desire of powerf
 
 Consider the sequence below. The canonical starting point is a hub dominated by a powerful agent (t=1). Rebellions are only successful when a critical mass of agents act in concert to overthrow the powerful, and the subsequent time steps show how the preferences of the various parties change as more agents participate in the revolt. The PrinceRank of the focal (hub) agent plummets as more agents join the fray (t=2, 3, 4).
 
-[image]
+<img src="" width="" />
 
 PrinceRank also reflects the preference of agents to free ride on other's aggression. For example, the PrinceRank of those who don't rebel at t=3 is higher than it would be if no one had rebelled at all (t=1), though this is not distinguishable in the diagrams. Those non-rebelling agents reap the benefits of the fight without incurring any of its costs. Moreover, the PrinceRank of those who do rebel is generally lower than it would have been had they not rebelled at all, reflecting the reality that there's a cost to rebelling. Part of the calculus of revolution is for agents to determine whether those short-term costs are worth taking in light of the probability of overall success.
 
@@ -173,13 +173,13 @@ The PrinceRank of a rebel goes up when more agents rebel along with it, because 
 
 PrinceRank shows that rebels sometimes have an incentive to cooperate with each other. For example, even though one can't discern it in the image below, the smaller agents have incentives to support the beta agent as a counterbalance to the hegemon:
 
-[image]
+<img src="" width="" />
 
 Notice also how the focal agent is unhappy about this support, for two reasons: it bolsters a rival and it diverts power that would otherwise be allocated to the hegemon. These arrangements are likely to be short-lived if the hegemon has the ability to quell the uprising and reimpose order, and it seems natural that a threatened hegemon would want to fight back. However, the hegemon could also increase the amount power allocated to the disgruntled agents, essentially buying their loyalty.
 
 The final stage of a successful rebellion or revolution is when a new political order is established. Suppose we play out the initial scenario, with all of the agents rebelling simultaneously (t=4,5):
 
-[image]
+<img src="" width="" />
 
 After the hegemon is defeated (t=5), the victors form a new hierarchy (t=6). In this particular example, all of the rebels end up with a higher PrinceRank than they did when the revolution began, despite the fact they they have all been diminished in absolute size. This is because they have eliminated agent the original hegemon, a giant who was dominating them.
 
@@ -191,13 +191,13 @@ Divide and rule, also known as divide and conquer, is a classic strategy of poli
 
 What kind of opposing coalition would an agent would prefer to deal with? As the figure below illustrates, agents would generally prefer a group of rivals to be divided by infighting rather than unified against it, all else being equal:
 
-[image]
+<img src="" width="" />
 
 Assuming that an agent finds itself in a situation like the one on the left, how might it attempt to turn it into one more like that on the right? One possibility is to introduce discord into the coalition by attacking some members and co-opting others. This strategy can imbalance relationships, triggering waves of strife and punishment within the coalition, because the co-opted agents have an incentive to turn on each other.
 
 Let's examine the simplest possible case of divide and rule. Suppose that agents #2 and #3 have an alliance, and that agent #1 is stronger and excluded from it (t=1):
 
-[image]
+<img src="" width="" />
 
 Agent #1 commences divide and rule operations by co-opting agent #2 and attacking #3 (t=2). Agent #2 then has to choose between two outcomes: remain with #3 and be attacked by #2 (t=3a), or betray #2 and align with #1 (t=3b). As agent #2's PrinceRank indicates, the latter option is preferred, enabling #1 to accomplish its objective of fracturing the opposition.
 
@@ -209,19 +209,19 @@ Even though we've glossed over some of the finer points — for example, the siz
 
 Most of the examples I have given thus far have involved hierarchical power structures, even if some of them had been undergoing processes of degeneracy. But multiple hierarchies often coexist together in a single system, forming alliances that sit in potential competition. For example, each of the three power structures below depicts multiple alliances in what are arguably bipolar worlds:
 
-[image]
+<img src="" width="" />
 
 PrinceRank still manages to reasonably reflect each agent's level of satisfaction in these structures.
 
 Hegemonic agents do not like when their tributary states have positive relationships with other powerful agents. They prefer that tribute be given exclusively to them. For example:
 
-[image]
+<img src="" width="" />
 
 Here the focal agent's PrinceRank declines when one of its tributaries also pays allegiance to a rival power.
 
 Given this hegemonic preference for exclusivity of tribute, weaker members of a multipolar system are often faced with a choice of which major power to align with. In the scenarios below, the focal agent can choose between joining either of two alliances:
 
-[image]
+<img src="" width="" />
 
 The variations in PrinceRank show that each hegemon would prefer that the focal agent join its gang. For them, every alternate alignment is a double loss: less power for themselves, and more power for a competitor. In the example given, it would be better for the focal agent to align with the alliance on the left. However, the choice might be different if the major power on the right were significantly stronger.
 
@@ -229,11 +229,11 @@ The international relations literature often refers to idiomatic behavior such a
 
 Balancing, bandwagoning, and buck-passing can all be represented in the context of abstract power structures. Consider a scenario in which there is one hierarchy, led by the focal agent, and a separate, rival structure:
 
-[image]
+<img src="" width="" />
 
 The question is what options the focal agent has for containing its large rival in the southeast. Balancing here can be construed in two different ways: as the initiation of aggression to cut down a rival, or as the formation of an alliance that counterbalances the rival by building strength. Bandwagoning and buck-passing are also depicted below:
 
-[image]
+<img src="" width="" />
 
 Even without a full game tree to help us reason through this situation, PrinceRank exposes the preferences of the relevant parties to help us understand what outcomes are possible and mutually desirable.
 
@@ -243,21 +243,21 @@ Some power structures have intrinsic stress due to the incentives of certain age
 
 Consider the following power structure, in which the great powers that have a slight size difference:
 
-[image]
+<img src="" width="" />
 
 At the next time step, they can form one of the three possible ternary relationships:
 
-[image]
+<img src="" width="" />
 
 PrinceRank suggests that the focal agent can improve its position at t=2 by instigating a fight with the other great power, which is slightly weaker. It doesn't matter that the other agent's PrinceRank is lowest in this scenario, because of Heuristic 1: if one agent wants to fight, a fight will occur. Accordingly, the power structure at t=1 has a latent tendency for great power conflict — an instability inherent within it that is not immediately obvious on the surface.
 
 Compare the situation above with a variation in which the two most powerful agents are roughly equal in size:
 
-[image]
+<img src="" width="" />
 
 Now the incentives of the great powers are different. PrinceRank indicates that it is in their mutual interest to cooperate:
 
-[image]
+<img src="" width="" />
 
 So there is less latent potential for great power conflict (although other agents may have incentives to fight).
 Obviously, the same kind of tension can exist between any two agents in a system, and not just between great powers. It doesn't mean that two agents will necessarily fight merely because some structural tension is present. Agents also have to consider all of their other possible relationships and any counter-reactions to their actions, which requires game tree analysis. So the depiction above is not meant to suggest that conflict is inevitable under any given set of circumstances.
@@ -268,13 +268,13 @@ Power structures with latent tension illustrate the basis of the fear and insecu
 
 Another theme in power politics is that agents tend to unify in the face of a common threat. To see how PrinceRank accounts for this incentive, consider the four power structures below:
 
-[image]
+<img src="" width="" />
 
 In diagrams (a) and (b), in which all agents are the same size, when two agents unify it increases their PrinceRank by a factor of 2.6. In contrast, in diagrams (c) and (d), in which there is a more powerful agent in the system, cooperating increases PrinceRank by a factor of 4.3. So the mere presence of a dominant agent intensifies the incentives of smaller agents to unite with each other. This sort of four-way comparison is necessary here because agents generally like cooperation and prefer to be the hub of the network, and so would be inclined to cooperate regardless. However, the presence of a more powerful agent has the causal effect of amplifying that desire.
 
 The same incentive exists when the powerful agent is not merely present but also behaving aggressively towards weaker ones:
 
-[image]
+<img src="" width="" />
 
 Now the focal agent's PrinceRank increases by a factor of 1.8 when transitioning from (a) to (b), and a factor of 2.3 when going from (c) to (d). Note that this assumes that the power that the smaller agents allocate to cooperation does not detract from the power needed to defend themselves against their attacker.
 
@@ -290,13 +290,13 @@ Second, PrinceRank can be computationally intensive to calculate, especially whe
 
 To make PrinceRank more efficient, we can approximate it by limiting the number of steps run to a preset parameter k. This way, even if δ=0.99 (299 steps), we need only compute the first, say, k=25 steps of it. Even though the result for an individual agent may be different when we truncate the simulation, experiments suggest that the agents' approximate PrinceRanks relative to each other will be similar enough to be workable:
 
-[image]
+<img src="" width="" />
 
 Each of the plots above shows the approximated PrinceRank as a function of the agent number; in other words, each graph is the "signature" of the PrinceRank vector. As suggested by these plots, the signature has basically the same contours starting around k=20. Anything past that is simply wasted computation. We want to cut off the long tail of discount function, the values of which approach triviality rapidly and will not be missed. A caveat is that k should be at least as large as the graph radius of the power structure being analyzed. Because power flows through the graph one step at a time, an agent will not feel the effects of an upstream agent that is farther away than the number of time steps elapsed. So if k is too small, PrinceRank won't reflect all of the interlinkages among the agents.
 
 Another notable aspect of PrinceRank is that it helps correct a deficiency in the utility function. An agent can get a high utility score from being large and alone. But due to the law of motion, an agent would not want to be the only one in existence, because then it would stagnate or shrink (Axiom 3), depending on how λ was set:
 
-[image]
+<img src="" width="" />
 
 PrinceRank is able to see that a power structure with a lone agent in it is destined to decay, because it looks ahead whereas the utility function only looks at the present state.
 
