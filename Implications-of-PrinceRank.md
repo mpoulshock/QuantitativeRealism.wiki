@@ -179,7 +179,7 @@ Notice also how the focal agent is unhappy about this support, for two reasons: 
 
 The final stage of a successful rebellion or revolution is when a new political order is established. Suppose we play out the initial scenario, with all of the agents rebelling simultaneously (t=4,5):
 
-<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20rebellion%203.png" width="325" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20rebellion%203.png" width="350" />
 
 After the hegemon is defeated (t=5), the victors form a new hierarchy (t=6). In this particular example, all of the rebels end up with a higher PrinceRank than they did when the revolution began, despite the fact they they have all been diminished in absolute size. This is because they have eliminated agent the original hegemon, a giant who was dominating them.
 
@@ -191,13 +191,13 @@ Divide and rule, also known as divide and conquer, is a classic strategy of poli
 
 What kind of opposing coalition would an agent would prefer to deal with? As the figure below illustrates, agents would generally prefer a group of rivals to be divided by infighting rather than unified against it, all else being equal:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20DnR%20divided.png" width="250" />
 
 Assuming that an agent finds itself in a situation like the one on the left, how might it attempt to turn it into one more like that on the right? One possibility is to introduce discord into the coalition by attacking some members and co-opting others. This strategy can imbalance relationships, triggering waves of strife and punishment within the coalition, because the co-opted agents have an incentive to turn on each other.
 
 Let's examine the simplest possible case of divide and rule. Suppose that agents #2 and #3 have an alliance, and that agent #1 is stronger and excluded from it (t=1):
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20DnR%20simple.png" width="400" />
 
 Agent #1 commences divide and rule operations by co-opting agent #2 and attacking #3 (t=2). Agent #2 then has to choose between two outcomes: remain with #3 and be attacked by #2 (t=3a), or betray #2 and align with #1 (t=3b). As agent #2's PrinceRank indicates, the latter option is preferred, enabling #1 to accomplish its objective of fracturing the opposition.
 
@@ -209,19 +209,19 @@ Even though we've glossed over some of the finer points — for example, the siz
 
 Most of the examples I have given thus far have involved hierarchical power structures, even if some of them had been undergoing processes of degeneracy. But multiple hierarchies often coexist together in a single system, forming alliances that sit in potential competition. For example, each of the three power structures below depicts multiple alliances in what are arguably bipolar worlds:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20alliances%20polarity.png" width="325" />
 
 PrinceRank still manages to reasonably reflect each agent's level of satisfaction in these structures.
 
 Hegemonic agents do not like when their tributary states have positive relationships with other powerful agents. They prefer that tribute be given exclusively to them. For example:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20alliances%20exclusive%20tribute.png" width="225" />
 
 Here the focal agent's PrinceRank declines when one of its tributaries also pays allegiance to a rival power.
 
 Given this hegemonic preference for exclusivity of tribute, weaker members of a multipolar system are often faced with a choice of which major power to align with. In the scenarios below, the focal agent can choose between joining either of two alliances:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20alliances%20choice.png" width="250" />
 
 The variations in PrinceRank show that each hegemon would prefer that the focal agent join its gang. For them, every alternate alignment is a double loss: less power for themselves, and more power for a competitor. In the example given, it would be better for the focal agent to align with the alliance on the left. However, the choice might be different if the major power on the right were significantly stronger.
 
@@ -229,11 +229,15 @@ The international relations literature often refers to idiomatic behavior such a
 
 Balancing, bandwagoning, and buck-passing can all be represented in the context of abstract power structures. Consider a scenario in which there is one hierarchy, led by the focal agent, and a separate, rival structure:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20alliance%20setup.png" width="100" />
 
 The question is what options the focal agent has for containing its large rival in the southeast. Balancing here can be construed in two different ways: as the initiation of aggression to cut down a rival, or as the formation of an alliance that counterbalances the rival by building strength. Bandwagoning and buck-passing are also depicted below:
 
-<img src="" width="" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20balancing%201.png" width="325" />
+
+Bandwagoning and buck-passing are depicted below:
+
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20balancing%202.png" width="275" />
 
 Even without a full game tree to help us reason through this situation, PrinceRank exposes the preferences of the relevant parties to help us understand what outcomes are possible and mutually desirable.
 
