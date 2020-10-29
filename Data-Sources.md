@@ -13,3 +13,8 @@
 * International Monetary Fund, World Economic Outlook Database (PPP from 1980).
 
 * Seshat Project, Seshat Global History Databank, available at http://seshatdatabank.info.
+
+
+___
+
+Next page: [[Prior Work]]
