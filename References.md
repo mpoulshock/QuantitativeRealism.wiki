@@ -78,6 +78,8 @@
 
 * Coulomb, Fanny. _Economic Theories of Peace and War_. Routledge, 2004.
 
+* Daggett, Stephen. [_Costs of Major U.S. Wars_](https://fas.org/sgp/crs/natsec/RS22926.pdf), Congressional Research Service 7-5700, 2010. 
+
 * Dale, Stephen Frederic. _The Orange Trees of Marrakesh: Ibn Khaldun and the Science of Man_. Harvard University Press, 2015.
 
 * Davies, Norman. _Europe: A History_. Harper Perennial, 1998.
@@ -412,7 +414,7 @@
 
 * Zagorin, Perez. _Thucydides: An Introduction for the Common Reader_. Princeton University Press, 2008.
 
-* Zeev Maoz, Paul L. Johnson, Jasper Kaplan, Fiona Ogunkoya, and Aaron Shreve. _The Dyadic Militarized Interstate Disputes (MIDs) Dataset: Logic, Characteristics, and Comparisons to Alternative Datasets_. Journal of Conflict Resolution, 2018, DOI: journals.sagepub.com/ doi/full/10.1177/0022002718784158. Version 4.3.
+* Zeev Maoz, Paul L. Johnson, Jasper Kaplan, Fiona Ogunkoya, and Aaron Shreve. _The Dyadic Militarized Interstate Disputes (MIDs) Dataset: Logic, Characteristics, and Comparisons to Alternative Datasets_. Journal of Conflict Resolution, 2018, Version 4.3.
 
 * Zinn, Howard. _A People's History of the United States_. HarperCollins, 1995.
 
