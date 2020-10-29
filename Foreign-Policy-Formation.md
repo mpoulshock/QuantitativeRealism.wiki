@@ -10,6 +10,7 @@ This section will cover:
 * [[Implications of PrinceRank]]
 * [[Legal Moves]]
 * [[Move Selection]]
+* [[Move Sequences and Distributions]]
 
 ___
 
