@@ -1,6 +1,6 @@
 There are five fundamental definitions. We will encounter other defined concepts as we go, but for the most part they will be built up from these foundational notions.
 
-### Agent
+## Agent
 
 First, an **agent** is an individual actor or a collection of individuals presumed to be acting in concert, in other words, a political unit. An agent can represent any number of real world political entities that are able to amass and utilize power. It could be a country, an institution, a group of people, or an individual person. It could even be a planet, should intergalactic warfare ever become a concern. China, the Persian Empire, the Egyptian Pharaoh, the British Labour party, a high school principal, a oil company lobbyist, a terrorist cell, Human Rights Watch, and Singapore could all be agents in a power structure. That the definition of agent can be used at so many levels of social magnification goes a long way towards explaining the wide applicability of quantitative realism. Because this book focuses on world order, an agent in the models below is likely to be an empire, a nation, or some other large-scale political entity.
 
@@ -10,7 +10,7 @@ As a rule of thumb, we can expect that the more an agent reflects a real world a
 
 I sometimes use the term **player** as a synonym for agent, particularly when referring to the model as if it were a formal game.
 
-### Power
+## Power
 
 Second, **power** is a quantity reflecting an agent's ability to affect the power of other agents. This is a deliberately recursive definition and in that sense, it's mildly unsatisfying. But it strikes at the heart of what is obvious about power: those who have it can render others powerless, or conversely, empower them. Power is essentially the capacity to administer rewards and punishments, carrots and sticks. It could be loosely thought of as well-being or capital. It's a broad, deliberately abstract definition, not meant to correspond at all times to a single real-world quantity. In some contexts, it may not necessarily be measurable at all, such as where its means of use are unquantifiable or where there are many of them. Whatever specific form it may take, power must allow for a fungibility between wealth and violence. Capital must be convertible into violence, and vice versa.
 
@@ -18,15 +18,15 @@ One might object to this definition as being circular or reductive, or even mean
 
 Another, related, objection is that the definition of power above is really offbeat and not in line with how power is conceptualized in the social sciences. While the concept is indeed slippery, there is a fairly strong consensus in political science, international relations, sociology, anthropology, and psychology that power essentially has to do with the ability of one agent to compel another to do something it would not otherwise do [CITE]. Glossing over a host of nuances and semantic squabbles, I will merely point out that there is not necessarily a conflict between this traditional definition and the one I proposed above. My definition is simply more abstract, encompassing both the means of compulsion, be it carrots or sticks, and the act being compelled. This is not to say that my definition is in some objective sense superior, but merely that making it will allow us to better understand power relations within a network of agents.
 
-### Action
+## Action
 
 The third definition is that of an **action**. An action is an allocation or transfer of power from one agent to another. Actions are what cause other agents' power levels to change. They are essentially the relationships that agents form with each other, and they can be either friendly or antagonistic, and to varying degrees. 
 
-### Tactic
+## Tactic
 
 One agent's actions toward the other agents in the system is called a **tactic**. A tactic is essentially an agent's foreign policy, expressed numerically. A tactic is a list of numbers indicating the agent's actions with respect to the other agents.
 
-### Power structure
+## Power structure
 
 The fifth and final definition is that of a power structure, which I introduced earlier in the book. This is our primary object of concern. In everyday life, this term refers to a system of relationships in which power and authority are distributed among people or organizations. We will be using it in exactly the same way, but as an abstraction that can be applied to a variety of real world situations.
 Power structures are readily comprehended visually, as graphs. For example, here are three power structures:
