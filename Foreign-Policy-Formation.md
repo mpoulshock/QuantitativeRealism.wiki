@@ -6,7 +6,6 @@ This section will cover:
 
 * [[General Challenge]]
 * [[Utility Function]]
-* [[PrinceRank]]
 * [[Definition of PrinceRank]]
 * [[Implications of PrinceRank]]
 * [[Legal Moves]]
