@@ -27,13 +27,6 @@ The project uses the Wolfram Language and C++ to investigate these questions.
    1. [[Conceptual Foundations]]
    1. [[Power in Motion]]
    1. [[Foreign Policy Formation]]
-      1. [[General Challenge]]
-      1. [[Utility Function]]
-      1. [[PrinceRank]]
-      1. [[Definition of PrinceRank]]
-      1. [[Implications of PrinceRank]]
-      1. [[Legal Moves]]
-      1. [[Move Selection]]
    1. [[Systemic Metrics]]
 1. **Results and Discussion**
    1. [[Abstract Results]]
