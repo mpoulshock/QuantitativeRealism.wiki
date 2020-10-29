@@ -33,7 +33,7 @@ In contrast, when looking at the remote past, remote in the sense of time, place
 
 The same challenge applies to appreciating the role of power in the present. If power is one of the central concepts for understanding history, then it must play the same role in illuminating the present, since the present is feverishly generating tomorrow's history, being propelled by the same impetus. When we benefit from a power structure, we're disinclined to view our privileges as deriving from it (although those who are less privileged may have fewer illusions about this). The present is difficult to see clearly because we consume media diets of spin, deception, and ideology, and are taught fictionalized narratives of history from an early age. Moreover, the significance of events that occur in our lifetimes is not always fully clear, as it can take generations for the historical record to be sufficiently developed, for long-held secrets to be unearthed, and for causal patterns to be identified and given their appropriate weight. So while we may be able to recognize the past as primarily a struggle for power, we're likely to mistakenly believe that the present is a struggle for principle.
 
-## Power as Fluid Flow
+## The Dynamic Nature of Power.
 
 So what is power, this curious, ubiquitous thing that everyone keeps fighting over? Where does it come from? How do you get it? Why is it so ephemeral?
 
