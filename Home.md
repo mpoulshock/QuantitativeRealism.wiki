@@ -31,9 +31,6 @@ The project uses the Wolfram Language and C++ to investigate these questions.
 1. **Results and Discussion**
    1. [[Abstract Results]]
    1. [[Historical Modeling]]
-      1. [[General Modeling Considerations]]
-      1. [[Evidence of the Law of Motion]]
-      1. [[World War II]]
    1. [[The World Power Structure]]
 1. **Conclusions**
    1. [[Tentative Conclusions]]
