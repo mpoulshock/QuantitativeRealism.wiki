@@ -1,6 +1,6 @@
-Here we describe the technical apparatus of quantitative realism. 
+Here we describe the technical representation of quantitative realism. 
 
-# Power Structure
+## Power Structure
 
 A power structure is an object composed of a size vector **s** and a tactic matrix **T**. In the Wolfram Language, a power structure is represented using an Association object of the form:
 
@@ -12,7 +12,7 @@ For convenience, we define the function `PowerStructure[s,T]` as a way to instan
 
 The variable `n` represents the number of agents in the power structure. It is often convenient to refer to agents by an index number `i` that indicates the position of that agent's data in each data structure. (In the Wolfram Language, list indexes start at 1, not 0.)
 
-# Size Vector
+## Size Vector
 
 The variable s, for size, is a nonnegative number representing the amount of power an agent has. The larger the number, the greater the agent's power. It is always the case that s >= 0. Zero power means that the agent has no influence and is effectively dead.
 
@@ -34,9 +34,11 @@ RandomS[n_] := NormalizeS[RandomReal[{0, 1}, n]]
 
 Random power structures are useful points of departure for exploring the consequences of quantitative realism.
 
-# Tactic Matrix
+## Tactic Matrix
 
 A tactic τ is expressed as a vector of real numbers, indicating how an agent's power is to be allocated to the other agents and to itself. The element `Subscript[τ, j]` represents the amount of power being allocated from the agent whose tactic vector it is to agent j. The slot in the tactic vector at the agent's own index number indicates the amount of power that the agent is self-allocating, in other words, keeping to itself and not transferring to other agents. Constructive action in a tactic vector is represented by a positive number; destructive action by a negative number.
+
+### Conventions
 
 There are four conventions related to tactic vectors. The first is that every element of a tactic vector must be between -1 and 1. Second, an agent cannot use more (or less) power than it has. Therefore, the sum of the absolute values of the numbers in the vector must be 1. Expressing these two rules mathematically, we get:
 
@@ -86,6 +88,8 @@ This function uses our initial definition of RandomTactic above to build a tacti
 
 Note that ρ does not set a fixed amount, but instead a floor below which the self-allocation percentage cannot fall.
 
+### Social Inertia
+
 One way to implement the concept of social inertia (Axiom 6) is to limit the tactical choices available to an agent to tactic vectors that are in some way nearby the agent's current tactic. That way, when the agent considers its possible moves, it only looks at those within a certain tactical distance. A natural way to define this is using the Euclidean distance between the two tactic vectors, either `EuclideanDistance[a,b]` or `Norm[a-b]`. We can use the parameter σ to define the maximum acceptable distance and then exploit this concept to generate random tactics that are within σ nearness of our starting tactic:
 
 ```
@@ -97,6 +101,8 @@ The function above works by: (1) starting from a point represented by the origin
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Cross-polytope%20social%20inertia.png" width="200" />
 
 This implementation is admittedly quick-and-dirty. For one thing, it does not enforce the self-allocation percentage ρ, so any nonconforming tactic vectors will have to be discarded. For another, as illustrated in the image above, the random points are not distributed evenly across the surface of the cross-polytope, but instead tend to cluster at the perimeter of the circle defined by σ. Finally, rendering agent i's self-allocation positive can bring the resulting tactic out of the σ radius. At any rate, more complex versions of this function could be created that address these deficiencies, but for our purposes here that will not be necessary.
+
+### Random Tactic Matrices
 
 The tactic vectors of the agents are aggregated together into a tactic matrix **T** in which each tactic vector is a column vector. The tactic matrix encodes all information about how power is allocated within the power structure. We generate random tactic matrices using the function:
 
@@ -113,6 +119,8 @@ Even though the data structures and algorithms in the model are fundamentally nu
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20diagram.png" width="200" />
 
 Even though this is easier to understand than a raw numeric data structure, it's still fairly busy, showing every transaction among the agents. It also violates Axiom 5's assumption that all relationships are reciprocal in polarity.
+
+### Ternary Tactics
 
 For these and other reasons, it is easier to initialize and interpret simulations using ternary matrices, which use 1 to represent constructive power, -1 for destructive power, and 0 for null relationships. For most of the simulations in this book, tactic vectors and matrices are composed of only the elements {-1, 0, 1}. They are then converted to legal (continuous) tactic objects, with power being allocated equally among the downstream agents. A ternary tactic matrix can be legalized using the function:
 
