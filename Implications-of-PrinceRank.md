@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 In this section, we explore some of the implications of the PrinceRank metric:
 
@@ -14,7 +14,7 @@ In this section, we explore some of the implications of the PrinceRank metric:
 * [Unity under threat](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#unity-under-threat)
 * [Other notable characteristics](https://github.com/mpoulshock/QuantitativeRealism/wiki/Implications-of-PrinceRank#other-notable-characteristics)
 
-# Structural Ideals
+## Structural Ideals
 
 What would an agent's ideal world would be like according to PrinceRank? That is, if an agent could structure the relations of a system of equally-sized agents however it wished, what would that power structure be? When we explore possible continuous tactic matrices and select the one that gives an agent the highest PrinceRank, we get something like this:
 
@@ -38,7 +38,7 @@ One has to correct such asymmetries before applying PrinceRank, and this can be 
 
 which seems like a much sounder appraisal of the situation at hand. For this reason, the discussion below focuses primarily on ternary tactics, which are implicitly symmetrized.
 
-# Pairwise Preferences
+## Pairwise Preferences
 
 When there are only two actors in a power structure, what relationships are preferred as a function of their relative sizes?
 
@@ -80,7 +80,7 @@ The incentive structure described above aligns with certain interpretations of p
 
 We can crudely summarize the bilateral preferences described above as: generally engage in positive exchange, but cut down potential rivals. We have seen some initial evidence that, at the level of large-scale power structures such as empires and nation states, this is this a reasonable first approximation of macro-historical patterns.
 
-# Triadic Structures
+## Triadic Structures
 
 What about three-agent (triadic) ternary power structures? How would an agent order them according to PrinceRank? Let's consider all triadic ternary structures in which all agents have the same size. There are 18 such scenarios that are unique from a focal agent's perspective. When we sort these by PrinceRank, there is a fair amount of variation in the ordering that results from the parameters chosen. However, the most preferred and least preferred structures tend to remain in the same general place in the list, regardless of the parameter choices. Here are four of the most preferred structures:
 
@@ -108,7 +108,7 @@ The power structures above all have the same size. Here's how PrinceRank is asse
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/IPR%20triadic%20random.png" width="500" />
 
-# Hierarchy
+## Hierarchy
 
 As is evident from an agent's ideal power structure and from the triadic preferences just shown, agents have strong affinities for hierarchy — specifically, hierarchies in which they are the hub. A full account of hierarchy formation will have to wait until the next chapter, when we analyze the dynamics of genuine game play. But even at this stage we can get a sense of how PrinceRank creates a gradient towards hierarchical structures.
 
@@ -126,7 +126,7 @@ Another, presumably related, structural factor that pushes systems towards hiera
 
 The hierarchy, far left, has the highest total PrinceRank out of the examples given. In my experimentation, I have yet to find an exception, although I cannot offer proof that this is universally true. I assume that the reason for this phenomenon is that a hub agent is rewarded with so much PrinceRank that it carries the total to an extreme. Regardless, if PrinceRank is equated with well-being, then a hierarchical structure is the topology that maximize's the population's well-being — setting aside the question of whether that well-being is distributed equitably, which it clearly is not.
 
-# Maintaining Hierarchy
+## Maintaining Hierarchy
 
 Since at least Machiavelli, one strand of realist thought has concerned itself with the maintenance of hierarchy. The idea is that a hegemonic agent at the epicenter of a hierarchy must be vigilant about maintaining its position against possible rivals, and it must discipline coalition members in order to maintain supremacy. As PrinceRank indicates, hub agents don't like when their tributary states are attacked by third parties:
 
@@ -159,7 +159,7 @@ The hegemon facing infighting or collusion will have to apply carrots and sticks
 
 The focal agent's PrinceRank is slightly higher in the structure on the right, where the infighting is occurring.
 
-# Rebellion
+## Rebellion
 
 The desire to rebel against a power structure, and the converse desire of powerful agents to resist disturbance, forms a theme that permeates all of history. The representation of those desires in the context of quantitative realism is straightforward, and PrinceRank reflects the kinds of incentives that one would naturally expect to see.
 
@@ -185,7 +185,7 @@ After the hegemon is defeated (t=5), the victors form a new hierarchy (t=6). In 
 
 PrinceRank can account for the basic incentive patterns of revolution: agents willing to absorb the short-term pain of fighting in order to achieve the long-term benefits of a newly balanced order, and established powers that struggle to maintain the status quo.
 
-# Divide and Rule
+## Divide and Rule
 
 Divide and rule, also known as divide and conquer, is a classic strategy of political control. It entails breaking up larger concentrations of power by sparking rivalries and preventing smaller agents from linking up. In quantitative realism, an agent can't interfere directly with the relationship of two other parties, and it can't create dissension by spreading lies, as there are simply no mechanisms in the model to accomplish that. However, agents can nonetheless choose tactics that use rewards and punishments to break up rival coalitions.
 
@@ -205,7 +205,7 @@ In the example shown, the agent carrying out divide and rule (#1) used a combina
 
 Even though we've glossed over some of the finer points — for example, the sizes of the agents here do not change at the various time steps — it should be evident that PrinceRank helps illuminate the essential logic underlying divide and rule: both the preference structure that motivates it and the mechanism of its attainment. We will delve deeper into this theme in the next chapter.
 
-# Competing Alliances
+## Competing Alliances
 
 Most of the examples I have given thus far have involved hierarchical power structures, even if some of them had been undergoing processes of degeneracy. But multiple hierarchies often coexist together in a single system, forming alliances that sit in potential competition. For example, each of the three power structures below depicts multiple alliances in what are arguably bipolar worlds:
 
@@ -241,7 +241,7 @@ Bandwagoning and buck-passing are depicted below:
 
 Even without a full game tree to help us reason through this situation, PrinceRank exposes the preferences of the relevant parties to help us understand what outcomes are possible and mutually desirable.
 
-# Latent Tension
+## Latent Tension
 
 Some power structures have intrinsic stress due to the incentives of certain agents to initiate conflict. We can explore this latent tension by looking at power structures in which there is no active conflict, but where PrinceRank suggests that a party has an incentive to start one. 
 
@@ -268,7 +268,7 @@ Obviously, the same kind of tension can exist between any two agents in a system
 
 Power structures with latent tension illustrate the basis of the fear and insecurity that agents experience in an anarchic setting. PrinceRank highlights the fact that power structures that appear to be in equilibrium may actually be fraught with destructive potential.
 
-# Unity under Threat
+## Unity under Threat
 
 Another theme in power politics is that agents tend to unify in the face of a common threat. To see how PrinceRank accounts for this incentive, consider the four power structures below:
 
@@ -284,7 +284,7 @@ Now the focal agent's PrinceRank increases by a factor of 1.8 when transitioning
 
 The tendency of agents to unify in the face of a common threat is another theme that will arise in the next chapter. The point for now is that PrinceRank recognizes that preference.
 
-# Other Notable Characteristics
+## Other Notable Characteristics
 
 PrinceRank has a few other characteristics that are worth mentioning before we turn our attention to other concepts.
 
