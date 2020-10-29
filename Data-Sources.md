@@ -24,6 +24,8 @@ The following data sets relate to international relations, conflict, and trade:
 * UCDP, [International conflict data sets](https://ucdp.uu.se/downloads/index.html).
 * Wikipedia, [List of proxy wars](https://en.wikipedia.org/wiki/List_of_proxy_wars).
 * Wikipedia, [List of wars by death toll](https://en.wikipedia.org/wiki/List_of_wars_by_death_toll).
+* [Digital Attack Map](https://www.digitalattackmap.com/#anim=1&color=0&country=ALL&list=0&time=18285&view=map) (real time analytics of cyber conflict).
+* [Integrated Crisis Early Warning System (ICEWS) Dataverse](https://dataverse.harvard.edu/dataverse/icews) (event coding of international political news).
 
 ### International Trade, Assistance, and Cooperation
 
@@ -36,7 +38,9 @@ The following data sets relate to international relations, conflict, and trade:
 * Roodman, David. [Net Aid Transfers data set](https://davidroodman.com/data/) (1960–2016).
 * William & Mary, [AidData](https://www.aiddata.org/datasets) (data on international aid transfers).
 
-## National and Community Power Structures
+## Other
+
+* Dotlan, [EVE maps](https://evemaps.dotlan.net/) (real-time alliance and conflict information for the EVE Online computer game).
 
 ___
 
