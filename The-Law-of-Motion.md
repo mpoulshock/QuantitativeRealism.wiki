@@ -1,4 +1,4 @@
-# The Law of Motion
+## Description
 
 The relationships in a power structure determine how the sizes of the agents change over time. Constructive relationships cause the agents to grow; destructive ones cause them to shrink. As power flows around the network, some agents rise in strength and other agents weaken. This process is depicted visually below, acting over four time steps:
 
@@ -40,7 +40,7 @@ Another phenomenon to note, one that is a consequence of Axiom 2, is that even i
 
 The attack itself expends power, so the attacking agent shrinks, albeit at a slower rate than the agent being attacked.
 
-# Derivation and Formal Representation
+## Derivation and Formal Representation
 
 Let's look at the mathematical derivation and see how it can be implemented in code.
 
