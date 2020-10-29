@@ -1,4 +1,4 @@
-# Motivation
+## Motivation
 
 This notion of utility considers only the sizes of the agents in a power structure. It is clearly onto something important and interesting in the way it enables the comparison of different power structures. However, it would be very useful to have a metric that also took into consideration the agents' interrelationships. That way, we would be able to see how the alliance structure of the entire network affects each agents' preferences. For example, is an agent in a beneficial position within the network? Or is its security being compromised, with one of its allies being attacked by another agent? We have no way to know these things with the utility function alone.
 
@@ -8,7 +8,7 @@ To illustrate, the four power structures below all have the same size vector, an
 
 We need a metric that quantifies an individual agent's preference for a particular power structure, that takes into account the entire structure: both the size vector and the tactic matrix. We can achieve this objective by combining the utility function with the law of motion.
 
-# Definition
+## Definition
 
 We define PrinceRank as follows: For a given power structure, run the law of motion, find the agents' utility at each time step, and then add up the total utility over time, weighting future time steps less heavily than those closer to the present.
 Expressed mathematically, the equation is:
@@ -30,6 +30,8 @@ PrinceRank[s_, T_] := (1-δ) Sum[δ^t * Utility[Simulate[s, T, t+1]], {t, 0, Inf
 ```
 
 which has the same structure as the equation above. Note that this implementation is rather inefficient due to the repetitive invocation of Simulate. Also, for practical purposes, Infinity in the above function can be replaced with `Floor[Log[δ,x]]`, which gives the number of time steps required to approximate PrinceRank by ignoring negligible future states, with the degree of negligibility determined by x (0.1 should suffice).
+
+## Behavior
 
 To help make the PrinceRank equation a bit more transparent, consider the three plots below. On the left is the discounting function, which weighs near-term values more heavily than values farther in the future. In the middle is the utility of an agent in a random simulation of the law of motion. And on the right is discounted utility, which is what you get when you multiply the utility curve by the discounting function. The area under the discounted utility curve, multiplied by 1-δ, is PrinceRank.
 
