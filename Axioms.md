@@ -2,9 +2,9 @@ Power structures are not static in time. There are two processes at work that ca
 
 There are seven principles that describe how power structures change over time. Six of these principles are fundamental assumptions, or axioms. One of the principles is a shortcut assumption, or heuristic, that we make for convenience. There are model parameters associated with the axioms that allow us to be precise about the degree to which the axioms have their specified effect. The parameters allow the qualitative statements in the axioms to be quantified.
 
-# Principles of Vertex Change
+## Principles of Vertex Change
 
-## Axiom 1: Effect of constructive action
+### Axiom 1: Effect of constructive action
 
 Constructive action is an expenditure of power that increases the power of another agent by more than the amount expended. Constructive action among states might entail trading goods or services, forming a military alliance, supporting an ally with troops and weapons, paying tribute, providing disaster relief, engaging in cultural exchange, or giving other forms of assistance. As a result of a constructive action, the acting agent loses power and the receiving agent gains power. For instance, in a transfer of one unit of constructive power, the acting agent will lose one unit and the receiving agent will gain more than one unit. When agents cooperate by reciprocating constructive exchanges, they make each other more powerful, with each becoming better off than they were before the exchange.
 
@@ -12,7 +12,7 @@ When one agent allocates a positive amount of power to another, the amount recei
 
 This may seem arbitrary, but the effect is that when two agents both cooperate by acting constructively towards each other, they both increase slightly in strength as a result of the cooperation. Take the example of a sale of oil between two countries. We can assume that to the purchaser, the oil was more valuable than the money it paid, otherwise it wouldn't have purchased it. Likewise, the money must have been more valuable to the seller than the oil was, or else it wouldn't have put the oil on the market. The transaction served to increase the well-being of both parties. In the case of economic transactions, this increase is a manifestation of the division of labor and the benefits of exchange, and similar justifications can be put forward for other types of transactions. Power is not zero sum: agents can work together to create more of it, with constructive actions building upon each other in a kind of compound interest. The benevolence multiplier allows agents in the model to achieve mutual benefit (growth in power) by cooperating with each other. Power used towards benevolence is expressed as a positive number.
 
-## Axiom 2: Effect of destructive action
+### Axiom 2: Effect of destructive action
 
 Axiom 2: Effect of destructive action. Destructive action is an expenditure of power that decreases the power of another agent, with more impact than constructive action. Destructive action entails the use of violence or the imposition of unwanted consequences. It includes actions like military assault, siege, bombardment, killing, destruction of property and infrastructure, and terrorism. Both the acting agent and the receiving agent lose power as a result of destructive action. Since it is easier to harm another agent than to help them, and easier to destroy value than it is to create it, destructive action has a greater impact than constructive action. For example, it costs much less to raze a city than it does to build (or rebuild) it, and it's much easier to harm someone than to help them to the same degree. When a unit of destructive power is transferred, the acting agent loses one unit and the receiving agent loses more than they would have gained had the transfer been constructive.
 
@@ -20,7 +20,7 @@ Destructive action destroys power.  Like constructive action, it is subject to a
 
 Axiom 2 is essentially a statement about entropy and the ease with which states of disorder can be reached, as compared to the amount of effort required to create or impose order. Accordingly, one unit of destructive power reduces the recipient's power by more than the same amount of constructive power would increase it.
 
-## Axiom 3: Dissipation of unused power
+### Axiom 3: Dissipation of unused power
 
 Axiom 3: Dissipation of unused power. Agents tend to dissipate power and become weak. They need to consume some baseline amount of constructive power to survive, and if they don't, they will eventually perish. When power is not in motion, it is subject to a kind of depreciation. The amount of depreciation is governed by the parameter λ, such that λ <= 1. 
 
@@ -28,21 +28,21 @@ Agents can't interact with no one and expect their power level to stay the same 
 
 This axiom is rooted more in aesthetics than necessity. Simply put, it seems like it should be the case. For example, if a trading nation were to suddenly disconnect from the rest of the international trade network, we would expect it to undergo a sudden and severe economic contraction. That's the effect that this axiom models. However, in the practical simulations that we run, it tends to have little impact on the outcome. For this reason, we can take a relaxed approach and allow λ to be equal to 1, even though doing so undercuts the rationale for this axiom.
 
-# Principles of Edge Change
+## Principles of Edge Change
 
-## Axiom 4: Pursuit of absolute and relative power
+### Axiom 4: Pursuit of absolute and relative power
 
 Agents prefer other agents to be relatively weak. They are preoccupied with how much power other agents have. They want to be relatively powerful while keeping others relatively powerless. Moreover, given the choice, agents would prefer that their competition be weak and divided, rather than strong and united. For example, an agent would generally prefer five competitors with one unit of power each to one competitor with five units of power. At the same time, agents want to become more powerful in absolute terms, meaning that they want the amount of power they have to go up, rather than to decrease or remain constant.
 
 As described elsewhere, the utility function quantifies an agent's preference, taking into account the absolute and relative sizes of the agents. Within this function, the parameter α controls the importance of absolute versus relative power.
 
-## Axiom 5: Social inertia
+### Axiom 5: Social inertia
 
 It cannot be the case that agents are free to choose whatever tactics they like. In the real world, the past, or more specifically the present, binds their options. For example, a country could not one day suddenly alter its entire foreign policy. Processes like trade agreements, peace talks, mergers and acquisitions, and divorces all take time, because social relationships have a kind of stickiness that resists rapid change. This phenomenon is called [[social inertia|https://en.wikipedia.org/wiki/Social_inertia]], and it makes it less likely that agents will be able to effect dramatic tactical changes.
 
 The parameter ρ is used to express the degree of social inertia present in a power structure.
 
-## Axiom 6: Ongoing interaction
+### Axiom 6: Ongoing interaction
 
 Agents engage in ongoing interaction. They do not interact merely one time. Nor do they necessarily know how long the interaction will continue, but they expect to continue interacting with each other in the future.
 
@@ -50,13 +50,13 @@ The ongoing interaction of the agents is not controlled by a parameter per se, b
 
 It is theoretically possible to devise a continuous-time model of quantitative realism, replacing the difference equations below with differential equations. However, for computational purposes, discrete time models are easier to manage and that is what we use here.
 
-## Heuristic 1: Reciprocity
+### Heuristic 1: Reciprocity
 
 Though agents could behave asymmetrically towards each other, with one engaging in a constructive action and the other engaging in a destructive one, such asymmetrical actions are likely to be short-lived. A constructive action will likely only be continued if it is reciprocated, and an agent who is attacked will tend to attack back [Axelrod 1984]. So relationships are presumed to be reciprocal. This means that agent actions towards each other have the same polarity, even if each agent does not necessarily allocate the same amount of power. To resolve cases in which agents cannot agree on a relationship, this axiom assumes that one agent can start a conflict unilaterally, whereas cooperation requires mutual consent.
 
 There is no parameter associated with the reciprocity axiom. This may suggest that this axiom is not actually fundamental, and that it can instead be derived from the other axioms.
 
-# The Axioms and Political Realism
+## The Axioms and Political Realism
 
 Consolidating the above, here are the principles and their associated parameters:
 
