@@ -59,4 +59,4 @@ Information in subsequent wiki sections provides additional context on the quest
 
 ___
 
-Next page: [[Prior Work]]
+Next page: [[Conceptual Foundations]]
