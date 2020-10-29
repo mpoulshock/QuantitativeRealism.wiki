@@ -1,3 +1,5 @@
+## Motivation
+
 A utility or objective function defines a value that a particular model seeks to optimize. It is a way to quantify an individual's preferences over some domain of choices. Here we define a utility function for agents based on their presumed desire for both absolute and relative power, as stated in Axiom 4.
 
 To recap what Axiom 4 asserts, agents generally want to increase their power in an absolute sense. They want their well-being, capital, and capacity to affect events to rise whenever possible. For example, given the two power structures below, the focal agent (highlighted in red) would prefer the structure on the left, in which it is stronger:
@@ -17,6 +19,8 @@ An agent's fantasy is to be very large, with tiny competitors, or to have 100% o
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foreign%20Policy/Utility%20BW%204.png" width="115" />
 
 These two flavors of greed — absolute and relative — are sometimes in tension, such as when one agent can grow in absolute terms only by allowing another agent to grow even more, or when one agent can dominate another in a relative sense only by suffering a reduction in absolute power.
+
+## Derivation and Definition
 
 We encode these conflicting objectives into the utility function u, with the proportion of absolute versus relative greed controlled by the utility exponent α, one of the model parameters. Here's how the utility function is derived.
 We can approximate the combination of absolute and relative greed with:
@@ -42,6 +46,8 @@ Implemented in code, the utility function takes the size vector and returns a ve
 ```
 Utility[s_] := s^α/Total[s^2]
 ```
+
+## Behavior
 
 To give a feel for how the utility function rates different situations, here are the size and utility vectors of a few small power structures, where α=2.25:
 
