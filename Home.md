@@ -14,7 +14,7 @@ The major questions are:
 
 The project uses the Wolfram Language and C++ to investigate these questions.
 
-## Contents
+## Content Summary
 
 1. **Introduction**
    1. [[A Few Quotes]]
