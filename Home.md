@@ -26,9 +26,6 @@ The project uses the Wolfram Language and C++ to investigate these questions.
 1. **Methods**
    1. [[Conceptual Foundations]]
    1. [[Power in Motion]]
-      1. [[The Law of Motion]]
-      1. [[Physical Distance]]
-      1. [[Competition for Scarce Resources]]
    1. [[Foreign Policy Formation]]
       1. [[General Challenge]]
       1. [[Utility Function]]
