@@ -1,3 +1,5 @@
+## Description
+
 In quantitative realism, the power struggles in the model are over nothing more than power itself. In the real world, however, power struggles are often waged over the control of scarce resources. A resource could be many things, including: land, oil, rare earth minerals, food, and water. Here we show how the basic model can be extended to include resources that can be disputed and possessed.
 
 A very simple way to add resources to a power structure is to treat them as nodes that give a certain amount of power to whichever agents exclusively possess them.
@@ -15,6 +17,8 @@ With resource nodes introduced into a power structure, how is it decided which a
 This rule gives a right of continued possession to whichever agent already has a resource, and any resource that is claimed by only one agent goes to that agent. 
 
 The rule implies that when two agents both want to control a resource, two scenarios are possible: First, if one of them already possesses it, the other one has to create incentives for the owner to give up possession. Second, if neither of them own it, they have to fight it out until one of them gives up their claim. Again, other rules are possible, but this seems minimalistic in terms of both the assumptions it makes and the data structures it requires.
+
+## Formal Representation
 
 To implement this rule, we need to add three data objects to a power structure: a resource vector, a possession matrix, and a contention matrix.
 
