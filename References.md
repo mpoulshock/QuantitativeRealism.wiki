@@ -14,9 +14,9 @@
 
 * Axelrod, Robert. _The Complexity of Cooperation: Agent-Based Models of Competition and Collaboration_. Princeton University Press, 1997.
 
-* Axelrod, Robert. _A Model of the Emergence of New Political Actors_, in Nigel Gilbert and Rosaria Conte (eds.), _Artificial Societies: the Computer Simulation of Social Life_. London: University College Press, 1995.
+* Axelrod, Robert. [_A Model of the Emergence of New Political Actors_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/Political%20Science%20and%20Sociology/Simulation/Building%20New%20Political%20Actors%20-%20Axelrod.pdf), in Nigel Gilbert and Rosaria Conte (eds.), _Artificial Societies: the Computer Simulation of Social Life_. London: University College Press, 1995.
 
-* Axelrod, Robert and D. Scott Bennett. _A Landscape Theory of Aggregation_. British Journal of Political Science, Vol. 23, No. 2, pp. 211-233, 1993.
+* Axelrod, Robert and D. Scott Bennett. [_A Landscape Theory of Aggregation_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Quantitative%20IR/Axelrod%20-%20A%20Landscape%20Theory%20of%20Aggregation.pdf). British Journal of Political Science, Vol. 23, No. 2, pp. 211-233, 1993.
 
 * Axelrod, Robert. _The Evolution of Cooperation_. Basic Books, 2006.
 
@@ -62,7 +62,7 @@
 
 * Chagnon, Napoleon A. _Noble Savages: My Life Among Two Dangerous Tribes -- the Yanomamo and the Anthropologists_. Simon & Schuster, 2014.
 
-* Chang, Chin-Lung. _A Measure of National Power_. Available at www.analytickecentrum.cz/upload/soubor/original/measure-power.pdf.
+* Chang, Chin-Lung. [_A Measure of National Power_](www.analytickecentrum.cz/upload/soubor/original/measure-power.pdf).
 
 * Chomsky, Noam. _Manufacturing Consent: The Political Economy of the Mass Media_. Pantheon, 2002.
 
@@ -182,7 +182,7 @@
 
 * Hughes-Warrington, Marnie. _Fifty Key Thinkers on History_. Routledge, 2014.
 
-* Huremovic, Kenan. _Rent Seeking and Power Hierarchies: A Noncooperative Model of Network Formation with Antagonistic Links_. FEEM Working Paper No. 45.2014, 2014.
+* Huremovic, Kenan. [_Rent Seeking and Power Hierarchies: A Noncooperative Model of Network Formation with Antagonistic Links_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/Network%20Theory%20and%20the%20Economics%20of%20Networks/Huremovic%20-%20Rent%20Seeking%20and%20Power%20Hierarchies.pdf). FEEM Working Paper No. 45.2014, 2014.
 
 * Isaacson, Walter. _Kissinger: A Biography_. Simon & Schuster, 2005.
 
@@ -274,7 +274,7 @@
 
 * Memmi, Albert. _The Colonizer and the Colonized_. Beacon Press, 1991.
 
-* Minnis, Jack. _The Care and Feeding of Power Structures_. New England Free Press, 1965. Available at https://www.crmvet.org/docs/65_minnis_power-r.pdf.
+* Minnis, Jack. [_The Care and Feeding of Power Structures_](https://www.crmvet.org/docs/65_minnis_power-r.pdf). New England Free Press, 1965.
 
 * Morgenthau, Hans. _Politics Among Nations: The Struggle for Power and Peace_. Knopf, 1954.
 
@@ -298,11 +298,11 @@
 
 * Popper, Karl. _The Poverty of Historicism_. Routledge, 2002.
 
-* Poulshock, Michael. _An Abstract Model of Historical Processes_. Cliodynamics: The Journal of Quantitative History and Cultural Evolution, issue 8(1), 2017.
+* Poulshock, Michael. [_An Abstract Model of Historical Processes_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Quantitative%20IR/Poulshock%20-%20An%20Abstract%20Model%20of%20Historical%20Processes.pdf). Cliodynamics: The Journal of Quantitative History and Cultural Evolution, issue 8(1), 2017.
 
 * Poundstone, William. _The Prisoner's Dilemma: John von Neumann, Game Theory, and the Puzzle of the Bomb_. Anchor, 1993.
 
-* Powell, Robert. _Absolute and Relative Gains in International Relations Theory_. The American Political Science Review, Vol. 85, No. 4, 1991, pp. 1303-1320.
+* Powell, Robert. [_Absolute and Relative Gains in International Relations Theory_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Quantitative%20IR/Powell%20-%20Absolute%20and%20Relative%20Gains%20in%20IR.pdf). The American Political Science Review, Vol. 85, No. 4, 1991, pp. 1303-1320.
 
 * Rapoport, Anatol. _N-Person Game Theory: Concepts and Applications_. Dover Publications, 2013.
 
@@ -354,7 +354,7 @@
 
 * Tellis, Ashley J., et al. _Measuring National Power in the Postindustrial Age_. RAND Corporation, 2000.
 
-* Tellis, Ashley J. _Reconstructing Political Realism: The Long March to Scientific Theory_. Security Studies, Vol. 5, No. 2, 1995, pp. 3-94.
+* Tellis, Ashley J. [_Reconstructing Political Realism: The Long March to Scientific Theory_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Realism%20and%20the%20Balance%20of%20Power/Tellis%20-%20Reconstructing%20Political%20Realism.pdf). Security Studies, Vol. 5, No. 2, 1995, pp. 3-94.
 
 * Thompson, Nato. _Culture as Weapon: The Art of Influence in Everyday Life_. Melville House, 2017.
 
@@ -364,7 +364,7 @@
 
 * Toynbee, Arnold. _A Study of History: Abridgement of Volumes I-X_. Oxford University Press, 1987.
 
-* Treverton, Gregory F. and Seth G. Jones. _Measuring National Power_. RAND National Security Research Division, 2005. Available at www.rand.org/ content/dam/rand/pubs/conf_proceedings/2005/RAND_CF215.pdf.
+* Treverton, Gregory F. and Seth G. Jones. [_Measuring National Power_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Measuring%20Power/RAND%20-%20Measuring%20National%20Power.pdf). RAND National Security Research Division, 2005.
 
 * Trouillot, Michel-Rolp. _Silencing the Past: Power and the Production of History_. Beacon Press, 2015.
 
@@ -398,7 +398,7 @@
 
 * Wilson, Edward O. _Sociobiology: The New Synthesis_. Belknap Press, 2000.
 
-* Wohlforth, William C. (et al). _Testing Balance-of-Power Theory in World History_. European Journal of International Relations, Vol. 13(2), 2007, pp. 155-185.
+* Wohlforth, William C. (et al). [_Testing Balance-of-Power Theory in World History_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Realism%20and%20the%20Balance%20of%20Power/Wohlforth%20-%20Testing%20Balance%20of%20Power%20Theory.pdf). European Journal of International Relations, Vol. 13(2), 2007, pp. 155-185.
 
 * Woodruff, William. _The Struggle for World Power, 1500-1980_. Palgrave Macmillan, 1981.
 
