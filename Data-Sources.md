@@ -4,14 +4,37 @@ This page lists data sources for the quantitative investigation of power structu
 
 The following data sets relate to international relations, conflict, and trade:
 
+### National Power
+
+* Correlates of War Project, [National Material Capabilities](https://correlatesofwar.org) (v5.0) (includes various metrics, including the Composite Index of National Capability (CINC)).
+* International Monetary Fund, World Economic Outlook Database (PPP from 1980).
+* World Bank, [Historical GDP Purchasing Power Parity](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD) (1990-2019).
+* World Bank, [Military expenditure as percentage of GDP](https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS) (1960-2019).
+* [Maddison Project Database](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2018) (2018) (historical GDP).
+* [Penn World Table](https://www.rug.nl/ggdc/productivity/pwt/) (v9.1) (historical GDP).
+* Wikipedia, [List of countries by total wealth](https://en.wikipedia.org/wiki/List_of_countries_by_total_wealth).
+* Seshat Project, [Seshat Global History Databank](http://seshatdatabank.info) (data on historical regions and civilizations).
+
+### International Conflict
+
 * Correlates of War Project, [COW War Data, 1816-2007](https://correlatesofwar.org) (v4.0).
+* Correlates of War Project, [Militarized Interstate Disputes](https://correlatesofwar.org) (v4.3).
+* SIPRI, [International conflict data sets](https://www.sipri.org/databases).
+* PRIO, [International conflict data sets](https://www.prio.org/Data/).
+* UCDP, [International conflict data sets](https://ucdp.uu.se/downloads/index.html).
+* Wikipedia, [List of proxy wars](https://en.wikipedia.org/wiki/List_of_proxy_wars).
+* Wikipedia, [List of wars by death toll](https://en.wikipedia.org/wiki/List_of_wars_by_death_toll).
+
+### International Trade, Assistance, and Cooperation
+
+* Correlates of War Project, [Trade](https://correlatesofwar.org) (v4.0).
 * Correlates of War Project, [Defense Cooperation Agreement Dataset](https://correlatesofwar.org).
 * Correlates of War Project, [Formal Alliances](https://correlatesofwar.org) (v4.1).
-* Correlates of War Project, [Militarized Interstate Disputes](https://correlatesofwar.org) (v4.3).
-* Correlates of War Project, [National Material Capabilities](https://correlatesofwar.org) (v5.0).
-* Correlates of War Project, [Trade](https://correlatesofwar.org) (v4.0).
-* International Monetary Fund, World Economic Outlook Database (PPP from 1980).
-* Seshat Project, Seshat Global History Databank, available at http://seshatdatabank.info.
+* UNESCAP, [Gravity Model of Trade Data](https://trade.unescap.org/analytics/).
+* CEPII, [Bilateral Trade History Dataset](http://www.cepii.fr/CEPII/en/bdd_modele/presentation.asp?id=32) (1827-2014).
+* The RICardo Project, [Trade between Nations](http://ricardo.medialab.sciences-po.fr/#!/) (1800-1938).
+* Roodman, David. [Net Aid Transfers data set](https://davidroodman.com/data/) (1960–2016).
+* William & Mary, [AidData](https://www.aiddata.org/datasets) (data on international aid transfers).
 
 ## National and Community Power Structures
 
