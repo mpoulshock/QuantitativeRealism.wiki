@@ -4,6 +4,7 @@ These abstract results are organized as follows:
 
 * [[Types of Moves]]
 * [[Game Dynamics]]
+* [[Stability and Polarity]]
 * [[Effects of the Parameters]]
 
 ___
