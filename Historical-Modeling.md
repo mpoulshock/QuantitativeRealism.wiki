@@ -2,7 +2,14 @@ In this section, we apply quantitative realism to actual historical events and a
 
 * [[General Modeling Considerations]]
 * [[Evidence of the Law of Motion]]
+* [[Ancient China]]
+* [[The Greco-Persian Wars]]
+* [[The Roman Empire]]
+* [[Fall of the Aztec Empire]]
+* [[European Imperialism]]
+* [[World War I]]
 * [[World War II]]
+* [[The Cold War]]
 
 ___
 
