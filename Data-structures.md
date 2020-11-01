@@ -193,13 +193,13 @@ Other notions of distance are possible with ternary tactics. For example, we cou
 
 ### "Gravitized" Tactics
 
-When ternary tactics are normalized with `NormalizeTernaryTactic`, as described above, an agent's outgoing power is allocated equally among its downstream recipients. An alternative approach is to make the outgoing allocations proportional to the sizes of the recipient, thereby emulating a [gravity model of trade](https://en.wikipedia.org/wiki/Gravity_model_of_trade). This can be accomplished with the function:
+When ternary tactics are normalized with `NormalizeTernaryTactic`, as described above, an agent's outgoing power is allocated equally among its downstream recipients. An alternative approach is to make the outgoing allocations proportional to the sizes of the recipient, thereby emulating the relationship structure of a [gravity model of trade](https://en.wikipedia.org/wiki/Gravity_model_of_trade). A ternary tactic can be "gravitized" with the function:
 
 ```
 GravitizeTernaryT[T_, s_] := NormalizeTernaryT[s*T]
 ```
 
-A "gravitized" ternary tactic would look something like this:
+A gravitized ternary tactic would look something like this:
 
 [image]
 
