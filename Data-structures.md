@@ -199,9 +199,9 @@ When ternary tactics are normalized with `NormalizeTernaryTactic`, as described 
 GravitizeTernaryT[T_, s_] := NormalizeTernaryT[s*T]
 ```
 
-A gravitized ternary tactic would look something like this:
+A gravitized ternary tactic would look something like this, where the amount of power transferred is proportional to the thickness of each arrow:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Gravitized%20tactics.png" width="150" />
 
 As you can see, there are some intricacies in how tactic vectors and matrices are defined, manipulated, and permuted. These finer points generally follow from the requirements imposed by the axioms and by our need to create realistic simulations that are reasonable to initialize and interpret.
 
