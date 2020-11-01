@@ -24,7 +24,7 @@ By convention, size vectors are normalized at the beginning of a simulation such
 NormalizeS[s_] := s/Max[s]
 ```
 
-Normalization ensures that size vectors with the same proportions but at different scales give rise to the same behavior in the course of a simulation. This is necessary due to Axiom 4, which recognizes that agents want their power to increase in an absolute sense. Thus two power structures with the size vectors `{.8, 1, .5}` and `{1.6, 2, 1}`, although the same in all other respects, might evolve differently without first normalizing because the agents in the second vector are more sated. 
+Normalization ensures that size vectors with the same proportions but at different scales give rise to the same behavior in the course of a simulation. This is necessary due to [Axiom 4](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-4-pursuit-of-absolute-and-relative-power), which recognizes that agents want their power to increase in an absolute sense. Thus two power structures with the size vectors `{.8, 1, .5}` and `{1.6, 2, 1}`, although the same in all other respects, might evolve differently without first normalizing because the agents in the second vector are more sated. 
 
 A random size vector can be generated using the function:
 
@@ -90,7 +90,7 @@ Note that ρ does not set a fixed amount, but instead a floor below which the se
 
 ### Social Inertia
 
-One way to implement the concept of social inertia (Axiom 6) is to limit the tactical choices available to an agent to tactic vectors that are in some way nearby the agent's current tactic. That way, when the agent considers its possible moves, it only looks at those within a certain tactical distance. A natural way to define this is using the Euclidean distance between the two tactic vectors, either `EuclideanDistance[a,b]` or `Norm[a-b]`. We can use the parameter σ to define the maximum acceptable distance and then exploit this concept to generate random tactics that are within σ nearness of our starting tactic:
+One way to implement the concept of social inertia ([Axiom 5](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-5-social-inertia)) is to limit the tactical choices available to an agent to tactic vectors that are in some way nearby the agent's current tactic. That way, when the agent considers its possible moves, it only looks at those within a certain tactical distance. A natural way to define this is using the Euclidean distance between the two tactic vectors, either `EuclideanDistance[a,b]` or `Norm[a-b]`. We can use the parameter σ to define the maximum acceptable distance and then exploit this concept to generate random tactics that are within σ nearness of our starting tactic:
 
 ```
 RandomTacticNear[tactic_, i_, σ_] := NormalizeTactic[MapAt[Abs, RandomPoint[Sphere[tactic, σ]], i]]
@@ -118,7 +118,7 @@ Even though the data structures and algorithms in the model are fundamentally nu
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20diagram.png" width="200" />
 
-Even though this is easier to understand than a raw numeric data structure, it's still fairly busy, showing every transaction among the agents. It also violates Axiom 5's assumption that all relationships are reciprocal in polarity.
+Even though this is easier to understand than a raw numeric data structure, it's still fairly busy, showing every transaction among the agents. It also violates [Heuristic 1](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#heuristic-1-reciprocity)'s assumption that all relationships are reciprocal in polarity.
 
 ### Ternary Tactics
 
@@ -141,7 +141,7 @@ Using this function the tactic matrix in the power structure above, in ternary, 
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Continuous%20PS%20-%20pretty%20T.png" width="115" />
 
-Notice that this matrix is not symmetrical about the main diagonal, as is also evident from the visualization above. We can symmetrize this based on the concept in Axiom 5 that one party in a relationship can singlehandedly start a conflict, whereas it takes two to cooperate:
+Notice that this matrix is not symmetrical about the main diagonal, as is also evident from the visualization above. We can symmetrize this based on the concept in [Heuristic 1](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#heuristic-1-reciprocity) that one party in a relationship can singlehandedly start a conflict, whereas it takes two to cooperate:
 
 ```
 SymmetrizeTernaryT[T_] := MapThread[Min, {T, Transpose[T]}, 2]
@@ -178,7 +178,7 @@ For example, `TernaryTacticsNear[{0, 1, -1}, 1, 1]` will return `{{0, -1, -1}, {
 
 We use dx as opposed to σ, even though they both express notions of social inertia, so as not to confuse the two approaches. 
 
-Because of the symmetry imposed by Axiom 5, we generally want to find nearby symmetric tactic matrices, which are generated by:
+Because of the symmetry imposed by [Heuristic 1](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#heuristic-1-reciprocity), we generally want to find nearby symmetric tactic matrices, which are generated by:
 
 ```
 SymmetricTsNear[T_, i_, dx_] := 
@@ -190,6 +190,18 @@ For instance, the following symmetric tactic matrices are within a Hamming dista
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/SymmetricTsNear%20example.png" width="600" />
 
 Other notions of distance are possible with ternary tactics. For example, we could start with all possible ternary tactics and then filter out ones that are beyond the Euclidean distance defined by σ. Or we could forbid changing a -1 to a 1, or vice versa, without first making the tactic a 0. But for our purposes, the simplicity of using the Hamming distance will suffice.
+
+### "Gravitized" Tactics
+
+When ternary tactics are normalized with `NormalizeTernaryTactic`, as described above, an agent's outgoing power is allocated equally among its downstream recipients. An alternative approach is to make the outgoing allocations proportional to the sizes of the recipient, thereby emulating a [gravity model of trade](https://en.wikipedia.org/wiki/Gravity_model_of_trade). This can be accomplished with the function:
+
+```
+GravitizeTernaryT[T_, s_] := NormalizeTernaryT[s*T]
+```
+
+A "gravitized" ternary tactic would look something like this:
+
+[image]
 
 As you can see, there are some intricacies in how tactic vectors and matrices are defined, manipulated, and permuted. These finer points generally follow from the requirements imposed by the axioms and by our need to create realistic simulations that are reasonable to initialize and interpret.
 
