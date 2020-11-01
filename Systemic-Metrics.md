@@ -1,8 +1,8 @@
-# Overview
+## Overview
 
 PrinceRank is a measure of an individual agent's satisfaction with a given power structure. In this section, we discuss several metrics that characterize power structures as a whole.
 
-# Polarity
+## Polarity
 
 In the academic literature on international relations, the polarity of the international system is often an attribute of concern. This metric has typically been determined by counting the number of great powers, i.e. the large states, which dominate a system. For instance, a system dominated by one large state is a unipolar system; a system with two relatively strong powers is a bipolar system; and a system with more than two is considered multipolar.
 
@@ -82,13 +82,34 @@ One final feature to note about the polarity function is the intuitive way that 
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Systemic%20Metrics/Polarity%20-%20example%205.png" width="350" />
 
-# Stability
+## Stability
+
+Various definitions of stability exist.
+
+### Pariwise Stability
+
+A power structure is considered pairwise stable if, at the next time step, none of the agents have an incentive to change their relationships with any of the other agents, based on PrinceRank alone.
+
+Pairwise stability and stress only work with discrete (ternary) tactics. All of the other functions presented above work with either continuous or discrete ones.
+
+### Global Stability
 
 TODO
 
-# Destructive Potential
+## Destructive Potential
 
 TODO
+
+### Stress
+
+A power structure’s stress refers to its inherent tendencies towards conflict versus cooperation. It can be approximated by considering all Nash equilibria power structures at the next time step, and then computing the average change in power for all agents in those next states.
+
+```
+Stress[s_, T_] := Mean[Map[(Total[UpdateS[#]]-Total[s]) / Total[s] &, NashEquilibria[s,T]]]
+```
+
+A negative result indicates destructive tendencies; a positive value suggests that there are opportunities for growth latent in the power structure. If there are no Nash equilibria, stress equals 0 by convention. Nash equilibria are based on the following additional assumptions: (1) only ternary tactic vectors are considered; (2) agents cannot alter more than one relationship per move (a kind of social inertia); (3) pairwise relationships are defined by the minimum value of the two agents' individual tactics; and (4) agents seek to maximize PrinceRank.
+
 ___
 
 Next page: [[Abstract Results]]
