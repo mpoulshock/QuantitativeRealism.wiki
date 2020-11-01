@@ -41,7 +41,7 @@ A power structure exists at a point in time. What we want to know, and what the 
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Persian%20Empire.png" width="500" />
 
-A model of the Persian Empire c. 500 BC, based on tribute paid by each satrapy. The data comes from [Herodotus 3.89-3.95](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#h), but we rely on the converted amounts listed in [Wikipedia](https://en.wikipedia.org/wiki/Districts_of_the_Achaemenid_Empire). This is possibly the first geopolitical power structure for which we have quantitative data.
+Above is a model of the Persian Empire c. 500 BC, based on the tribute paid by each satrapy. The data comes from [Herodotus 3.89-3.95](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#h), but we rely on the converted amounts listed in [Wikipedia](https://en.wikipedia.org/wiki/Districts_of_the_Achaemenid_Empire). This is possibly the first geopolitical power structure for which we have quantitative data.
 ___
 
 Next page: [[Axioms]]
