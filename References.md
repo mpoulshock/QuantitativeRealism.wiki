@@ -390,7 +390,7 @@
 
 ### T
 
-* Tellis, Ashley J., et al. _Measuring National Power in the Postindustrial Age_. RAND Corporation, 2000.
+* Tellis, Ashley J., et al. [_Measuring National Power in the Postindustrial Age_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Measuring%20Power/RAND%20-%20Measuring%20National%20Power%20in%20the%20Post-Industrial%20Age%20-%20Ch.%203.pdf). RAND Corporation, 2000.
 
 * Tellis, Ashley J. [_Reconstructing Political Realism: The Long March to Scientific Theory_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Realism%20and%20the%20Balance%20of%20Power/Tellis%20-%20Reconstructing%20Political%20Realism.pdf). Security Studies, Vol. 5, No. 2, 1995, pp. 3-94.
 
