@@ -5,14 +5,14 @@
    1. [[About This Project]]
    1. [[Research Questions]]
 1. **Methods**
-   1. [[Conceptual Foundations]]
+   1. [Foundations](https://github.com/mpoulshock/QuantitativeRealism/wiki/Conceptual-Foundations)
    1. [[Power in Motion]]
-   1. [[Foreign Policy Formation]]
+   1. [Foreign Policy](https://github.com/mpoulshock/QuantitativeRealism/wiki/Foreign-Policy-Formation)
    1. [[Systemic Metrics]]
 1. **Results and Discussion**
    1. [[Abstract Results]]
    1. [[Historical Modeling]]
-   1. [[The World Power Structure]]
+   1. [World Power Structure](https://github.com/mpoulshock/QuantitativeRealism/wiki/The-World-Power-Structure)
 1. **Conclusions**
    1. [[Tentative Conclusions]]
 1. **Supporting Material**
