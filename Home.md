@@ -2,7 +2,7 @@
 
 This project explores a computational model of international relations, called **quantitative realism**, in which the international system is represented as an abstract power structure, like this:
 
-<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Random%20power%20structure.png" width="175" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Random%20power%20structure.png" width="150" />
 
 In this diagram, larger nodes are more powerful, solid lines represent cooperation, and dashed lines represent conflict.
 
@@ -17,7 +17,6 @@ The project uses the Wolfram Language and C++ to investigate these questions.
 ## Content Summary
 
 1. **Introduction**
-   1. [[A Few Quotes]]
    1. [[Preface]]
    1. [[Power and World Order]]
    1. [[About This Project]]
