@@ -26,4 +26,4 @@ A few quotes to set the mood...
 
 ___
 
-Next page: [[Preface]]
+Next page: [[Power and World Order]]
