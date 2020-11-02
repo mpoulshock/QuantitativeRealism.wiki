@@ -22,4 +22,4 @@ This is an ongoing science project. I present it in its current state in order t
 
 ___
 
-Next page: [[Power and World Order]]
+Next page: [[A Few Quotes]]
