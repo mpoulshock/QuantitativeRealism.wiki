@@ -15,7 +15,9 @@ This section will cover:
 * [[Move Sequences and Distributions]]
 * [[The Effect of Institutions]]
 
-There are other ways of reasoning about foreign policy formation that we have not (yet adequately) explored. These include machine learning, Axelrod-style computational tournaments, and mathematical game theory.
+There are other ways of reasoning about foreign policy formation that we have not (yet adequately) explored. These include machine learning, Axelrod-style computational tournaments, and mathematical game theory. 
+
+Moreover, our implementation assumes that when deciding what move to make, agents only consider the current power structure. One might generalize this and instead allow agents to consider not just the present power structure but its full history as well.
 
 ___
 
