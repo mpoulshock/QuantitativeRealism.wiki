@@ -34,6 +34,8 @@
 
 * Berlin, Isaiah. _Concepts and Categories_. Princeton University Press, 1999.
 
+* Black, Edwin. _IBM and the Holocaust: The Strategic Alliance Between Nazi Germany and America's Most Powerful Corporation_. Dialog Press, 2012.
+
 * Bonacich, Phillip. _Introduction to Mathematical Sociology_. Princeton University Press, 2012.
 
 * Boo, Katherine. _Behind the Beautiful Forevers: Life, Death, and Hope in a Mumbai Undercity_. Random House, 2014.
@@ -45,6 +47,8 @@
 * Braudel, Fernand. _The Mediterranean and the Mediterranean World in the Age of Philip II_. University of California Press, 1996.
 
 * Braudel, Fernand. _On History_. University of Chicago Press, 1982.
+
+* Brown, Vincent. _Tacky's Revolt: The Story of an Atlantic Slave War_. Belknap Press, 2020.
 
 * Bueno de Mesquita, Bruce, and David Lalman. _War and Reason: Domestic and International Imperatives_. Yale University Press, 1994.
 
@@ -80,6 +84,8 @@
 
 * Clark, Christopher. _The Sleepwalkers: How Europe Went to War in 1914_. Harper Perennial, 2014.
 
+* Cline, Eric H. _1177 BC: The Year Civilization Collapsed_. Princeton University Press, 2015.
+
 * Coll, Steve. _Directorate S: The CIA and America's Secret Wars in Afghanistan and Pakistan_. Penguin Books, 2019.
 
 * Coulomb, Fanny. _Economic Theories of Peace and War_. Routledge, 2004.
@@ -105,6 +111,8 @@
 * Diamond, Jared. _Guns, Germs, and Steel: The Fates of Human Societies_. W. W. Norton & Company, 2017.
 
 * DiAngelo, Robin. _White Fragility: Why It's So Hard for White People to Talk about Racism_. Beacon Press, 2018.
+
+* Dickson, Keith. _World War II for Dummies_. For Dummies, 2020.
 
 * Domhoff, William G. _The Corporate Rich and the Power Elite in the Twentieth Century_. Routledge, 2017.
 
@@ -184,6 +192,8 @@
 
 * Harper, Kyle. _The Fate of Rome: Climate, Disease, and the End of an Empire_. Princeton University Press, 2019.
 
+* Hastings, Max. _Winston's War: Churchill 1940-1945_. Vintage, 2010.
+
 * Hedges, Chris. _War is a Force that Gives Us Meaning_. PublicAffairs, 2014.
 
 * Hegel, Georg Wilhelm Friedrich. _Introduction to the Philosophy of History_. Hackett Publishing Co., 1988.
@@ -213,6 +223,8 @@
 ### J
 
 * Jackson, Matthew O. _Social and Economic Networks_. Princeton University Press, 2010.
+
+* Jennings, Francis. _The Ambiguous Iroquois Empire_. Norton, 2013.
 
 * Jervis, Robert. _Hans Morgenthau, Realism, and the Scientific Study of International Politics_. Social Research, Vol. 61, No. 4, 1994.
 
@@ -289,6 +301,8 @@
 * Mayer, Jane. _Dark Money: The Hidden History of the Billionaires Behind the Rise of the Radical Right_. Anchor, 2017.
 
 * Martin, Philippe, Thierry Mayer, and Mathias Thoenig. _Make Trade Not War_. Review of Economic Studies 75, 2008, pp. 865-900.
+
+* Marshall, Peter. _Demanding the Impossible: A History of Anarchism_. PM Press, 2010.
 
 * McCain, Roger. _Game Theory: A Nontechnical Introduction to the Analysis of Strategy_. World Scientific Publishing, 2014.
 
@@ -376,6 +390,8 @@
 
 * Schroeder, Paul. _Historical Reality vs. Neo-Realist Theory_. International Security, Vol. 19, No. 1, 1994, pp. 108-148.
 
+* Shirer, William. _The Rise and Fall of the Third Reich: A History of Nazi Germany_. Gallery Books, 1990.
+
 * Singer, J. David, Stuart Bremer, and John Stuckey. _Capability Distribution, Uncertainty, and Major Power War, 1820-1965_. in Bruce Russett (ed), _Peace, War, and Numbers_, Beverly Hills: Sage, 1972, pp. 19-48. Version 5.0.
 
 * Scott, John. _Power_. Polity, 2002.
@@ -411,6 +427,10 @@
 * Turchin, Peter,  et al. _Seshat: The Global History Databank_. Cliodynamics 6(1): 77-107, 2015. https://doi.org/10.21237/C7clio6127917.
 
 * Turchin, Peter. _War and Peace and War: The Rise and Fall of Empires_. Plume, 2007.
+
+### U
+
+* Urbina, Ian. _The Outlaw Ocean: Journeys Across the Last Untamed Frontier_. Vintage, 2020.
 
 ### V
 
