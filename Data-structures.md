@@ -205,6 +205,12 @@ A gravitized ternary tactic would look something like this, where the amount of 
 
 As you can see, there are some intricacies in how tactic vectors and matrices are defined, manipulated, and permuted. These finer points generally follow from the requirements imposed by the axioms and by our need to create realistic simulations that are reasonable to initialize and interpret.
 
+## Other Assumptions
+
+This formalization is based upon two other assumptions: First, agents have complete information, meaning that they know the entire power structure. This is obviously a significant simplification, one that is almost never true in the real world, in which the management of information is the primary art of statecraft and politics. There, agents may not know the entire power structure with certainty. Their knowledge is approximate, gleaned from signals, and often subject to misinformation, deception, and cognitive errors. Nonetheless, in the international context, it is generally reasonable to assume that actors for the most part operate with a shared understanding of the salient power relationships.
+
+Second, events proceed in discrete, as opposed to continuous, time.
+
 ___
 
 Next page: [[Parameters]]
