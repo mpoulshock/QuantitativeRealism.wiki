@@ -5,7 +5,7 @@ In this section, we describe the implementation of a chess-style game engine for
 * Simultaneous vs. sequential moves
 * Minimax + PrinceRank
 
-([Russell and Norvig](https://github.com/mpoulshock/QuantitativeRealism/wiki/References/_edit#r))
+([Russell and Norvig](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#r))
 
 The Minimax function finds the sequence of minimax moves, or principal variation, through a game tree, given an initial state ps and a move order. The tree traversal is effectively depth first search (DFS), with node pruning as described below. Iterative deepening was not used because it reduced performance, presumably because the method below does not cache the game tree. The parameter b sets a maximum breadth (or branching factor) at each node.
 
