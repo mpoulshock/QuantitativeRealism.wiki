@@ -356,6 +356,8 @@
 
 * Russell, Bertrand. _Power: A New Social Analysis_. Routledge, 2004.
 
+* Russell, Stuart and Peter Norvig. _Artificial Intelligence: A Modern Approach_. Pearson, 2009.
+
 * Ryan, Alan. _On Politics: A History of Political Thought (Vols. 1-2)_. Liveright Publishing Corp., 2012.
 
 ### S
