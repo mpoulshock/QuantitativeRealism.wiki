@@ -37,3 +37,8 @@ Again, the need for move legality is due to the use of symmetric tactics. And th
 ### What percentage of moves are legal?
 
 TODO
+
+
+___
+
+Next page: [[Move Selection]]
