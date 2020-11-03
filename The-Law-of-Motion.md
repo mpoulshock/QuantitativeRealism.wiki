@@ -20,9 +20,13 @@ Scenarios often involve combinations of positive and negative relationships that
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Law%20of%20Motion/LoM%20bipolar.png" width="500" />
 
-The law of motion operates upon the entire network of a power structure. Its effects on any given agent are not based solely upon the agents with whom it is immediately interacting. Agents in other parts of the network can also affect an agent's fate. Power sloshes around like a fluid, enlarging some agents who become beneficiaries to their downstream clients, and weakening other agents due to conflicts occurring in remote corners of the graph. Everyone's destinies are interconnected, and while it's not always obvious from looking at a power structure how any given agent will fare, the process is deterministic and predictable.
+The law of motion operates upon the entire network of a power structure. Its effects on any given agent are not based solely upon the agents with whom it is immediately interacting. Agents in other parts of the network can also affect an agent's fate. Power sloshes around like a fluid, enlarging some agents who become beneficiaries to their downstream clients, and weakening other agents due to conflicts occurring in remote corners of the graph. 
 
-To illustrate that point, consider the power structure below left:
+The fluid-like nature of the law of motion may be more evident when we look at an animation:
+
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Law%20of%20Motion/LoM%20animation%202.gif" width="125" />
+
+Everyone's destinies are interconnected, and while it's not always obvious from looking at a power structure how any given agent will fare, the process is deterministic and predictable. To illustrate that point, consider the power structure below left:
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Law%20of%20Motion/Size%20plot%201.png" width="400" />
 
