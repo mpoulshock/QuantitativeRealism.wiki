@@ -17,7 +17,10 @@ There are a variety of network centrality measures that are vaguely similar to [
 
 ## Input-Output Models
 
+Economic input-output models, particularly those based upon a single commodity, bear a resemblance to the flow of power in the law of motion. Of note are:
 
+* [Galbusera (2018)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g), describing ways that I-O models can be used “in reverse” to quantify the impact of some disaster on production.
+* [United Nations (1999)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#u), providing a primer on the mathematics of I-O models.
 
 ___
 
