@@ -13,6 +13,13 @@ There are a variety of network centrality measures that are vaguely similar to [
 
 ## Models of International Trade
 
+The international trade network provides clues to the nature of the world power structure. The literature on this subject seems to be clustered around four basic types of models:
+
+* Gravity models and the study of trade frictions
+* Application of statistical network analysis to trade networks
+* Regression (correlation) models between GDP and trade
+* Network wealth/asset exchange models, which have a similar flow concept to quantitative realism but take a stochastic modeling approach
+
 ## The Relationship between Trade and War
 
 ## Input-Output Models
