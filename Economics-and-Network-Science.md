@@ -22,18 +22,16 @@ The international trade network provides clues to the nature of the world power 
 
 ### Gravity Models
 
-* Almog - Enhanced Gravity Model of Trade. Tries to improve upon gravity models using a probability distribution related to bilateral trade volume.
-* Garlaschelli - Structure and Evolution of the World Trade Network (2007). Infers a fitness function between two nodes indicating the likelihood of connection. Finds that this fitness function is related to GDP.
+* [Almog (2019)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#a) tries to improve upon gravity models using a probability distribution related to bilateral trade volume.
+* [Garlaschelli (2007)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g) infers a fitness function between two nodes indicating the likelihood of connection and finds that this fitness function is related to GDP.
 
+### Statistical Properties of the International Trade Network (ITN)
 
-
-### Statistical Properties of the International Trade Network
-
-* Algarra - A stochastic generative model of the World Trade Network. Uses a stochastic network formation model to approximate empirical trade network data.
-* Benedictis - The World Trade Network (2009). Summarizes history of network analysis for international trade, which dates back to the 1940s, and then analyzes the ITN over time using common network statistics.
-* Ermann - Google Matrix of the World Trade Network (2011). Applies PageRank-CheiRank to the ITN, sorting countries into three tiers.
-* Fagiolo - Evolution of the world trade web - Weighted-network analysis (2009). Applies statistical network theory to trade networks.
-* Hokkanen - Structure and Properties of Trade Networks. Applied common graph metrics to the international trade network (ITN). Found correlations between some of these metrics and GDP.
+* [Algarra (2019)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#a) uses a stochastic network formation model to approximate empirical trade network data.
+* [Benedictis (2009)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#b) summarizes history of network analysis for international trade, which dates back to the 1940s, and then analyzes the ITN over time using common network statistics.
+* [Ermann (2011)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#e) applies PageRank-CheiRank to the ITN, sorting countries into three tiers.
+* [Fagiolo (2009)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#f) applies statistical network theory to trade networks.
+* [Hokkanen (2012)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#h) applies common graph metrics to the ITN and finds correlations between some of these metrics and GDP.
 
 ### Asset Exchange and Input-Output Models
 
