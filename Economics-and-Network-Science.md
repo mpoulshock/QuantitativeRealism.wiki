@@ -1,6 +1,6 @@
 ## Network Centrality Measures
 
-There are a variety of network centrality measures that are vaguely similar to [PrinceRank](https://github.com/mpoulshock/QuantitativeRealism/wiki/Definition-of-PrinceRank), including PageRank. Of particular interest are measures that address signed (aka [ternary](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-structures#ternary-tactics)) graphs, or those with negative links.
+There are a variety of network centrality measures that are vaguely similar to [PrinceRank](https://github.com/mpoulshock/QuantitativeRealism/wiki/Definition-of-PrinceRank), including PageRank. Of particular interest are measures that address signed (aka [ternary](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-structures#ternary-tactics)) graphs, or those with negative links. Some representative lines of inquiry include:
 
 * [Bonacich (1987)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#b) defines a function c(α, β) which provides a generalized measure of network centrality. While not directly applicable to quantitative realism, this is a seminal article in eigenvector centrality, which is similar to PrinceRank. Bonacich centrality seems to work with negative edges, although the meaning is not entirely clear.
 * [Friedkin (1991)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#f) argues that it is preferable for centrality measures to be theoretically grounded.
@@ -17,10 +17,26 @@ The international trade network provides clues to the nature of the world power 
 
 * Gravity models and the study of trade frictions
 * Application of statistical network analysis to trade networks
-* Regression (correlation) models between GDP and trade
 * Network wealth/asset exchange models, which have a similar flow concept to quantitative realism but take a stochastic modeling approach
 * Input-output models
+* Regression (correlation) models between GDP and trade
 
+### Gravity Models
+
+* Garlaschelli - Structure and Evolution of the World Trade Network (2007). Infers a fitness function between two nodes indicating the likelihood of connection. Finds that this fitness function is related to GDP.
+
+
+### Statistical Properties of the International Trade Network
+
+* Benedictis - The World Trade Network (2009). Summarizes history of network analysis for international trade, which dates back to the 1940s, and then analyzes the ITN over time using common network statistics.
+* Fagiolo - Evolution of the world trade web - Weighted-network analysis (2009). Applies statistical network theory to trade networks.
+* Hokkanen - Structure and Properties of Trade Networks. Applied common graph metrics to the international trade network (ITN). Found correlations between some of these metrics and GDP.
+
+
+
+### Asset Exchange Models
+
+TODO
 
 ### Input-Output Models
 
@@ -30,7 +46,17 @@ Economic input-output models, particularly those based upon a single commodity, 
 * [Luo and Tsang (2020)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#l), which uses input-output analysis to determine labor supply shock to China's GDP from Covid-19 and then calculates the effects on other countries' GDPs.
 * [United Nations (1999)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#u), providing a primer on the mathematics of I-O models.
 
+### Relationship Between Trade and GDP
+
+Does international trade tend to cause a state's GDP to rise? In one sense, the question is a tautology, because the [expenditure method](https://en.wikipedia.org/wiki/Gross_domestic_product#Expenditure_approach) of calculating GDP takes into account net exports (exports minus imports), so by definition trade has a causal effect on GDP. That technicality aside, does trade expand a nation's economy?
+
+* Bhattacharya - ITN Weighted Network Analysis and Modeling. Examines distribution of bilateral trade flows and finds some positive relationship between trade volume and GDP exists
+
+
 ## The Relationship between Trade and War
+
+TODO
+
 ___
 
 Next page: [[Political Philosophy and the Philosophy of History]]
