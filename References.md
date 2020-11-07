@@ -170,6 +170,8 @@
 
 * Galbraith, John Kenneth. _The Anatomy of Power_. Houghton Mifflin Harcourt, 1983.
 
+* Galbusera, Luca and Georgios Giannopoulos. [_On input-output economic models in disaster impact assessment_](https://www.sciencedirect.com/science/article/pii/S2212420918305521). International Journal of Disaster Risk Reduction. Volume 30, Part B, September 2018, Pages 186-198.
+
 * Gewen, Barry. _The Inevitability of Tragedy: Henry Kissinger and His World_. W. W. Norton & Company, 2020.
 
 * Gibbon, Edward. _The Decline and Fall of the Roman Empire_. Modern Library, 2003.
@@ -443,6 +445,8 @@
 * Turchin, Peter. _War and Peace and War: The Rise and Fall of Empires_. Plume, 2007.
 
 ### U
+
+* United Nations, Department of Economic and Social Affairs, Statistics Division. [_Handbook of Input-Output Table Compilation and Analysis_](https://unstats.un.org/unsd/publication/SeriesF/SeriesF_74E.pdf). ST/ESA/STAT/SER.F/94, 1999.
 
 * Urbina, Ian. _The Outlaw Ocean: Journeys Across the Last Untamed Frontier_. Vintage, 2020.
 
