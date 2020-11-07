@@ -37,9 +37,9 @@ The international trade network provides clues to the nature of the world power 
 
 In an asset exchange model, agents trade resources stochastically to see how they become distributed. This exchange concept is similar to the way the law of motion handles constructive transfers. Economic input-output models, particularly those based upon a single commodity, also bear a resemblance to the flow of power in the law of motion. Of note are:
 
-* Coquide - Crisis Contagion in the World Trade Network (2020). Models a contagion doomsday scenario using PageRank-CheiRank, considering both  countries and products.
+* [Coquide (2020)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#c) models a contagion doomsday scenario using PageRank-CheiRank, considering both countries and products.
 * [Galbusera (2018)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g), describing ways that I-O models can be used “in reverse” to quantify the impact of some disaster on production.
-* Krapivsky - Wealth Distributions in Asset Exchange Models (2010). While not specifically about the international trade network, this paper tries to account for the wealth distribution that results from random exchanges among agents. Unlike quantitative realism, this model "neglects the possibility of wealth growth...by both agents benefiting in exchanges."
+* [Krapivsky (2010)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#k), while not specifically about the international trade network, tries to account for the wealth distribution that results from random exchanges among agents. Unlike quantitative realism, this model "neglects the possibility of wealth growth...by both agents benefiting in exchanges."
 * [Luo and Tsang (2020)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#l), which uses input-output analysis to determine labor supply shock to China's GDP from Covid-19 and then calculates the effects on other countries' GDPs.
 * [United Nations (1999)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#u), providing a primer on the mathematics of I-O models.
 
@@ -47,10 +47,9 @@ In an asset exchange model, agents trade resources stochastically to see how the
 
 Does international trade tend to cause a state's GDP to rise? In one sense, the question is a tautology, because the [expenditure method](https://en.wikipedia.org/wiki/Gross_domestic_product#Expenditure_approach) of calculating GDP takes into account net exports (exports minus imports), so by definition trade has a causal effect on GDP. That technicality aside, does trade expand a nation's economy?
 
-* Bhattacharya - ITN Weighted Network Analysis and Modeling. Examines distribution of bilateral trade flows and finds some positive relationship between trade volume and GDP exists
-* Garlaschelli - Interplay between Topology and Dyamics in the WTN. Discusses effects of GDP on the trade network, and vice versa. For the latter, hypothesizes a stochastic network wealth exchange model as the cause of GDP distribution.
-* Zestos - Trade and GDP Growth - Causal Relations (2002). Applies time series causality tests between trade and growth, for the U.S. and Canada. Does not look at network effects.
-
+* [Bhattacharya (2009)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#b) examines distribution of bilateral trade flows and finds some positive relationship between trade volume and GDP exists
+* [Garlaschelli (2007)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g) discusses effects of GDP on the trade network, and vice versa. For the latter, hypothesizes a stochastic network wealth exchange model as the cause of GDP distribution.
+* [Zestos (2002)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#z) applies time series causality tests between trade and growth, for the U.S. and Canada. Does not look at network effects.
 
 ## The Relationship between Trade and War
 
