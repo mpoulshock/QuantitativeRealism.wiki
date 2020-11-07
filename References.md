@@ -4,6 +4,8 @@
 
 * Allison, Graham. _Destined for War: Can America and China Escape Thucydides's Trap?_ Houghton Mifflin Harcourt, 2017.
 
+* Almog, Assaf, et al. [_Enhanced Gravity Model of Trade: Reconciling Macroeconomic and Network Models_](https://www.frontiersin.org/article/10.3389/fphy.2019.00055 ). Frontiers in Physics. Vol. 7, 2019.
+
 * Anderton, Charles H. and John R. Carter. _Principles of Conflict Economics: A Primer for Social Scientists_. Cambridge University Press, 2009.
 
 * Aristotle. _The Politics_. Penguin Classics, 1981.
@@ -102,6 +104,8 @@
 
 * Demange, Gabrielle and Myrna Wooders. _Group Formation in Economics: Networks, Clubs, and Coalitions_. Cambridge University Press, 2012.
 
+* De Benedictis, Luca, and Lucia Tajoli. _The World Trade Network_. The World Economy, 2011, vol. 34, issue 8, 1417-1454.
+
 * de Jouvenel, Bertrand. _On Power: The Natural History of Its Growth_. Liberty Fund, Inc., 1993.
 
 * de Waal, Frans. _Chimpanzee Politics: Power and Sex among Apes_. Johns Hopkins University Press, 2007.
@@ -136,9 +140,13 @@
 
 * Erickson, Paul. _The World the Game Theorists Made_. University of Chicago Press, 2015.
 
+* Ermann, Leonardo and Dima L. Shepelyansky. [_Google Matrix of the World Trade Network_](https://arxiv.org/abs/1103.5027). Acta Physica Polonica A, vol. 120 (6A), A-158 (2011).
+
 * Evans, Richard J. _In Defense of History_. W. W. Norton & Company, 2000.
 
 ### F
+
+* Fagiolo, G., Reyes, J. & Schiavo, S. [_The Evolution of the World Trade Web: a Weighted-Network Analysis_](https://doi.org/10.1007/s00191-009-0160-x). J Evol Econ 20, 479–514 (2010).
 
 * Fanon, Frantz. _Wretched of the Earth_. Grove Press, 2005.
 
@@ -171,6 +179,10 @@
 * Galbraith, John Kenneth. _The Anatomy of Power_. Houghton Mifflin Harcourt, 1983.
 
 * Galbusera, Luca and Georgios Giannopoulos. [_On input-output economic models in disaster impact assessment_](https://www.sciencedirect.com/science/article/pii/S2212420918305521). International Journal of Disaster Risk Reduction. Volume 30, Part B, September 2018, Pages 186-198.
+
+* Garcia-Algarra, Javier, et al. [_A Stochastic Generative Model of the World Trade Network_](https://www.nature.com/articles/s41598-019-54979-1). Scientific Reports volume 9, Article number: 18539 (2019).
+
+* Garlaschelli D. and M.I. Loffredo. [_Structure and Evolution of the World Trade Network_](https://arxiv.org/abs/physics/0502066). Physica A 355/1, 138-144 (2005).
 
 * Gewen, Barry. _The Inevitability of Tragedy: Henry Kissinger and His World_. W. W. Norton & Company, 2020.
 
@@ -211,6 +223,8 @@
 * Hirschman, Albert O. _National Power and the Structure of Foreign Trade_. University of California Press, 1981.
 
 * Hobbes, Thomas. _Leviathan_. Penguin Classics, 1982.
+
+* Hokkanen, George, et al. [_Structure and Properties of Trade Networks_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/World%20Trade%20Modeling/Hokkanen%20-%20Structure%20and%20Properties%20of%20Trade%20Networks.pdf). 2012.
 
 * Homer-Dixon, Thomas F. _Environment, Scarcity, and Violence_. Princeton University Press, 2001.
 
