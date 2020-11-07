@@ -13,22 +13,24 @@ There are a variety of network centrality measures that are vaguely similar to [
 
 ## Models of International Trade
 
-The international trade network provides clues to the nature of the world power structure. The literature on this subject seems to be clustered around four basic types of models:
+The international trade network provides clues to the nature of the world power structure. The literature on this subject seems to be clustered around five basic types of models:
 
 * Gravity models and the study of trade frictions
 * Application of statistical network analysis to trade networks
 * Regression (correlation) models between GDP and trade
 * Network wealth/asset exchange models, which have a similar flow concept to quantitative realism but take a stochastic modeling approach
+* Input-output models
 
-## The Relationship between Trade and War
 
-## Input-Output Models
+### Input-Output Models
 
 Economic input-output models, particularly those based upon a single commodity, bear a resemblance to the flow of power in the law of motion. Of note are:
 
 * [Galbusera (2018)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g), describing ways that I-O models can be used “in reverse” to quantify the impact of some disaster on production.
+* [Luo and Tsang (2020)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#l), which uses input-output analysis to determine labor supply shock to China's GDP from Covid-19 and then calculates the effects on other countries' GDPs.
 * [United Nations (1999)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#u), providing a primer on the mathematics of I-O models.
 
+## The Relationship between Trade and War
 ___
 
 Next page: [[Political Philosophy and the Philosophy of History]]
