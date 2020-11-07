@@ -13,36 +13,35 @@ There are a variety of network centrality measures that are vaguely similar to [
 
 ## Models of International Trade
 
-The international trade network provides clues to the nature of the world power structure. The literature on this subject seems to be clustered around five basic types of models:
+The international trade network provides clues to the nature of the world power structure. The literature on this subject seems to be clustered around four general types of models:
 
 * Gravity models and the study of trade frictions
 * Application of statistical network analysis to trade networks
-* Network wealth/asset exchange models, which have a similar flow concept to quantitative realism but take a stochastic modeling approach
-* Input-output models
+* Network wealth/asset exchange and input-output models, which have a similar flow concept to quantitative realism
 * Regression (correlation) models between GDP and trade
 
 ### Gravity Models
 
+* Almog - Enhanced Gravity Model of Trade. Tries to improve upon gravity models using a probability distribution related to bilateral trade volume.
 * Garlaschelli - Structure and Evolution of the World Trade Network (2007). Infers a fitness function between two nodes indicating the likelihood of connection. Finds that this fitness function is related to GDP.
+
 
 
 ### Statistical Properties of the International Trade Network
 
+* Algarra - A stochastic generative model of the World Trade Network. Uses a stochastic network formation model to approximate empirical trade network data.
 * Benedictis - The World Trade Network (2009). Summarizes history of network analysis for international trade, which dates back to the 1940s, and then analyzes the ITN over time using common network statistics.
+* Ermann - Google Matrix of the World Trade Network (2011). Applies PageRank-CheiRank to the ITN, sorting countries into three tiers.
 * Fagiolo - Evolution of the world trade web - Weighted-network analysis (2009). Applies statistical network theory to trade networks.
 * Hokkanen - Structure and Properties of Trade Networks. Applied common graph metrics to the international trade network (ITN). Found correlations between some of these metrics and GDP.
 
+### Asset Exchange and Input-Output Models
 
+In an asset exchange model, agents trade resources stochastically to see how they become distributed. This exchange concept is similar to the way the law of motion handles constructive transfers. Economic input-output models, particularly those based upon a single commodity, also bear a resemblance to the flow of power in the law of motion. Of note are:
 
-### Asset Exchange Models
-
-TODO
-
-### Input-Output Models
-
-Economic input-output models, particularly those based upon a single commodity, bear a resemblance to the flow of power in the law of motion. Of note are:
-
+* Coquide - Crisis Contagion in the World Trade Network (2020). Models a contagion doomsday scenario using PageRank-CheiRank, considering both  countries and products.
 * [Galbusera (2018)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g), describing ways that I-O models can be used “in reverse” to quantify the impact of some disaster on production.
+* Krapivsky - Wealth Distributions in Asset Exchange Models (2010). While not specifically about the international trade network, this paper tries to account for the wealth distribution that results from random exchanges among agents. Unlike quantitative realism, this model "neglects the possibility of wealth growth...by both agents benefiting in exchanges."
 * [Luo and Tsang (2020)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#l), which uses input-output analysis to determine labor supply shock to China's GDP from Covid-19 and then calculates the effects on other countries' GDPs.
 * [United Nations (1999)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#u), providing a primer on the mathematics of I-O models.
 
@@ -51,6 +50,8 @@ Economic input-output models, particularly those based upon a single commodity, 
 Does international trade tend to cause a state's GDP to rise? In one sense, the question is a tautology, because the [expenditure method](https://en.wikipedia.org/wiki/Gross_domestic_product#Expenditure_approach) of calculating GDP takes into account net exports (exports minus imports), so by definition trade has a causal effect on GDP. That technicality aside, does trade expand a nation's economy?
 
 * Bhattacharya - ITN Weighted Network Analysis and Modeling. Examines distribution of bilateral trade flows and finds some positive relationship between trade volume and GDP exists
+* Garlaschelli - Interplay between Topology and Dyamics in the WTN. Discusses effects of GDP on the trade network, and vice versa. For the latter, hypothesizes a stochastic network wealth exchange model as the cause of GDP distribution.
+* Zestos - Trade and GDP Growth - Causal Relations (2002). Applies time series causality tests between trade and growth, for the U.S. and Canada. Does not look at network effects.
 
 
 ## The Relationship between Trade and War
