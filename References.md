@@ -30,6 +30,8 @@
 
 * Bates, Robert. _Prosperity and Violence: The Political Economy of Development_. W. W. Norton & Company, 2009.
 
+* Battacharya, K. et al. [_The International Trade Network: Weighted Network Analysis and Modelling_](https://arxiv.org/abs/0707.4343). J. Stat. Mech. (2008).
+
 * Batty, Michael. _The New Science of Cities_. MIT Press, 2013.
 
 * Berle, Adolf A. _Power_. Harcourt, 1969.
@@ -91,6 +93,8 @@
 * Cline, Eric H. _1177 BC: The Year Civilization Collapsed_. Princeton University Press, 2015.
 
 * Coll, Steve. _Directorate S: The CIA and America's Secret Wars in Afghanistan and Pakistan_. Penguin Books, 2019.
+
+* Coquide, Celestin, et al. [_Crisis Contagion in the World Trade Network_](https://arxiv.org/abs/2002.07100). Appl Netw Sci 5, 67 (2020).
 
 * Coulomb, Fanny. _Economic Theories of Peace and War_. Routledge, 2004.
 
@@ -181,6 +185,8 @@
 * Galbusera, Luca and Georgios Giannopoulos. [_On input-output economic models in disaster impact assessment_](https://www.sciencedirect.com/science/article/pii/S2212420918305521). International Journal of Disaster Risk Reduction. Volume 30, Part B, September 2018, Pages 186-198.
 
 * Garcia-Algarra, Javier, et al. [_A Stochastic Generative Model of the World Trade Network_](https://www.nature.com/articles/s41598-019-54979-1). Scientific Reports volume 9, Article number: 18539 (2019).
+
+* Garlaschelli, D. et al. [_Interplay between Topology and Dynamics in the World Trade Web_](https://arxiv.org/abs/physics/0701030). Eur. Phys. J. B 57,159-164 (2007).
 
 * Garlaschelli D. and M.I. Loffredo. [_Structure and Evolution of the World Trade Network_](https://arxiv.org/abs/physics/0502066). Physica A 355/1, 138-144 (2005).
 
@@ -286,6 +292,8 @@
 
 * Krakauer, David C., John Gaddis, and Kenneth Pomeranz. _History, Big History, and Metahistory_. CreateSpace Independent Publishing Platform, 2017.
 
+* Krapivsky, P.L. and S. Redner. [_Wealth Distributions in Asset Exchange Models_](https://arxiv.org/abs/1006.4595). 2010.
+
 * Krasner, Stephen D. _Sovereignty: Organized Hypocrisy_. Princeton University Press, 1999.
 
 ### L
@@ -295,6 +303,8 @@
 * Lepenies, Philipp. _The Power of a Single Number: A Political History of GDP_. Columbia University Press, 2016,
 
 * Liska, George. _The Ways of Power: Pattern and Meaning in World Politics_. Blackwell Publishers, 1990.
+
+* Luo, Shaowen and Tsang, Kwok Ping. [_China and World Output Impact of the Hubei Lockdown During the Coronavirus Outbreak_](https://ssrn.com/abstract=3543760) (April 24, 2020). Forthcoming, Contemporary Economic Policy.
 
 * Luce, R. Duncan and Howard Raiffa. _Games and Decisions: Introduction and Critical Survey_. Dover Publications, 1989.
 
@@ -515,6 +525,8 @@
 * Zagorin, Perez. _Thucydides: An Introduction for the Common Reader_. Princeton University Press, 2008.
 
 * Zeev Maoz, Paul L. Johnson, Jasper Kaplan, Fiona Ogunkoya, and Aaron Shreve. _The Dyadic Militarized Interstate Disputes (MIDs) Dataset: Logic, Characteristics, and Comparisons to Alternative Datasets_. Journal of Conflict Resolution, 2018, Version 4.3.
+
+* Zestos, George K. [_Trade and GDP Growth: Causal Relations in the United States and Canada_](https://www.researchgate.net/publication/46568591_Trade_and_GDP_Growth_Causal_Relations_in_the_United_States_and_Canada). Southern Economic Journal 68(4):859-874, 2002.
 
 * Zinn, Howard. _A People's History of the United States_. HarperCollins, 1995.
 
