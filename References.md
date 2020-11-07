@@ -38,6 +38,8 @@
 
 * Bonacich, Phillip. _Introduction to Mathematical Sociology_. Princeton University Press, 2012.
 
+* Bonacich, Phillip. [_Power and Centrality: A Family of Measures_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/Network%20Theory%20and%20the%20Economics%20of%20Networks/Bonacich%20-%20Power%20and%20Centrality.pdf). American Journal of Sociology, Vol. 92, No. 5 (Mar., 1987), pp. 1170-1182.
+
 * Boo, Katherine. _Behind the Beautiful Forevers: Life, Death, and Hope in a Mumbai Undercity_. Random House, 2014.
 
 * Boot, Max. _The Savage Wars of Peace: Small Wars and the Rise of American Power_. Basic Books, 2014.
@@ -154,6 +156,8 @@
 
 * Freeden, Michael. _Ideology: A Very Short Introduction_. Oxford University Press, 2003.
 
+* Friedkin, Noah E. [_Theoretical Foundations for Centrality Measures_](http://core.ecu.edu/biol/luczkovichj/biocomplexity/Friedkin.pdf). AJS Volume 96, No. 6 (May 1991): 1478-1504.
+
 * Frijters, Paul and Gigi Foster. _An Economic Theory of Greed, Love, Groups, and Networks_. Cambridge University Press, 2013.
 
 * Fukuyama, Francis. _Political Order and Political Decay: From the Industrial Revolution to the Globalization of Democracy_. Farrar, Straus and Giroux, 2015.
@@ -239,6 +243,8 @@
 * Kalyvas, Stathis N. _The Logic of Violence in Civil War_. Cambridge University Press, 2006.
 
 * Kaplan, Morton. _System and Process in International Politics_. Wiley, 1957.
+
+* Kaur, Mankirat. [_Analyzing Negative Ties in Social Networks: A Survey_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/Network%20Theory%20and%20the%20Economics%20of%20Networks/Kaur%20-%20Analyzing%20Negative%20Ties%20in%20Social%20Networks.pdf). Egyptian Informatics Journal, Volume 17, Issue 1, March 2016, Pages 21-43.
 
 * Keay, John. _China: A History_. Basic Books, 2011.
 
@@ -400,6 +406,8 @@
 
 * Smil, Vaclav. _Energy and Civilization: A History_. MIT Press, 2018.
 
+* Smith, Jason M., et al. [_Power in Politically Charged Networks_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/Network%20Theory%20and%20the%20Economics%20of%20Networks/Smith%20-%20Power%20in%20Politically%20Charged%20Networks.pdf). 
+
 * Smith, Michael Joseph. _Realist Thought from Weber to Kissinger_. Louisiana State University Press, 1990.
 
 * Spanier, John W. and Robert L. Wendzel. _Games Nations Play_. Congressional Quarterly, 1996.
@@ -407,6 +415,10 @@
 * Squazzoni, Flaminio. _Agent-Based Computational Sociology_. Wiley, 2012.
 
 ### T
+
+* Tai, Allen H., et al. [_On Computing Prestige in a Network with Negative Relations_](). International Journal of Applied Mathematical Sciences, ISSN 0973-0176 Vol.2 No.1 (2005), pp. 97-104.
+
+* Tang, Jiliang. [_A Survey of Signed Network Mining in Social Media_](https://arxiv.org/abs/1511.07569). 2016.
 
 * Tellis, Ashley J., et al. [_Measuring National Power in the Postindustrial Age_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Measuring%20Power/RAND%20-%20Measuring%20National%20Power%20in%20the%20Post-Industrial%20Age%20-%20Ch.%203.pdf). RAND Corporation, 2000.
 
@@ -419,6 +431,8 @@
 * Tolstoy, Leo. _War and Peace_. Vintage, 2008.
 
 * Toynbee, Arnold. _A Study of History: Abridgement of Volumes I-X_. Oxford University Press, 1987.
+
+* Traag V.A., Nesterov Y.E., Van Dooren P. (2010) [_Exponential Ranking: Taking into Account Negative Links_](https://doi.org/10.1007/978-3-642-16567-2_14). In: Bolc L., Makowski M., Wierzbicki A. (eds) Social Informatics. SocInfo 2010. Lecture Notes in Computer Science, vol 6430. Springer, Berlin, Heidelberg.
 
 * Treverton, Gregory F. and Seth G. Jones. [_Measuring National Power_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Measuring%20Power/RAND%20-%20Measuring%20National%20Power.pdf). RAND National Security Research Division, 2005.
 
@@ -435,6 +449,8 @@
 ### V
 
 * Vahabi, Mehrdad. _The Political Economy of Destructive Power_. Edward Elgar Pub, 2004.
+
+* Valente, Thomas W. [_How Correlated Are Network Centrality Measures?_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2875682/). Connect (Tor). 2008 Jan 1; 28(1): 16–26.
 
 * Vasquez, John A. and Colin Elman. _Realism and the Balancing of Power: A New Debate_. Pearson, 2002.
 
