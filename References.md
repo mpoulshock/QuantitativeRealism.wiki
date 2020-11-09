@@ -114,7 +114,7 @@
 
 * de Waal, Frans. _Chimpanzee Politics: Power and Sex among Apes_. Johns Hopkins University Press, 2007.
 
-* Debeck, Charles. _The Correlates of Cyber Warfare: A database for the modern era_. Graduate Theses and Dissertations, 12062, 2011. https://lib.dr.iastate.edu/etd/12062.
+* Debeck, Charles. [_The Correlates of Cyber Warfare: A database for the modern era_](https://lib.dr.iastate.edu/etd/12062). Graduate Theses and Dissertations, 12062, 2011.
 
 * Diamond, Jared. _Collapse: How Societies Choose to Fail or Succeed_. Penguin Books, 2011.
 
@@ -422,7 +422,7 @@
 
 * Schroeder, Paul. _Historical Reality vs. Neo-Realist Theory_. International Security, Vol. 19, No. 1, 1994, pp. 108-148.
 
-* Shirer, William. _The Rise and Fall of the Third Reich: A History of Nazi Germany_. Gallery Books, 1990.
+* Shirer, William. _The Rise and Fall of the Third Reich: A History of Nazi Germany_. Pan Books Ltd., 1959.
 
 * Singer, J. David, Stuart Bremer, and John Stuckey. _Capability Distribution, Uncertainty, and Major Power War, 1820-1965_. in Bruce Russett (ed), _Peace, War, and Numbers_, Beverly Hills: Sage, 1972, pp. 19-48. Version 5.0.
 
