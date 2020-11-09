@@ -1,4 +1,8 @@
-## Background
+## Interpretation
+
+* Background and sources
+* Simplifying assumptions
+* Data and parameters used
 
 ## Sequence of Events
 
