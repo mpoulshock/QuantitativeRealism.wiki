@@ -464,7 +464,7 @@
 
 * Trouillot, Michel-Rolp. _Silencing the Past: Power and the Production of History_. Beacon Press, 2015.
 
-* Turchin, Peter,  et al. _Seshat: The Global History Databank_. Cliodynamics 6(1): 77-107, 2015. https://doi.org/10.21237/C7clio6127917.
+* Turchin, Peter,  et al. [_Seshat: The Global History Databank_](https://doi.org/10.21237/C7clio6127917). Cliodynamics 6(1): 77-107, 2015.
 
 * Turchin, Peter. _War and Peace and War: The Rise and Fall of Empires_. Plume, 2007.
 
