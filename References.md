@@ -28,6 +28,8 @@
 
 * Barbieri, Katherine, Omar M. G. Keshk, and Brian Pollins. _TRADING DATA: Evaluating our Assumptions and Coding Rules_. Conflict Management and Peace Science. 26(5): 471-491, 2009. Version 4.0.
 
+* Barnett, Michael and Raymond Duvall. [_Power in International Politics_](https://www.jstor.org/stable/3877878?seq=1). International Organization, Vol. 59, No. 1 (Winter 2005), pp. 39-75.
+
 * Bates, Robert. _Prosperity and Violence: The Political Economy of Development_. W. W. Norton & Company, 2009.
 
 * Battacharya, K. et al. [_The International Trade Network: Weighted Network Analysis and Modelling_](https://arxiv.org/abs/0707.4343). J. Stat. Mech. (2008).
@@ -250,6 +252,8 @@
 
 * Jackson, Matthew O. _Social and Economic Networks_. Princeton University Press, 2010.
 
+* Jang, Yeongkyun and Jae-Suk Yang. [_Network Analysis of the US-China Hegemonic Transition_](https://ssrn.com/abstract=3535056) (2020).
+
 * Jennings, Francis. _The Ambiguous Iroquois Empire_. Norton, 2013.
 
 * Jervis, Robert. _Hans Morgenthau, Realism, and the Scientific Study of International Politics_. Social Research, Vol. 61, No. 4, 1994.
@@ -329,6 +333,10 @@
 * Mann, Charles. _1491: New Revelations about the Americas before Columbus_. Vintage Books, 2006.
 
 * Mann, Charles. _1493: Uncovering the New World Columbus Created_. Vintage Books, 2012.
+
+* Maoz, [_Network Power_](https://www.researchgate.net/profile/Zeev_Maoz/publication/228906529_Network_Power/links/004635307670c93660000000.pdf) (2011). 
+
+* Maoz, [_Network Centrality and International Conflict_](https://www.researchgate.net/profile/Ranan_Kuperman/publication/228562817_Network_Centrality_and_International_Conflict_1816-2001_Does_it_Pay_to_Be_Important/links/0c96052139b08bc2cd000000.pdf) (2004). 
 
 * Mayer, Jane. _Dark Money: The Hidden History of the Billionaires Behind the Rise of the Radical Right_. Anchor, 2017.
 
@@ -491,6 +499,8 @@
 * Wachsmann, Nikolaus. _KL: A History of the Nazi Concentration Camps_. Farrar, Straus and Giroux, 2016.
 
 * Wallerstein, Immanuel. _World-Systems Analysis: An Introduction_. Duke University Press, 2008.
+
+* Walther, [_Wars Without Beginning or End: Violent Political Organizations and Irregular Warfare in the Sahel-Sahara_](https://arxiv.org/ftp/arxiv/papers/1606/1606.02705.pdf) (2015).
 
 * Waltz, Kenneth. _Theory of International Politics_. McGraw-Hill, 1979.
 
