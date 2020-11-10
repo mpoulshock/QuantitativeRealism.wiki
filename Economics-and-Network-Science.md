@@ -53,7 +53,11 @@ Does international trade tend to cause a state's GDP to rise? In one sense, the 
 
 ## The Relationship between Trade and War
 
-TODO
+One of the assumptions of liberalism is that the benefits of trade creates a disincentive for conflict. Is this sound?
+
+* [Barbieri and Levy (1999) and (2001)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#b) look at case studies and conclude that “there is no consistent, systematic, and substantial reduction in trade between belligerents during wartime, and trade between adversaries appears to recover quickly after the termination of war.” 
+* On the other hand, [Glick (2005)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g) concludes: “We search for and find a very strong impact of war on trade volumes. Moreover this effect has two important aspects: first, it is persistent, meaning that even after conflicts end, trade does not resume its pre-war level for many years, exacerbating the total costs; second, the effect has a multilateral dimension and, unlike direct costs, which largely effect only the belligerents, trade destruction affects neutral parties as well, generating a negative externality.”
+
 
 ___
 
