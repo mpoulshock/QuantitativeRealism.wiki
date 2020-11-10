@@ -15,6 +15,14 @@ CINC = (ME + MP + E + TP + UP + ISP) / 6
 where `ME` is military expenditure, `MP` is military personnel, `E` is energy consumption, `TP` is total population, `UP` is urban population, and `ISP` is iron and steel production. All values are the individual state’s percentages of total world capacity. CINC enables comparisons across a broad time span, and the [Correlates of War Project](https://correlatesofwar.org/) has calculated it for every country from 1870 to the present. On the other hand, the inclusion of iron and steel production seems arbitrary in light of subsequent technological developments, and CINC may not be the appropriatae metric for analyzing contemporary situations.
 
 ## Liberalism, etc.
+
+## Network Theory in International Relations
+
+* [Jang (2020)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#j) applies network centrality measures to trade data to evaluate centrality of the U.S. and China in various sectors.
+* [Maoz (2011)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#m) combines network centrality with voting theory (n-person cooperative games) to develop a metric and apply it to international conflict and voting.
+* [Maoz (2004)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#m) seeks to fuse realism and liberalism around the concept of status inconsistency.
+* [Walther (2016)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#w) applies network theory to a violent conflict.
+
 ## Theories of War
 ## World Systems Theory
 ___
