@@ -28,6 +28,10 @@
 
 * Barbieri, Katherine, Omar M. G. Keshk, and Brian Pollins. _TRADING DATA: Evaluating our Assumptions and Coding Rules_. Conflict Management and Peace Science. 26(5): 471-491, 2009. Version 4.0.
 
+* Barbieri, Katherine and Jack S. Levy. [_Does War Impede Trade? A Response to Anderton and Carter_](https://fas-polisci.rutgers.edu/levy/articles/2001%20Does%20War%20Impede%20Trade.pdf). Journal of Peace Research, Vol. 38, No. 5, 2001.
+
+* Barbieri, Katherine and Jack S. Levy. [_Sleeping with the Enemy: The Impact of War on Trade_](https://www.semanticscholar.org/paper/Sleeping-with-the-Enemy%3A-The-Impact-of-War-on-Trade-Barbieri-Levy/8b2ad4013878dbe9a953f417ebcf1acac05a6283?p2df). Journal of Peace Research (1999).
+
 * Barnett, Michael and Raymond Duvall. [_Power in International Politics_](https://www.jstor.org/stable/3877878?seq=1). International Organization, Vol. 59, No. 1 (Winter 2005), pp. 39-75.
 
 * Bates, Robert. _Prosperity and Violence: The Political Economy of Development_. W. W. Norton & Company, 2009.
@@ -205,6 +209,8 @@
 * Gintis, Herbert. _The Bounds of Reason: Game Theory and the Unification of the Behavioral Sciences_. Princeton University Press, 2014.
 
 * Glaser, Charles. _Rational Theory of International Politics: The Logic of Competition and Cooperation_. Princeton University Press, 2010.
+
+* Glick, Reuven and Alan M. Taylor. [_Collateral Damage: Trade Disruption and the Economic Impact of War_](https://www.frbsf.org/economic-research/files/wp05-11bk.pdf). Federal Reserve Bank of San Francisco, Working Paper 2005-11, 2005.
 
 * Gordon, Deborah. _Ants at Work: How an Insect Society is Organized_. Free Press, 2011.
 
