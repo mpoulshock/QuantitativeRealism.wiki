@@ -2,7 +2,7 @@
 
 World War II was a global conflagration involving dozens of countries, hundreds of battles, 100 million military personnel, and at least 70 million fatalities, an astonishing 50 million of whom were civilians. Its causes are still debated and the forces that propelled it are varied and complex. It was one of the defining events of the 20th century, affecting virtually everyone alive at that time and leaving an aftermath of international relationships many of which persist to this day. Any model that we create to interpret this eruption of human history will necessarily be a drastic oversimplification.
 
-To make matters even more absurd, we will make our initial model as simple as possible. We include only five entities: the U.S., the British Empire, the Soviet Union, Germany, and Japan, trying to interpret their interactions in light of the theory of quantitative realism. While obviously many other countries were involved, these five were the among most powerful and exercised the greatest agency in determining the course of events. We assume that relationships are always reciprocal, which means that there are only 10 that we have to track. We omit the geographic realities and the various theaters of operations, and focus instead on the belligerents' relative strengths, alliance structure, and conflicts.
+We make our initial model as simple as possible. We include only five entities: the U.S., the British Empire, the Soviet Union, Germany, and Japan, trying to interpret their interactions in light of the theory of quantitative realism. While obviously many other countries were involved, these five were the among most powerful and exercised the greatest agency in determining the course of events. We further assume that relationships are always reciprocal, which means that there are only 10 that we have to keep track of. We omit the geographic realities and the various theaters of operations, and focus instead on the belligerents' relative power levels, alliance structure, and periods of hostility.
 
 To estimate the strength of the parties, we use the Composite Index of National Capability (CINC) as calculated by the [Correlates of War Project](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-Sources#national-power). 
 
@@ -39,6 +39,15 @@ We can visualize this as follows, with the countries placed in a circular arrang
 ### Appeasement vs Resistance of German Aggression
 ### German Prioritization of UK vs Soviets
 ### Soviet Alliance with Germany vs the U.S. and UK 
+
+In August 1939, The Soviet Union signed a nonaggression pact with Germany. As [Shirer 1959](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#s) notes (p. 656-7):
+
+> [T]here might not have been any war at all if Hitler had known he must take on Russia as well as Poland, England and France. Even the politically timid Germany generals, if one can judge from their later testimony at Nuremberg, might have put their foot down against embarking on a war against such a formidable coalition.
+
+We have omitted Poland and France from our calculations, but let's consider what would have happened if the Soviets had instead made a pact with the British to counter German aggression together:
+
+[image]
+
 ### Timing of Japanese Provocation of U.S. and UK
 ### U.S. Prioritization of Japan vs Germany
 
