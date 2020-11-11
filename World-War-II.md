@@ -2,11 +2,11 @@
 
 World War II was a global conflagration involving dozens of countries, hundreds of battles, 100 million military personnel, and at least 70 million fatalities, an astonishing 50 million of whom were civilians. Its causes are still debated and the forces that propelled it are varied and complex. It was one of the defining events of the 20th century, affecting virtually everyone alive at that time and leaving an aftermath of international relationships many of which persist to this day. Any model that we create to interpret this eruption of human history will necessarily be a drastic oversimplification.
 
-We make our initial model as simple as possible. We include only five entities: the U.S., the British Empire, the Soviet Union, Germany, and Japan, trying to interpret their interactions in light of the theory of quantitative realism. While obviously many other countries were involved, these five were the among most powerful and exercised the greatest agency in determining the course of events. We further assume that relationships are always reciprocal, which means that there are only 10 that we have to keep track of. We omit the geographic realities and the various theaters of operations, and focus instead on the belligerents' relative power levels, alliance structure, and periods of hostility.
+We make our model as simple as possible. We include only five entities: the U.S., the British Empire, the Soviet Union, Germany, and Japan, trying to interpret their interactions in light of the theory of quantitative realism. While obviously many other countries were involved, these five were the among most powerful and exercised the greatest agency in determining the course of events. We further assume that relationships are always reciprocal, leaving only 10 to keep track of. We omit the geographic realities and the various theaters of operations, and focus instead on the belligerents' relative power levels, alliance structure, and periods of hostility.
 
 To estimate the strength of the parties, we use the Composite Index of National Capability (CINC) as calculated by the [Correlates of War Project](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-Sources#national-power). 
 
-We create the tactic matrix using data from the Correlates of War Project's database of [Militarized Interstate Disputes](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-Sources#international-conflict). These disputes are coded via the _hihosta_ variable using the numbers 1-5, with 5 representing war and 4 representing a variety of aggressive and destructive actions ([MID 5.0 Codebook](https://correlatesofwar.org/data-sets/MIDs)). We use values of 4 and 5, as explained further below, but not 1-3. This data set indicates the start and end date of the various hostility levels.
+To estimate destructive power, we use data from the Correlates of War Project's database of [Militarized Interstate Disputes](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-Sources#international-conflict). These disputes are coded via the _hihosta_ variable using the numbers 1-5, with 5 representing war and 4 representing a variety of aggressive and destructive actions ([MID 5.0 Codebook](https://correlatesofwar.org/data-sets/MIDs)). We use values of 4 and 5, as explained further below, but not 1-3. This data set indicates the start and end date of the various hostility levels.
 
 * Data for cooperation
 * Parameters used
@@ -17,8 +17,6 @@ Setting aside for the moment the effect of cooperation and considering only dest
 
 | Date | Caption | Relationships changed | Event |
 | --- | --- | --- | --- |
-| 5/22/1939 | May 1939 | {JPN,RUS} → -1 | [Soviet-Japanese border conflict](https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_border_conflicts) |
-| 9/16/1939 | Sept. 1939 | {JPN,RUS} → 0 | [Battle of Khalkhin Gol](https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_border_conflicts#Battles_of_Khalkhin_Gol) |
 | 5/10/1940 | May 1940 | {GMY,UKG} → -1 | [Beginning of the Battle of France](https://en.wikipedia.org/wiki/British_Expeditionary_Force_(World_War_II)) |
 | 6/22/1941 | June 1941 | {GMY,RUS} → -1 | [Germany attacks Russia](https://en.wikipedia.org/wiki/World_War_II#Axis_attack_on_the_Soviet_Union_(1941)) |
 | 12/7/1941 | Dec. 7, 1941 | {JPN,USA} → -1, {JPN,UKG} → -1 | [Japan attacks UK and US](https://en.wikipedia.org/wiki/World_War_II#War_breaks_out_in_the_Pacific_(1941)) |
@@ -28,9 +26,9 @@ Setting aside for the moment the effect of cooperation and considering only dest
 | 8/15/1945 | Aug. 15, 1945 | {JPN,USA} → 0, {JPN,UKG} → 0 | [Japan surrenders](https://en.wikipedia.org/wiki/Surrender_of_Japan) |
 | 9/15/1945 | Sept. 1945 | {RUS,JPN} → 0 | [Division of Korea](https://en.wikipedia.org/wiki/Division_of_Korea#World_War_II) |
 
-We can visualize this as follows, with the countries placed in a circular arrangement rather than geographically:
+We can visualize this as a [move sequence](https://github.com/mpoulshock/QuantitativeRealism/wiki/Move-Sequences-and-Distributions#move-sequences), with the countries placed in a circular arrangement rather than geographically:
 
-[image]
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/WW2/WW2%20sequence%20of%20events.png" width="750" />
 
 ## The Law of Motion
 
