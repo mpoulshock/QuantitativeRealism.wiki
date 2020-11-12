@@ -454,6 +454,8 @@
 
 * Squazzoni, Flaminio. _Agent-Based Computational Sociology_. Wiley, 2012.
 
+* Stiglitz, Joseph and Linda Bilmes. _The Three Trillion Dollar War: The True Cost of the Iraq Conflict_. Norton, 2008.
+
 ### T
 
 * Tai, Allen H., et al. [_On Computing Prestige in a Network with Negative Relations_](). International Journal of Applied Mathematical Sciences, ISSN 0973-0176 Vol.2 No.1 (2005), pp. 97-104.
