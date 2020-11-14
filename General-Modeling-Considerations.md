@@ -5,7 +5,21 @@ Since models simplify reality, there are numerous ways to represent a real world
 
 ### Estimating National Power
 
-For applied models, national power is defined in light of a state’s ability to affect the power of another state either constructively or destructively. To that end, the two primary dimensions of interest are overall economic strength and military capacity. How these characteristics are estimated depends upon the data available for the historical time period and location. For estimates of national power from 1960 onward, we use:
+How does power in the model correspond to real world quantities? For applied models, national power is defined in light of a state’s ability to affect the power of another state either constructively or destructively. There are several constraints this correspondence has to satisfy:
+
+1. The measured quantities have to allow for absolute increases in power, since the model allows for absolute growth. This breaks with many [definitions of national power](https://github.com/mpoulshock/QuantitativeRealism/wiki/International-Relations-Theory#measuring-power), which are based on states' shares of the world total of some quantity, such as GDP.
+
+1. Quantities that are combined into a composite metric must have compatible units of measure. The common method of using shares of world total sidesteps this problem. We will use U.S. dollars baselined to some relevant year.
+
+1. There has to be a coherence between the quantities used for power in motion and power at rest. Power at rest is what is possessed by agents; power in motion constitutes transactions of trade, exchange, and violence. The various quantities used for these activities have to be convertible. Ideally, they would be based on an accounting identity that is true by definition.
+
+1. The model assumes an immediate fungibility between constructive and destructive power, in that each agent has a single bucket of power that can be used for either purpose. In the real world, this is obviously not the case. A state with immense wealth but no military would not have the ability to apply destructive power. So when estimating expenditures of positive and negative power in the context of international relations, we need to take into account each state's relative capacity for these two activities.
+
+While there are numerous indicia of positive and negative relations among states, we will assume that destructive power is primarily based upon military capacity, and constructive power is primarily based upon trading capacity.
+
+******** TODO **********
+
+To that end, the two primary dimensions of interest are overall economic strength and military capacity. How these characteristics are estimated depends upon the data available for the historical time period and location. For estimates of national power from 1960 onward, we use:
 
 ```
 NP = (GDP + ME) / 2
