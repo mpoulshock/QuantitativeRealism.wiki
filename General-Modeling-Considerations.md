@@ -15,9 +15,9 @@ In quantitative realism, [power](https://github.com/mpoulshock/QuantitativeReali
 
 1. Quantities that are combined into a composite metric should have compatible units of measure. The common method of using shares of world total sidesteps this problem, but due to #1, that is not available to us. We will use U.S. dollars baselined to some relevant year.
 
-1. There should be a coherence between the quantities used for power in motion and power at rest. Power at rest is what is possessed by agents at a point in time; power in motion constitutes transactions of trade, exchange, and violence that occur over some interval of time. The various quantities used for these activities have to be commensurable. Ideally, they would be based on some sort of [accounting identity](https://en.wikipedia.org/wiki/Accounting_identity) that is true by definition.
+1. There should be a coherence between the quantities used for power in motion and power at rest. Power at rest is what is possessed by agents at a point in time; power in motion constitutes transactions of trade, exchange, and violence that occur over some interval of time. The various quantities used for these activities should be commensurable. Ideally, they would be based on some sort of [accounting identity](https://en.wikipedia.org/wiki/Accounting_identity) that is true by definition.
 
-1. Quantitative realism assumes an immediate fungibility between constructive and destructive power, in that each agent has a single bucket of power that can be used for either purpose. In the real world, this is obviously not the case. A state with immense wealth but no military would not have the ability to apply destructive power. So when estimating expenditures of positive and negative power in the context of international relations, we should take into account each state's capacity for these two activities. The two primary dimensions of interest are overall economic strength and military capacity. While there are numerous indicia of positive and negative relations among states, we assume that destructive power is based primarily upon military capacity, and constructive power is based primarily upon trading capacity.
+1. Quantitative realism assumes an immediate fungibility between constructive and destructive power, in that each agent has a single bucket of power that can be used for either purpose. In the real world, this is obviously not the case. A state with immense wealth but no military would have a limited ability to apply destructive power. So when estimating expenditures of positive and negative power in the context of international relations, we should take into account each state's capacity for these two activities. The two primary dimensions of interest are overall economic strength and military capacity. While there are numerous indicia of positive and negative relations among states, we assume that destructive power is based primarily upon military capacity, and constructive power is based primarily upon trading capacity.
 
 One formulation which meets the above criteria is to define national power in terms of **national wealth**. National wealth is a stock quantity, estimated at a point in time, and it has a standardized definition in the United Nations System of National Accounts, [section 13.4 (2008)](https://unstats.un.org/unsd/nationalaccount/docs/SNA2008.pdf#page=315). By explicitly separating out the military and non-military components, we could define power at rest as:
 
@@ -27,13 +27,15 @@ s = m + c
 
 where `m` is the value of a state's military assets and `c` is the value of its non-military (civilian) assets.
 
+[Destructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-2-effect-of-destructive-action) could then be measured as state A's military expenditure on a particular conflict with state B over some time interval. This expenditure, when multiplied by the destructive multiplier μ, would be equal to the state B's reduction in wealth over that same time, _ceteris parabus_. This reduction would have to be apportioned over state B's military and non-military assets, the simplest approach being to reduce each by the same factor. If we allow the parameter μ to vary by situation, which is reasonable due to technological and other differences, we will have established an accounting identity per constraint #3 above. 
+
+[Constructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-1-effect-of-constructive-action) would be measured in terms of the trade volume between states A and B over some time interval. Assuming that for our purposes there is no qualitative difference between imports and exports, the average of the two should be used. One-way transfers of foreign assistance could also be included. When state A transfers this outgoing amount, it reduces A's national wealth accordingly, and increases the national wealth of state B by that amount times the constructive multiplier β. That multiplier effect is obviously not instantaneous; state B's economy needs time to productively metabolize the new assets, thereby increasing its wealth, but this effect is presumed to occur within the relevant time interval.
 
 ### Availability of Data
 
-How these characteristics are estimated depends upon the data available for the historical time period and location. For estimates of national power from 1960 onward, we use:
+Given the above, the data we need (preferably by year) is:
 
-```
-NP = (GDP + ME) / 2
-```
+* National wealth, ideally separated into military and non-military components
+* Military expenditure per dyadic conflict
+* Dyadic trade volume and foreign assistance
 
-where `GDP` is Gross Domestic Product at purchasing power parity (PPP) and `ME` is military expenditure, both expressed as a state’s percentage of total world capacity. For estimates from 1870-1960, prior to the adoption of national economic indicators like GDP, we use [CINC](https://github.com/mpoulshock/QuantitativeRealism/wiki/International-Relations-Theory#measuring-power). Prior to 1870, we use estimates of whatever population, land area, military, and basic macroeconomic data are available, [normalizing](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-structures#size-vector) over the political entities under consideration (instead of over world totals).
