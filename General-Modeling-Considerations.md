@@ -29,13 +29,26 @@ where `m` is the value of a state's military assets and `c` is the value of its 
 
 [Destructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-2-effect-of-destructive-action) could then be measured as state A's military expenditure on a particular conflict with state B over some time interval. This expenditure, when multiplied by the destructive multiplier μ, would be equal to the state B's reduction in wealth over that same time, _ceteris parabus_. This reduction would have to be apportioned over state B's military and non-military assets, the simplest approach being to reduce each by the same factor. If we allow the parameter μ to vary by situation, which is reasonable due to technological and other differences, we will have established an accounting identity per constraint #3 above. 
 
-[Constructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-1-effect-of-constructive-action) would be measured in terms of the trade volume between states A and B over some time interval. Assuming that for our purposes there is no qualitative difference between imports and exports, the average of the two should be used. One-way transfers of foreign assistance could also be included. When state A transfers this outgoing amount, it reduces A's national wealth accordingly, and increases the national wealth of state B by that amount times the constructive multiplier β. That multiplier effect is obviously not instantaneous; state B's economy needs time to productively metabolize the new assets, thereby increasing its wealth, but this effect is presumed to occur within the relevant time interval.
+[Constructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-1-effect-of-constructive-action) would be measured in terms of the trade volume between states A and B over some time interval. Since for our purposes there is no qualitative difference between imports and exports, the average of the two should be used. One-way transfers of foreign assistance could also be included. When state A transfers this outgoing amount, it reduces A's national wealth accordingly, and increases the national wealth of state B by that amount times the constructive multiplier β. Similarly to the effects of destructive power, state B's military and non-military assets would increase by the same factor. This multiplier effect is obviously not instantaneous; state B's economy needs time to productively metabolize the new assets, thereby increasing its wealth, but this effect is presumed to occur within the relevant time interval. The parameter β can float to satisfy constraint #3.
 
 ### Availability of Data
 
-Given the above, the data we need (preferably by year) is:
+Given the above, the data we need (by year) is:
 
-* National wealth, ideally separated into military and non-military components
+* National wealth, preferably separated into military and non-military components
 * Military expenditure per dyadic conflict
 * Dyadic trade volume and foreign assistance
 
+Unfortunately, the availability of this data is rather limited. Currently known sources include:
+
+| Variable | Source | Data set | Years |
+| --- | --- | --- | --- |
+| National wealth | World Bank | [The Changing Wealth of Nations 2018](https://openknowledge.worldbank.org/bitstream/handle/10986/29001/9781464810466.pdf?sequence=4&isAllowed=y) | 1995-2014? |
+| National wealth | Credit Suisse | [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) | 2010-2020 |
+| Dyadic military expenditure | | | |
+| Trade volume | | | |
+| Foreign assistance | | | |
+
+Given the limitations in the data above, many of our models will have to rely upon proxy data. Potential sources include:
+
+TODO
