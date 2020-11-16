@@ -212,6 +212,8 @@
 
 * Glick, Reuven and Alan M. Taylor. [_Collateral Damage: Trade Disruption and the Economic Impact of War_](https://www.frbsf.org/economic-research/files/wp05-11bk.pdf). Federal Reserve Bank of San Francisco, Working Paper 2005-11, 2005.
 
+* Goldsmith, Raymond W. [_The National Balance Sheet of the United States of America_](http://piketty.pse.ens.fr/files/Goldsmith1955.pdf). Income and Wealth, Series IV (1955).
+
 * Gordon, Deborah. _Ants at Work: How an Insect Society is Organized_. Free Press, 2011.
 
 * Graeber, David. _Debt: The First 5,000 Years_. Melville House, 2012.
