@@ -47,7 +47,7 @@ Unfortunately, the availability of this data is somewhat limited at present. Cur
 | Variable | Source | Data set | Years | Units |
 | --- | --- | --- | --- | --- |
 | National wealth | World Bank | [The Changing Wealth of Nations 2018](https://datacatalog.worldbank.org/dataset/wealth-accounting) | 1995, 2000, 2005, 2010, 2014 | 2014 USD (millions) |
-| National wealth | Credit Suisse | [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) | 2010-2020 | USD (billions) |
+| National wealth | Credit Suisse | [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) (household) | 2010-2020 | USD (billions) |
 | Military expenditure | | | |  |
 | Trade volume | CEPII | [TRADEHIST trade history database](http://www.cepii.fr/CEPII/en/bdd_modele/presentation.asp?id=32) | 1827-1970 | Current GBP |
 | Trade volume | Correlates of War | [Trade data set v4.0](https://correlatesofwar.org/data-sets/bilateral-trade) | 1870-2014 | Current USD (millions) |
