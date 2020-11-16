@@ -1,3 +1,5 @@
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Under%20construction.png" width="250" />
+
 ## Interpretation
 
 World War II was a global conflagration involving dozens of countries, hundreds of battles, 100 million military personnel, and at least 70 million fatalities, an astonishing 50 million of whom were civilians. Its causes are still debated and the forces that propelled it are varied and complex. It was one of the defining events of the 20th century, affecting virtually everyone alive at that time and leaving an aftermath of international relationships many of which persist to this day. Any model that we create to interpret this eruption of human history will necessarily be a drastic oversimplification.
