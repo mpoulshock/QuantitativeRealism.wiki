@@ -1,5 +1,3 @@
-<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Under%20construction.png" width="250" />
-
 ## Subjectivity and Granularity
 
 Since models simplify reality, there are numerous ways to represent a real world situation within the model. A real world power structure, such as the United Nations, is composed of many interacting individuals. Representing each individual in an abstract power structure would be overly complex and burdensome. Decisions have to be made about which entities should be included and excluded from the model, and about how to group those entities into agglomerations. It is rarely clear cut how to do this, and the results of these choices may cause the outputs of the model to vary widely. There’s no way around this problem; the difficulty seems inherent to the endeavor. But it can be managed by being explicit about one’s choices and assumptions.
@@ -32,7 +30,7 @@ where `m` is the value of a state's military assets and `c` is the value of its 
 
 [Constructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-1-effect-of-constructive-action) would be measured in terms of the trade volume between states A and B over some time interval. Since for our purposes there is no qualitative difference between imports and exports, the average of the two should be used. One-way transfers of foreign assistance could also be included. When state A transfers this outgoing amount, it reduces A's national wealth accordingly, and increases the national wealth of state B by that amount times the constructive multiplier β. Similarly to the effects of destructive power, state B's military and non-military assets would increase by the same factor. This multiplier effect is obviously not instantaneous; state B's economy needs time to productively metabolize the new assets, thereby increasing its wealth, but this effect is presumed to occur within the relevant time interval. The parameter β can float to satisfy constraint #3.
 
-One nice consequence of this approach is that it obviates the need to arbitrarily set the parameter ρ, the self-allocation percentage. Instead, the percentage of power allocated by a state will be `(total dyadic military expenditures + total trade volume) / national wealth`. For example, according to [Goldsmith (1955)](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g), pp. 349-52, in 1949 the U.S. national wealth (net worth) was $1.14T, not including military assets of $65B. If all military assets had been directed towards a single conflict, it would represent an expenditure of 5.4% of national power. Since not all assets can be deployed toward a single enemy, this figure is an upper ceiling, with perhaps 1% of national power being a more likely magnitude for a dyadic conflict.
+One consequence of this approach is that it obviates the need to arbitrarily set the self-allocation percentage [ρ](https://github.com/mpoulshock/QuantitativeRealism/wiki/Parameters). Instead, the percentage of power allocated by a state will be `(total dyadic military expenditures + total trade volume) / national wealth`. For example, the national wealth of the U.S. was approximately $92T in 2019 ([World Inequality Database](https://wid.world/data/)), military assets were worth around $2.9T ([Dept. of Defense Financial Report 2019, p. 34](https://comptroller.defense.gov/Portals/45/Documents/afr/fy2019/DoD_FY19_Agency_Financial_Report.pdf)), and the average of imports plus exports was $2.8T ([Census Dept.](https://www.census.gov/foreign-trade/Press-Release/current_press_release/exh1.pdf)). If all military assets had been directed towards a single conflict, it would represent an expenditure of 3% of national power. Since not all assets can be deployed toward a single enemy, this figure is an upper ceiling, with less than 1% of national power being a more likely magnitude for a dyadic conflict. Trade flows also constitute a transfer of 3% of national power.
 
 ### Availability of Data
 
@@ -46,8 +44,7 @@ Unfortunately, the availability of this data is somewhat limited at present. Cur
 
 | Variable | Source | Data set | Years | Units |
 | --- | --- | --- | --- | --- |
-| National wealth | World Bank | [The Changing Wealth of Nations 2018](https://datacatalog.worldbank.org/dataset/wealth-accounting) | 1995, 2000, 2005, 2010, 2014 | 2014 USD (millions) |
-| National wealth | Credit Suisse | [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) (household) | 2010-2020 | USD (billions) |
+| National wealth | World Inequality Lab | [World Inequality Dataset](https://wid.world/data/) | Varies by country | 2019 USD  |
 | Military expenditure | | | |  |
 | Trade volume | CEPII | [TRADEHIST trade history database](http://www.cepii.fr/CEPII/en/bdd_modele/presentation.asp?id=32) | 1827-1970 | Current GBP |
 | Trade volume | Correlates of War | [Trade data set v4.0](https://correlatesofwar.org/data-sets/bilateral-trade) | 1870-2014 | Current USD (millions) |
@@ -55,4 +52,15 @@ Unfortunately, the availability of this data is somewhat limited at present. Cur
 
 Given the limitations in the data above, many of our models will have to rely upon proxy data. Potential sources include:
 
+| Variable | Source | Data set | Years | Units |
+| --- | --- | --- | --- | --- |
+| National wealth | World Bank | [The Changing Wealth of Nations 2018](https://datacatalog.worldbank.org/dataset/wealth-accounting) | 1995, 2000, 2005, 2010, 2014 | 2014 USD (millions) |
+| National wealth | Credit Suisse | [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) (household) | 2010-2020 | USD (billions) |
+
+## Mutual Defense and Non-Aggression Pacts
+
 TODO
+
+___
+
+Next page: [[Evidence of the Law of Motion]]
