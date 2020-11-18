@@ -24,13 +24,15 @@ One formulation which meets the above criteria is to define national power in te
 s = m + c
 ```
 
-where `m` is the value of a state's military assets and `c` is the value of its non-military (civilian) assets.
+where `m` is the value of a state's military assets and `c` is the value of its non-military (civilian) assets. The amount `m` represents the limit of a state's destructive capacity.
 
-[Destructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-2-effect-of-destructive-action) could then be measured as state A's military expenditure on a particular conflict with state B over some time interval. This expenditure, when multiplied by the destructive multiplier μ, would be equal to the state B's reduction in wealth over that same time, _ceteris parabus_. This reduction would have to be apportioned over state B's military and non-military assets, the simplest approach being to reduce each by the same factor. If we allow the parameter μ to vary by situation, which is reasonable due to technological and other differences, we will have established an accounting identity per constraint #3 above. 
+[Destructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-2-effect-of-destructive-action) could then be measured as state A's **military expenditure** on a particular conflict with state B over some time interval. In other words, state A expends some amount of its resources on violence towards state B, and state B's wealth is reduced accordingly. This expenditure, when multiplied by the destructive multiplier μ, would be equal to state B's reduction in wealth over that same time period, _ceteris parabus_. This reduction would have to be apportioned over state B's military and non-military assets, the simplest approach being to reduce each by the same factor. If we allow the parameter μ to vary by situation, which is reasonable due to technological and other differences, we will have established an accounting identity per constraint #3 above. 
 
-[Constructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-1-effect-of-constructive-action) would be measured in terms of the trade volume between states A and B over some time interval. Since for our purposes there is no qualitative difference between imports and exports, the average of the two should be used. One-way transfers of foreign assistance could also be included. When state A transfers this outgoing amount, it reduces A's national wealth accordingly, and increases the national wealth of state B by that amount times the constructive multiplier β. Similarly to the effects of destructive power, state B's military and non-military assets would increase by the same factor. This multiplier effect is obviously not instantaneous; state B's economy needs time to productively metabolize the new assets, thereby increasing its wealth, but this effect is presumed to occur within the relevant time interval. The parameter β can float to satisfy constraint #3.
+[Constructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-1-effect-of-constructive-action) could be measured in terms of the **trade volume** between states A and B over some time interval. Since for our purposes there is no qualitative difference between imports and exports, the average of the two should be used. One-way transfers of **foreign assistance** could also be included. When state A transfers this outgoing amount, it reduces A's national wealth accordingly, and increases the national wealth of state B by that amount times the constructive multiplier β. State B's military and non-military assets would increase by the same factor. This multiplier effect is arguably not instantaneous; state B's economy may need time to productively metabolize the new assets, thereby increasing its wealth, but this effect is presumed to occur within the relevant time interval. The parameter β can float to satisfy constraint #3.
 
-One consequence of this approach is that it obviates the need to arbitrarily set the self-allocation percentage [ρ](https://github.com/mpoulshock/QuantitativeRealism/wiki/Parameters). Instead, the percentage of power allocated by a state will be `(total dyadic military expenditures + total trade volume) / national wealth`. For example, the national wealth of the U.S. was approximately $92T in 2019 ([World Inequality Database](https://wid.world/data/)), military assets were worth around $2.9T ([Dept. of Defense Financial Report 2019, p. 34](https://comptroller.defense.gov/Portals/45/Documents/afr/fy2019/DoD_FY19_Agency_Financial_Report.pdf)), and the average of imports plus exports was $2.8T ([Census Dept.](https://www.census.gov/foreign-trade/Press-Release/current_press_release/exh1.pdf)). If all military assets had been directed towards a single conflict, it would represent an expenditure of 3% of national power. Since not all assets can be deployed toward a single enemy, this figure is an upper ceiling, with less than 1% of national power being a more likely magnitude for a dyadic conflict. Trade flows also constitute a transfer of 3% of national power.
+One consequence of this approach is that it obviates the need to arbitrarily set the self-allocation percentage [ρ](https://github.com/mpoulshock/QuantitativeRealism/wiki/Parameters). Instead, the percentage of power allocated by a state will be `(total dyadic military expenditures + total trade volume) / national wealth`. For example, in 2019 the national wealth of the U.S. was approximately $92T ([World Inequality Database](https://wid.world/data/)), military assets were worth around $2.9T ([Dept. of Defense Financial Report 2019, p. 34](https://comptroller.defense.gov/Portals/45/Documents/afr/fy2019/DoD_FY19_Agency_Financial_Report.pdf)), and the average of imports plus exports was $2.8T ([Census Dept.](https://www.census.gov/foreign-trade/Press-Release/current_press_release/exh1.pdf)). If all military assets had been directed towards a single conflict, it would represent an expenditure of 3% of national power. Since not all assets can be deployed toward a single enemy, this figure is an upper ceiling, with less than 1% of national power being a more likely magnitude for a dyadic conflict. In this example, trade flows constitute a constructive transfer of 3% of national power.
+
+The conception above could be extended to non-state actors: power at rest would correspond to wealth, destructive action would correspond to the amount of assets expended on violence, and constructive action would correspond to commercial activity.
 
 ### Availability of Data
 
@@ -40,7 +42,7 @@ Given the above, the data we need (by year) is:
 * **Military expenditure** per dyadic conflict
 * Dyadic **trade volume** and **foreign assistance**
 
-Unfortunately, the availability of this data is somewhat limited at present. Currently known sources include:
+Unfortunately, the availability of this data is rather limited at present. Currently known sources include:
 
 | Variable | Source | Data set | Years | Units |
 | --- | --- | --- | --- | --- |
@@ -57,9 +59,10 @@ If the variables listed above are indeed the real world manifestations of power 
 | National wealth | World Bank | [The Changing Wealth of Nations 2018](https://datacatalog.worldbank.org/dataset/wealth-accounting) | 1995, 2000, 2005, 2010, 2014 | 2014 USD (millions) |
 | National wealth | Credit Suisse | [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) (household) | 2010-2020 | USD (billions) |
 
-## Mutual Defense and Non-Aggression Pacts
+## Modeling Treaties
 
-TODO
+* Mutual defense pacts
+* Non-aggression pacts
 
 ___
 
