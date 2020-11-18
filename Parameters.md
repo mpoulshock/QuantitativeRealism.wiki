@@ -4,7 +4,7 @@ The parameters used in the model are discussed above and aggregated in the chart
 | --- | --- | --- | --- |
 | β | Constructive multiplier | β>1 | 1 |
 | μ | Destructive multiplier | μ>β | 2 |
-| λ | Decay multiplier | λ<1 | 3 |
+| λ | Decay multiplier | λ<β | 3 |
 | α | Utility exponent | α>=2 | 4 |
 | σ | Coefficient of social inertia | 0<ρ<1 | 6 |
 | δ | Discount rate | 0<δ<1 | 7 |
