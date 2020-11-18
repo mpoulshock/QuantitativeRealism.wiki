@@ -22,7 +22,7 @@
 
 * Axelrod, Robert and D. Scott Bennett. [_A Landscape Theory of Aggregation_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Quantitative%20IR/Axelrod%20-%20A%20Landscape%20Theory%20of%20Aggregation.pdf). British Journal of Political Science, Vol. 23, No. 2, pp. 211-233, 1993.
 
-* Axelrod, Robert. _The Evolution of Cooperation_. Basic Books, 2006.
+* Axelrod, Robert. _The Evolution of Cooperation_. Basic Books, 1984.
 
 ### B
 
