@@ -50,7 +50,7 @@ Unfortunately, the availability of this data is somewhat limited at present. Cur
 | Trade volume | Correlates of War | [Trade data set v4.0](https://correlatesofwar.org/data-sets/bilateral-trade) | 1870-2014 | Current USD (millions) |
 | Foreign assistance | David Roodman | [Net Aid Transfers data set](https://davidroodman.com/data/) | 1960-2016 | Current USD (millions) |
 
-Given the limitations in the data above, many of our models will have to rely upon proxy data. Potential sources include:
+If the variables listed above are indeed the real world manifestations of power in international relations, then it will be challenging to demonstrate the soundness of that interpretation until the historical time series for that data is more fully developed. In the meantime, our models will have to rely upon proxy data and reasonable methods of estimation, seeking approximations rather than exact quantities. The approach in each case will depend upon what data is available for the time period at issue: for example, modeling the Peloponnesian War will require different sources and techniques than, say, World War I. Potential sources and approaches include:
 
 | Variable | Source | Data set | Years | Units |
 | --- | --- | --- | --- | --- |
