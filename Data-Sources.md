@@ -6,14 +6,14 @@ The following data sets relate to international relations, conflict, and trade:
 
 ### National Power
 
-* Correlates of War Project, [National Material Capabilities](https://correlatesofwar.org) (v5.0) (includes various metrics, including the Composite Index of National Capability (CINC)).
+* Correlates of War Project, [National Material Capabilities](https://correlatesofwar.org) (v5.0) (population, number of military personnel, military expenditure, and Composite Index of National Capability (CINC)).
+* Credit Suisse, [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) (total household wealth in USD by country, 2010-2020).
 * International Monetary Fund, World Economic Outlook Database (PPP from 1980).
-* [Maddison Project Database](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2018) (2018) (historical GDP).
+* [Maddison Project Database](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2018) (2018) (historical per capita GDP).
 * [Penn World Table](https://www.rug.nl/ggdc/productivity/pwt/) (v9.1) (historical GDP).
 * Seshat Project, [Seshat Global History Databank](http://seshatdatabank.info) (data on historical regions and civilizations).
-* Wikipedia, [List of countries by total wealth](https://en.wikipedia.org/wiki/List_of_countries_by_total_wealth).
 * World Bank. [The Changing Wealth of Nations](https://datacatalog.worldbank.org/dataset/wealth-accounting) (2018) (national household wealth).
-* World Bank, [Historical GDP Purchasing Power Parity](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD) (1990-2019).
+* World Bank, [Historical GDP Purchasing Power Parity](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD) (1990-2019, current USD).
 * World Bank, [Military expenditure as percentage of GDP](https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS) (1960-2019).
 
 ### International Conflict
@@ -30,7 +30,7 @@ The following data sets relate to international relations, conflict, and trade:
 
 ### International Trade, Assistance, and Cooperation
 
-* CEPII, [Bilateral Trade History Dataset](http://www.cepii.fr/CEPII/en/bdd_modele/presentation.asp?id=32) (1827-2014).
+* CEPII, [Bilateral Trade History Dataset](http://www.cepii.fr/CEPII/en/bdd_modele/presentation.asp?id=32) (1827-2014, also contains GDP in current GBP and population).
 * Correlates of War Project, [Defense Cooperation Agreement Dataset](https://correlatesofwar.org).
 * Correlates of War Project, [Formal Alliances](https://correlatesofwar.org) (v4.1).
 * Correlates of War Project, [Trade](https://correlatesofwar.org) (v4.0).
