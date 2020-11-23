@@ -52,17 +52,24 @@ Unfortunately, the availability of this data is rather limited at present. Curre
 | Trade volume | Correlates of War | [Trade data set v4.0](https://correlatesofwar.org/data-sets/bilateral-trade) | 1870-2014 | Current USD (millions) |
 | Foreign assistance | David Roodman | [Net Aid Transfers data set](https://davidroodman.com/data/) | 1960-2016 | Current USD (millions) |
 
-If the variables listed above are indeed the real world manifestations of power in international relations, then it will be challenging to demonstrate the soundness of that interpretation until the historical time series for that data is more fully developed. In the meantime, our models will have to rely upon proxy data and reasonable methods of estimation, seeking approximations rather than exact quantities. The approach in each case will depend upon what data is available for the time period at issue: for example, modeling the Peloponnesian War will require different sources and techniques than, say, World War I. Potential sources and approaches include:
+If the variables listed above are indeed the real world manifestations of power in international relations, then it will be challenging to demonstrate the soundness of that interpretation until the historical time series for that data is more fully developed. In the meantime, our models will have to rely upon proxy data and reasonable methods of estimation, seeking approximations rather than exact quantities. The approach in each case will depend upon what data is available for the time period at issue: for example, modeling the Peloponnesian War will require different sources and techniques than, say, World War I.
 
-| Variable | Source | Data set | Years | Units |
-| --- | --- | --- | --- | --- |
-| National wealth | World Bank | [The Changing Wealth of Nations 2018](https://datacatalog.worldbank.org/dataset/wealth-accounting) | 1995, 2000, 2005, 2010, 2014 | 2014 USD (millions) |
-| National wealth | Credit Suisse | [Global Wealth Report](https://www.credit-suisse.com/about-us/en/reports-research/global-wealth-report.html) (household) | 2010-2020 | USD (billions) |
+### Methods of Approximation
+
+How can we make back-of-the-envelope approximations of national wealth, military expenditure, bilateral trade, and foreign assistance? Using general [data suggestive of national power](https://github.com/mpoulshock/QuantitativeRealism/wiki/Data-Sources#world-power-structure), we propose the following techniques.
+
+* Estimating national wealth from GDP
+* Baselining military expenditure as percentage of national wealth
+* Baselining trade volume and foreign assistance as percentage of national wealth
 
 ## Modeling Treaties
 
+Treaties can relate to a wide variety of subjects, but here we will concern ourselves with those related to defense and trade. Defense-related treaties can often be represented as constraints on possible tactic matrices, as discussed in the context of [institutions](https://github.com/mpoulshock/QuantitativeRealism/wiki/The-Effect-of-Institutions).
+
 * Mutual defense pacts
 * Non-aggression pacts
+* Other defense cooperation agreements
+* Trade agreements
 
 ___
 
