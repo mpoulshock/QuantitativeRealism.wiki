@@ -12,7 +12,7 @@ The following data sets relate to international relations, conflict, and trade:
 * [Maddison Project Database](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2018) (2018) (historical per capita GDP).
 * [Penn World Table](https://www.rug.nl/ggdc/productivity/pwt/) (v9.1) (historical GDP).
 * Seshat Project, [Seshat Global History Databank](http://seshatdatabank.info) (data on historical regions and civilizations).
-* World Bank. [The Changing Wealth of Nations](https://datacatalog.worldbank.org/dataset/wealth-accounting) (2018) (national household wealth).
+* World Bank. [The Changing Wealth of Nations](https://datacatalog.worldbank.org/dataset/wealth-accounting) (1995, 2000, 2005, 2010, 2014) (national household wealth in 2014 USD millions).
 * World Bank, [GDP in current USD](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD) (1960-2018).
 * World Bank, [Historical GDP Purchasing Power Parity](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD) (1990-2019; current USD).
 * World Bank, [Military expenditure as percentage of GDP](https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS) (1960-2019).
