@@ -36,4 +36,4 @@ The project uses the Wolfram Language and C++ to investigate these questions.
    1. [[References]]
    1. [[Data Sources]]
    1. [[Prior Work]]
-   1. [[Notable Books]]
+   1. [[Essays, etc.]]
