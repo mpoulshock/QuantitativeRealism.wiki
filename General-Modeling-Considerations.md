@@ -30,7 +30,7 @@ where `m` is the value of a state's military assets and `c` is the value of its 
 
 [Constructive action](https://github.com/mpoulshock/QuantitativeRealism/wiki/Axioms#axiom-1-effect-of-constructive-action) could be measured in terms of the **trade volume** between states A and B over some time interval. Since for our purposes there is no qualitative difference between imports and exports, the average of the two should be used. One-way transfers of **foreign assistance** could also be included. When state A transfers this outgoing amount, it reduces A's national wealth accordingly, and increases the national wealth of state B by that amount times the constructive multiplier β. State B's military and non-military assets would increase by the same factor. This multiplier effect is arguably not instantaneous; state B's economy may need time to productively metabolize the new assets, thereby increasing its wealth, but this effect is presumed to occur within the relevant time interval. The parameter β can float to satisfy constraint #3.
 
-What happens when a bilateral relationship entails simultaneous trade and conflict, as is sometimes the case ([Barbieri 1999, 2001](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#b))? In that case, we decompose the tactic matrix T into:
+What happens when a bilateral relationship entails simultaneous trade and conflict, as is sometimes the case ([Barbieri 1999, 2001](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#b))? To handle that, we decompose the tactic matrix T into:
 
 **T** = **T**<sub>+</sub> + **T**<sub>-</sub> + **T**<sub>o</sub>
 
@@ -38,7 +38,7 @@ where **T**<sub>+</sub> is the flow of trade, **T**<sub>-</sub> is military expe
 
 **s**<sub>t+1</sub> = (β**T**<sub>+</sub> + μ**T**<sub>-</sub> + λ**T**<sub>o</sub>)**s**<sub>t</sub>
 
-The result is that when two nations engage in trade and conflict at the same time, the effects partially cancel each other out.
+The result is that when two nations engage in trade and conflict at the same time, the positive and negative effects partially cancel each other out.
 
 One consequence of using wealth, military expenditure, and trade is that it obviates the need to arbitrarily set the self-allocation percentage [ρ](https://github.com/mpoulshock/QuantitativeRealism/wiki/Parameters). Instead, the percentage of power allocated by a state will be `(total dyadic military expenditures + total trade volume) / national wealth`. For example, in 2019 the national wealth of the U.S. was approximately $92T ([World Inequality Database](https://wid.world/data/)), military assets were worth around $2.9T ([Dept. of Defense Financial Report 2019, p. 34](https://comptroller.defense.gov/Portals/45/Documents/afr/fy2019/DoD_FY19_Agency_Financial_Report.pdf)), and the average of imports plus exports was $2.8T ([Census Dept.](https://www.census.gov/foreign-trade/Press-Release/current_press_release/exh1.pdf)). If all military assets had been directed towards a single conflict, it would represent an expenditure of 3% of national power. Since not all assets can be deployed toward a single enemy, this figure is an upper ceiling, with less than 1% of national power being a more likely magnitude for a dyadic conflict. In this example, trade flows constitute a constructive transfer of 3% of national power.
 
