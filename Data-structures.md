@@ -199,9 +199,19 @@ When ternary tactics are normalized with `NormalizeTernaryTactic`, as described 
 GravitizeTernaryT[T_, s_] := NormalizeTernaryT[s*T]
 ```
 
+where `NormalizeTernaryT` is just `NormalizeTernaryTactic` mapped over every column in the tactic matrix. 
+
 A gravitized ternary tactic would look something like this, where the amount of power transferred is proportional to the thickness of each arrow:
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Foundations/Gravitized%20tactics.png" width="150" />
+
+An alternative way to gravitize tactics is to have each relationship represent a fixed amount of potential power that's proportional to the other agents' sizes. The tactic vector is then normalized by allocating all unused power back to each agent:
+
+```
+GravitizeTernaryTactic[tactic_, s_, i_] := InsertSelfAllocation[tactic*s*(1 - ρ)/Total[s], i]
+```
+
+With this approach, agents would have an incentive to diversify their relationships: the more cooperative relationships, the faster they would grow. There would still be jealousy, as an agent's PrinceRank would decrease if another agent cooperated with a third party. There would also still be a disincentive to two-front wars, as such a conflict would more rapidly wear down an agent.
 
 As you can see, there are some intricacies in how tactic vectors and matrices are defined, manipulated, and permuted. These finer points generally follow from the requirements imposed by the axioms and by our need to create realistic simulations that are reasonable to initialize and interpret.
 
