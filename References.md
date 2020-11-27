@@ -112,8 +112,6 @@
 
 * Davies, Norman. _Europe: A History_. Harper Perennial, 1998.
 
-* Demange, Gabrielle and Myrna Wooders. _Group Formation in Economics: Networks, Clubs, and Coalitions_. Cambridge University Press, 2012.
-
 * De Benedictis, Luca, and Lucia Tajoli. _The World Trade Network_. The World Economy, 2011, vol. 34, issue 8, 1417-1454.
 
 * de Jouvenel, Bertrand. _On Power: The Natural History of Its Growth_. Liberty Fund, Inc., 1993.
@@ -121,6 +119,10 @@
 * de Waal, Frans. _Chimpanzee Politics: Power and Sex among Apes_. Johns Hopkins University Press, 2007.
 
 * Debeck, Charles. [_The Correlates of Cyber Warfare: A database for the modern era_](https://lib.dr.iastate.edu/etd/12062). Graduate Theses and Dissertations, 12062, 2011.
+
+* Demange, Gabrielle and Myrna Wooders. _Group Formation in Economics: Networks, Clubs, and Coalitions_. Cambridge University Press, 2012.
+
+* Deutsch, Karl W. _The Analysis of International Relations_. Prentice-Hall, 1968.
 
 * Diamond, Jared. _Collapse: How Societies Choose to Fail or Succeed_. Penguin Books, 2011.
 
