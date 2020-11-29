@@ -386,6 +386,8 @@
 
 * Piketty, Thomas. _Capital in the Twenty-First Century_. Belknap Press, 2014.
 
+* Piketty, Thomas and Gabriel Zucman. [_Capital is Back: Wealth-Income Ratios in Rich Countries 1700-2010_](http://piketty.pse.ens.fr/files/PikettyZucman2013WP.pdf) (2013).
+
 * Pilisuk, Marc and Jennifer Achord Rountree. _The Hidden Structure of Violence: Who Benefits from Global Violence and War_. Monthly Review Press, 2015.
 
 * Pinker, Steven. _The Better Angels of Our Nature: Why Violence Has Declined_. Penguin Books, 2012.
