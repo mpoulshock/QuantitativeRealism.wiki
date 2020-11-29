@@ -382,6 +382,10 @@
 
 * Naim, Moises. _The End of Power: From Boardrooms to Battlefields and Churches to States, Why Being in Charge Isn't What It Used to Be._ Basic Books, 2014.
 
+### O
+
+* Obama, Barack. _A Promised Land_. Crown Publishing Group, 2020.
+
 ### P
 
 * Paine, Lincoln. _The Sea and Civilization: A Maritime History of the World_. Vintage, 2015.
