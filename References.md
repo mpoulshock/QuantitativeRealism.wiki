@@ -40,6 +40,8 @@
 
 * Batty, Michael. _The New Science of Cities_. MIT Press, 2013.
 
+* Bauluz, Luis. [_Revised National Income and Wealth Series: Australia, Canada, France, Germany, Italy, Japan, UK, and USA_](https://wid.world/document/revised-national-income-wealth-australia-canada/). WID.world Working Paper No. 2017/23 (2019).
+
 * Berle, Adolf A. _Power_. Harcourt, 1969.
 
 * Berlin, Isaiah. _Concepts and Categories_. Princeton University Press, 1999.
