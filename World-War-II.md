@@ -37,7 +37,11 @@ We can visualize this as a [move sequence](https://github.com/mpoulshock/Quantit
 ## Key Decision Points
 
 ### Appeasement vs Resistance of German Aggression
+
 ### German Prioritization of UK vs Soviets
+
+* Germany underestimated Russian military and economic strength, for example, expecting 200 Russian divisions and then encountering over 360 (Shirer pp. 1021-22).
+
 ### Soviet Alliance with Germany vs the U.S. and UK 
 
 In August 1939, The Soviet Union signed a nonaggression pact with Germany. As [Shirer 1959](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#s) notes (p. 656-7):
@@ -49,6 +53,9 @@ We have omitted Poland and France from our calculations, but let's consider what
 [image]
 
 ### Timing of Japanese Provocation of U.S. and UK
+
+* Hitler underestimated the strength of the U.S. and overestimated that of Japan (Shirer p. 1069).
+
 ### U.S. Prioritization of Japan vs Germany
 
 ___
