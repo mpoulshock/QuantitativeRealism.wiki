@@ -98,6 +98,8 @@
 
 * Clark, Christopher. _The Sleepwalkers: How Europe Went to War in 1914_. Harper Perennial, 2014.
 
+* Clausewitz, Carl von. _On War_. Penguin Classics, 1968.
+
 * Cline, Eric H. _1177 BC: The Year Civilization Collapsed_. Princeton University Press, 2015.
 
 * Coll, Steve. _Directorate S: The CIA and America's Secret Wars in Afghanistan and Pakistan_. Penguin Books, 2019.
