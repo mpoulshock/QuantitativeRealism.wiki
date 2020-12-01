@@ -4,7 +4,7 @@ Some initial evidence for the law of motion can be found in historical time seri
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/General/Germany%20national%20wealth%201886-1968.png" width="600" />
 
-This chart features two major dips coinciding with each of the World Wars, 1914-1918 and 1939-1945, when German strength was severely weakened due to the combat. Germany's wealth plummets especially rapidly around 1943 and 1945, after the Soviet Union turned the tide at Stalingrad and the other Allies opened up a second front in the west.
+This chart features two major dips coinciding with each of the World Wars, 1914-1918 and 1939-1945, when German strength was severely weakened due to the combat. Germany's wealth plummets especially rapidly around 1943-1944, after the Soviet Union turned the tide at Stalingrad and the other Allies opened up a second front in the west.
 
 A similar patterns holds for France, which also suffered devastation during those wars:
 
