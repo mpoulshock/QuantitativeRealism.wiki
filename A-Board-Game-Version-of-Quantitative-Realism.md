@@ -17,7 +17,16 @@ One could take the general ideas underlying [quantitative realism](https://githu
 
 ## Commentary
 
-TODO
+In _Clausewitz_, players amass stones and try to destroy other players' collections of stones. Piles of stones are analogous to national power or wealth, and players can build up these collections by engaging in mutual exchanges of white stones with other players. They can also attack other players by spending their black stones, which reduces the material capacity of the other players. These basic mechanics of setting power in motion and consequently affecting the power levels of other agents is arguably the essence of international relations. 
+
+Unlike the formal representation of quantitative realism, in which relationships persist over time, in _Clausewitz_ player interaction is based on a series of individual transactions. Nonetheless, players still have to make choices about reciprocity, cooperation, and revenge, forming and betraying alliances as the game unfolds.
+
+Players must also maintain an optimal balance between white and black stones, in other words, between their capacity to increase their stock via mutual exchange and their ability to impose destruction. These choices are loosely analogous to balancing economic growth and military expenditure.
+
+Quantitative realism assumes that states want to maximize their absolute and relative levels of power, but it doesn't articulate a terminal game state per se. Board games need some way of ending, and _Clausewitz_ ends when all of the players have been eliminated but one.
+
+Because players can establish private channels of communication and engage in side deals limited only by their imaginations, it is possible that the most compelling aspects of the game take place "off board" in the diplomatic structures that players create as a result of these interactions. 
+
 ___
 
 Next page: [[Notable Books]]
