@@ -1,4 +1,4 @@
-One could take the general ideas underlying [quantitative realism](https://github.com/mpoulshock/QuantitativeRealism/wiki/Conceptual-Foundations) and turn them into a simple, multi-player board game that can be played with friends and family. We call this game _Clausewitz_, after the [famous military theorist](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#a).
+One could take the general ideas underlying [quantitative realism](https://github.com/mpoulshock/QuantitativeRealism/wiki/Conceptual-Foundations) and turn them into a simple, multi-player board game that can be played with friends and family. We call this game _Clausewitz_, after the [Prussian military theorist](https://en.wikipedia.org/wiki/Carl_von_Clausewitz) known for describing war as "the continuation of politics by other means." 
 
 ## Rules
 
