@@ -14,6 +14,7 @@ One could take the general ideas underlying [quantitative realism](https://githu
 1. **Knowledge:** Players must keep their stones visible at all times.
 1. **Side dealing:** Players can make whatever inventive side deals they want and communicate with each other privately via their mobile devices. 
 
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Board%20game.jpg" width="350" />
 
 ## Commentary
 
