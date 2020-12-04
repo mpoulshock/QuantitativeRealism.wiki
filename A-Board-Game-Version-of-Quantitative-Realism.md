@@ -10,7 +10,7 @@ One could take the general ideas underlying [quantitative realism](https://githu
     1. Give a black stone to another player. The other player must then put that stone, plus three units’ worth of her own stones, back into the dishes. The other player chooses which of her stones to forfeit. If she only has black stones, she must forfeit two of them.
     1. Trade in two white stones for a black stone, or one black stone for two white stones.
     1. Pass.
-1. **Termination:** A player is eliminated from the game when they run out of stones. The game ends when there is only one player left, and that person wins. Draws are also possible. 
+1. **Termination:** The game ends when one player has more stones than all of the other players combined. Draws are possible. 
 1. **Knowledge:** Players must keep their stones visible at all times.
 1. **Side dealing:** Players can make whatever inventive side deals they want and communicate with each other privately via their mobile devices. 
 
@@ -24,7 +24,7 @@ Unlike the formal representation of quantitative realism, in which relationships
 
 Players must also maintain an optimal balance between white and black stones, in other words, between their capacity to increase their stock via mutual exchange and their ability to impose destruction. These choices are loosely analogous to balancing economic growth and military expenditure.
 
-Quantitative realism assumes that states want to maximize their absolute and relative levels of power, but it doesn't articulate a terminal game state per se. Board games need some way of ending, and _Clausewitz_ ends when all of the players have been eliminated but one.
+Quantitative realism assumes that states want to maximize their absolute and relative levels of power, but it doesn't articulate a terminal game state per se. Board games need some way of ending, and _Clausewitz_ ends when one player totally dominates all of the others.
 
 Because players can establish private channels of communication and engage in side deals limited only by their imaginations, it is possible that the most compelling aspects of the game take place "off board" in the diplomatic structures that players create as a result of these interactions. 
 
