@@ -11,8 +11,7 @@ One could take the general ideas underlying [quantitative realism](https://githu
     1. Trade in two white stones for a black stone, or one black stone for two white stones.
     1. Pass.
 1. **Termination:** Players are not eliminated from the game when they run out of stones. The game ends when one player has more white stones than all of the other players combined. Draws are possible. 
-1. **Knowledge:** Players must keep their stones visible at all times.
-1. **Side dealing:** Players can make whatever inventive side deals they want and communicate with each other privately via their mobile devices. 
+1. **Knowledge:** Players must keep their stones visible at all times, but they can communicate with each other privately via their mobile devices. 
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Introduction/Board%20game.jpg" width="350" />
 
