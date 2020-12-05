@@ -8,11 +8,11 @@ Before we attempt to look at the economics of destruction using real world quant
 
 In other words, under these conditions, the expected destruction from using 1 unit of power (the warrior) is equal to 1 (warrior). In quantitative realism, this is the same as saying that μ = 1.
 
-What happens when the warrior's likelihood of success is something other than 50%? Let that likelihood be _p_. In that case, the expected destruction would be:
+What happens when the warrior's likelihood of success is something other than 50%? Let that likelihood be _p_. The expected destruction is then:
 
-<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/General/Destruction%20series.gif" width="50" />
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/General/Destruction%20series.gif" width="80" />
 
-Intuitively, μ is higher when it is more likely that a unit of power will destroy a unit of the opponent's power. When we plot μ as a function of _p_, we get:
+Intuitively, μ is higher when it is more likely that a unit of power will destroy a unit of the opponent's power. Plotting μ as a function of _p_, we get:
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/General/Mu%20as%20function%20of%20p.png" width="300" />
 
