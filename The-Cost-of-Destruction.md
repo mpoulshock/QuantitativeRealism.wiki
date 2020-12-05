@@ -12,11 +12,15 @@ What happens when the warrior's likelihood of success is something other than 50
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/General/Destruction%20series.gif" width="50" />
 
-Intuitively, μ is higher when it is more likely that a unit of power will destroy a unit of the opponent's power. This framework connects quantitative realism to a phenomenon that international relations theorists call the **offense-defense balance** ([Glaser 1998](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g)).
+Intuitively, μ is higher when it is more likely that a unit of power will destroy a unit of the opponent's power. When we plot μ as a function of _p_, we get:
 
-When we plot μ as a function of the offense-defense balance, we get the following:
+<img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/General/Mu%20as%20function%20of%20p.png" width="300" />
 
-[img]
+
+
+This framework connects quantitative realism to a phenomenon that international relations theorists call the **offense-defense balance** (see [Glaser 1998](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g)).
+
+
 
 
 
