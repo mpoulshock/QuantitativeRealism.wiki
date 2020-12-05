@@ -114,6 +114,8 @@
 
 * Dale, Stephen Frederic. _The Orange Trees of Marrakesh: Ibn Khaldun and the Science of Man_. Harvard University Press, 2015.
 
+* Dalrymple, William. _The Anarchy: The Relentless Rise of the East India Company_. Bloomsbury Publishing, 2019.
+
 * Davies, Norman. _Europe: A History_. Harper Perennial, 1998.
 
 * De Benedictis, Luca, and Lucia Tajoli. _The World Trade Network_. The World Economy, 2011, vol. 34, issue 8, 1417-1454.
