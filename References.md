@@ -216,6 +216,8 @@
 
 * Glaser, Charles. _Rational Theory of International Politics: The Logic of Competition and Cooperation_. Princeton University Press, 2010.
 
+* Glaser, Charles and Chaim Kaufmann. [_What is the offense-defense balance and can we measure it?_](https://github.com/mpoulshock/QuantitativeRealismResearch/blob/main/International%20Relations/Quantitative%20IR/Glaser%20-%20Offense-Defense%20Balance.pdf) International Security, Spring 1998, Vol. 22, No. 4.
+
 * Glick, Reuven and Alan M. Taylor. [_Collateral Damage: Trade Disruption and the Economic Impact of War_](https://www.frbsf.org/economic-research/files/wp05-11bk.pdf). Federal Reserve Bank of San Francisco, Working Paper 2005-11, 2005.
 
 * Goldsmith, Raymond W. [_The National Balance Sheet of the United States of America_](http://piketty.pse.ens.fr/files/Goldsmith1955.pdf). Income and Wealth, Series IV (1955).
