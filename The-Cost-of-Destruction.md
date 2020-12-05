@@ -16,14 +16,13 @@ Intuitively, μ is higher when it is more likely that a unit of power will destr
 
 <img src="https://github.com/mpoulshock/QuantitativeRealism/blob/main/Supplementary%20Materials/Wiki%20Images/Historical%20Modeling/General/Mu%20as%20function%20of%20p.png" width="300" />
 
+In international relations theory, the **offense-defense balance** (see [Glaser 1998](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g)) reflects whether offense or defense has the advantage in a given situation — for example, whether it's easier to conquer territory or to defend it. When offense has the relative advantage, there is less of a deterrent to aggression, and vice versa. Glaser defines the offense-defense balance (ODB) as the ratio of the cost of attacking forces required to prevail to the cost of the defender’s forces. This ratio may be different for each dyad of states, and it varies by direction (i.e. which state is attacking versus defending). Based on Glaser's definition:
 
+```
+ODB = cost of attack / cost of defense = 1/μ
+```
 
-This framework connects quantitative realism to a phenomenon that international relations theorists call the **offense-defense balance** (see [Glaser 1998](https://github.com/mpoulshock/QuantitativeRealism/wiki/References#g)).
-
-
-
-
-
+For example, if it costs state A $10 to prevail against state B, which spends $100 on defense, ODB<sub>AB</sub>=0.1 and μ<sub>AB</sub> = 10.
 
 ___
 
